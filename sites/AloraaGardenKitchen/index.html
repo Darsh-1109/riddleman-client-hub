@@ -1,0 +1,2724 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#1a3a2e" />
+<title>Aloraa Garden Kitchen & Bar | Garden Restaurant in Mahalunge, Pune</title>
+<meta name="description" content="Aloraa Garden Kitchen & Bar — a garden-inspired restaurant and bar in Mahalunge, Pune. Lush outdoor dining, gazebo seating, cocktails, and flavours across Indian, Continental and Chinese cuisines. Reserve your table today." />
+<link rel="canonical" href="https://www.aloraagardenkitchen.com/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="restaurant.restaurant" />
+<meta property="og:title" content="Aloraa Garden Kitchen & Bar | Pune" />
+<meta property="og:description" content="Where Good Food Meets the Garden. A garden-inspired kitchen and bar in Mahalunge, Pune." />
+<meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80" />
+<meta property="og:locale" content="en_IN" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Aloraa Garden Kitchen & Bar",
+  "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80",
+  "description": "A garden-inspired kitchen and bar offering outdoor dining, gazebo seating, cocktails and multi-cuisine food in Mahalunge, Pune.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Behind Mercedes-Benz Showroom, near Vibgyor School Road",
+    "addressLocality": "Mahalunge, Pune",
+    "addressRegion": "Maharashtra",
+    "postalCode": "411045",
+    "addressCountry": "IN"
+  },
+  "telephone": "+91-97306-99937",
+  "openingHours": "Mo-Su 12:00-00:00",
+  "priceRange": "$$",
+  "servesCuisine": ["Indian", "Maharashtrian", "Continental", "Chinese", "Kebabs", "Biryani"]
+}
+</script>
+
+<style>
+/* =========================
+   RESET & BASE
+   ========================= */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+:root {
+  --green-deep: #1a3a2e;
+  --green-deep-2: #142d23;
+  --green-mid: #2a5443;
+  --olive: #7a7a5a;
+  --olive-soft: #a8a888;
+  --ivory: #f5efe4;
+  --ivory-warm: #efe7d6;
+  --wood: #8b6f47;
+  --wood-dark: #5c4a30;
+  --gold: #c9a961;
+  --gold-soft: #d9bf82;
+  --charcoal: #1a1a1a;
+  --charcoal-soft: #2b2b2b;
+  --text-dark: #1d1d1d;
+  --text-muted: #6b6b6b;
+  --line: rgba(26, 58, 46, 0.12);
+  --line-light: rgba(245, 239, 228, 0.18);
+
+  --serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --sans: 'Manrope', 'Inter', system-ui, -apple-system, sans-serif;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --container: 1280px;
+  --pad: clamp(1.25rem, 4vw, 3rem);
+}
+
+body {
+  font-family: var(--sans);
+  font-weight: 400;
+  color: var(--text-dark);
+  background: var(--ivory);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+input, textarea, select { font-family: inherit; font-size: inherit; color: inherit; }
+
+::selection { background: var(--green-deep); color: var(--ivory); }
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-left: var(--pad);
+  padding-right: var(--pad);
+}
+
+/* =========================
+   TYPOGRAPHY
+   ========================= */
+.eyebrow {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+.eyebrow::before {
+  content: '';
+  width: 32px;
+  height: 1px;
+  background: var(--gold);
+  display: inline-block;
+}
+.eyebrow.center { justify-content: center; }
+.eyebrow.dark { color: var(--gold-soft); }
+
+.display {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
+  color: var(--green-deep);
+}
+.display-xl {
+  font-size: clamp(2.75rem, 7vw, 6rem);
+  font-weight: 300;
+  letter-spacing: -0.015em;
+  line-height: 1.02;
+}
+.display-lg {
+  font-size: clamp(2.25rem, 5vw, 4.25rem);
+  font-weight: 400;
+}
+.display-md {
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+  font-weight: 500;
+}
+
+.lead {
+  font-family: var(--serif);
+  font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--text-dark);
+  letter-spacing: 0.005em;
+}
+.lead-italic { font-style: italic; color: var(--olive); }
+
+.body { font-size: 0.98rem; line-height: 1.7; color: var(--text-muted); }
+
+/* =========================
+   BUTTONS
+   ========================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 1rem 2rem;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  transition: all 0.4s var(--ease);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.btn-primary {
+  background: var(--green-deep);
+  color: var(--ivory);
+  border-color: var(--green-deep);
+}
+.btn-primary:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--green-deep-2);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--ivory);
+  border-color: rgba(245, 239, 228, 0.5);
+}
+.btn-outline:hover {
+  background: var(--ivory);
+  color: var(--green-deep);
+  border-color: var(--ivory);
+}
+.btn-outline-dark {
+  background: transparent;
+  color: var(--green-deep);
+  border-color: var(--green-deep);
+}
+.btn-outline-dark:hover {
+  background: var(--green-deep);
+  color: var(--ivory);
+}
+.btn .arrow {
+  width: 22px;
+  height: 1px;
+  background: currentColor;
+  position: relative;
+  transition: width 0.4s var(--ease);
+}
+.btn .arrow::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: -3px;
+  width: 7px;
+  height: 7px;
+  border-right: 1px solid currentColor;
+  border-top: 1px solid currentColor;
+  transform: rotate(45deg);
+}
+.btn:hover .arrow { width: 30px; }
+
+/* =========================
+   HEADER / NAV
+   ========================= */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 1.5rem 0;
+  transition: all 0.5s var(--ease);
+  background: transparent;
+}
+.site-header.scrolled {
+  background: rgba(26, 58, 46, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 0.85rem 0;
+  box-shadow: 0 1px 0 rgba(245, 239, 228, 0.08);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: var(--ivory);
+  line-height: 1;
+}
+.brand-name {
+  font-family: var(--serif);
+  font-size: 1.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+}
+.brand-tag {
+  font-size: 0.6rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  opacity: 0.75;
+  margin-top: 0.35rem;
+  font-weight: 500;
+}
+.nav-links {
+  display: flex;
+  gap: 2.2rem;
+  list-style: none;
+}
+.nav-links a {
+  color: var(--ivory);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  position: relative;
+  padding: 0.4rem 0;
+  transition: color 0.3s var(--ease);
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background: var(--gold);
+  transition: width 0.4s var(--ease);
+}
+.nav-links a:hover { color: var(--gold-soft); }
+.nav-links a:hover::after { width: 100%; }
+
+.nav-cta {
+  padding: 0.75rem 1.5rem;
+  background: var(--gold);
+  color: var(--green-deep-2);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition: all 0.4s var(--ease);
+  border: 1px solid var(--gold);
+}
+.nav-cta:hover {
+  background: transparent;
+  color: var(--ivory);
+}
+
+.menu-toggle {
+  display: none;
+  width: 36px;
+  height: 36px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  z-index: 110;
+}
+.menu-toggle span {
+  width: 26px;
+  height: 1.5px;
+  background: var(--ivory);
+  transition: all 0.4s var(--ease);
+  transform-origin: center;
+}
+.menu-toggle.open span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+.menu-toggle.open span:nth-child(2) { opacity: 0; }
+.menu-toggle.open span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+/* =========================
+   HERO
+   ========================= */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: var(--ivory);
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.05);
+  transition: transform 12s var(--ease);
+}
+.hero.loaded .hero-bg img { transform: scale(1); }
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(20, 45, 35, 0.55) 0%, rgba(20, 45, 35, 0.35) 40%, rgba(20, 45, 35, 0.85) 100%),
+    radial-gradient(ellipse at 70% 30%, rgba(201, 169, 97, 0.12), transparent 60%);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 8rem 0 6rem;
+  max-width: 900px;
+}
+.hero-eyebrow {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: riseIn 1.2s var(--ease-out) 0.3s forwards;
+}
+.hero-title {
+  margin: 1.75rem 0 1.5rem;
+  color: var(--ivory);
+  opacity: 0;
+  transform: translateY(30px);
+  animation: riseIn 1.2s var(--ease-out) 0.5s forwards;
+}
+.hero-title em {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--gold-soft);
+}
+.hero-sub {
+  max-width: 580px;
+  font-family: var(--serif);
+  font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+  font-weight: 400;
+  line-height: 1.55;
+  color: rgba(245, 239, 228, 0.85);
+  opacity: 0;
+  transform: translateY(20px);
+  animation: riseIn 1.2s var(--ease-out) 0.7s forwards;
+}
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2.75rem;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: riseIn 1.2s var(--ease-out) 0.9s forwards;
+}
+.hero-meta {
+  position: absolute;
+  bottom: 3rem;
+  right: var(--pad);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(245, 239, 228, 0.7);
+  z-index: 2;
+  opacity: 0;
+  animation: fadeIn 1.5s var(--ease-out) 1.4s forwards;
+}
+.hero-meta::before {
+  content: '';
+  width: 40px;
+  height: 1px;
+  background: var(--gold-soft);
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 3rem;
+  left: var(--pad);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  color: rgba(245, 239, 228, 0.7);
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  z-index: 2;
+  opacity: 0;
+  animation: fadeIn 1.5s var(--ease-out) 1.6s forwards;
+}
+.scroll-indicator .line {
+  width: 1px;
+  height: 50px;
+  background: linear-gradient(to bottom, var(--gold-soft), transparent);
+  position: relative;
+  overflow: hidden;
+}
+.scroll-indicator .line::after {
+  content: '';
+  position: absolute;
+  top: -50px;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  background: var(--gold);
+  animation: scrollLine 2.4s var(--ease) infinite;
+}
+
+@keyframes riseIn { to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeIn { to { opacity: 1; } }
+@keyframes scrollLine {
+  0% { top: -50px; }
+  60%, 100% { top: 100%; }
+}
+
+/* =========================
+   SECTIONS
+   ========================= */
+section { padding: clamp(5rem, 10vw, 8rem) 0; position: relative; }
+.section-head {
+  max-width: 720px;
+  margin-bottom: 4rem;
+}
+.section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+
+/* =========================
+   OUR STORY
+   ========================= */
+.story {
+  background: var(--ivory);
+  overflow: hidden;
+}
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+}
+.story-text .eyebrow { margin-bottom: 1.5rem; }
+.story-text h2 { margin-bottom: 2rem; }
+.story-text .lead { margin-bottom: 1.5rem; }
+.story-text .body { margin-bottom: 2.5rem; }
+
+.story-visual {
+  position: relative;
+  aspect-ratio: 4/5;
+}
+.story-visual .img-main {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  box-shadow: 0 30px 60px -20px rgba(26, 58, 46, 0.35);
+}
+.story-visual .img-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s var(--ease);
+}
+.story-visual:hover .img-main img { transform: scale(1.05); }
+.story-visual .img-accent {
+  position: absolute;
+  bottom: -40px;
+  left: -40px;
+  width: 45%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  box-shadow: 0 20px 40px -15px rgba(26, 58, 46, 0.4);
+  border: 8px solid var(--ivory);
+}
+.story-visual .img-accent img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.story-visual .badge {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 120px;
+  height: 120px;
+  background: var(--green-deep);
+  color: var(--ivory);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 1rem;
+  box-shadow: 0 15px 30px -10px rgba(26, 58, 46, 0.4);
+}
+.story-visual .badge .num {
+  font-family: var(--serif);
+  font-size: 2rem;
+  color: var(--gold);
+  line-height: 1;
+}
+.story-visual .badge .lbl {
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-top: 0.35rem;
+}
+
+/* =========================
+   EXPERIENCE
+   ========================= */
+.experience {
+  background: var(--ivory-warm);
+  position: relative;
+}
+.experience::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--line), transparent);
+}
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-auto-rows: minmax(180px, auto);
+  gap: 1.5rem;
+}
+.exp-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  min-height: 320px;
+}
+.exp-card .img {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.exp-card .img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.4s var(--ease);
+}
+.exp-card:hover .img img { transform: scale(1.08); }
+.exp-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(20, 45, 35, 0.1) 0%, rgba(20, 45, 35, 0.75) 100%);
+  z-index: 1;
+}
+.exp-card .content {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 2rem;
+  color: var(--ivory);
+  z-index: 2;
+}
+.exp-card .content .num {
+  font-family: var(--serif);
+  font-size: 0.9rem;
+  color: var(--gold-soft);
+  letter-spacing: 0.2em;
+  margin-bottom: 0.5rem;
+}
+.exp-card .content h3 {
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+}
+.exp-card .content p {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: rgba(245, 239, 228, 0.85);
+  max-width: 340px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.5s var(--ease);
+}
+.exp-card:hover .content p { opacity: 1; transform: translateY(0); }
+
+.exp-card-1 { grid-column: span 7; grid-row: span 2; min-height: 560px; }
+.exp-card-2 { grid-column: span 5; min-height: 270px; }
+.exp-card-3 { grid-column: span 5; min-height: 270px; }
+.exp-card-4 { grid-column: span 6; min-height: 360px; }
+.exp-card-5 { grid-column: span 6; min-height: 360px; }
+
+/* =========================
+   FOOD & DRINKS
+   ========================= */
+.food { background: var(--ivory); }
+.food-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 4rem;
+  align-items: start;
+}
+.food-intro .eyebrow { margin-bottom: 1.5rem; }
+.food-intro h2 { margin-bottom: 1.75rem; }
+.food-intro .lead { margin-bottom: 2rem; }
+.cuisine-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2.5rem;
+}
+.cuisine-tag {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--line);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--green-deep);
+  transition: all 0.3s var(--ease);
+}
+.cuisine-tag:hover {
+  background: var(--green-deep);
+  color: var(--ivory);
+  border-color: var(--green-deep);
+}
+.food-visual {
+  position: relative;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+}
+.food-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.4s var(--ease);
+}
+.food-visual:hover img { transform: scale(1.05); }
+.food-visual .caption {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  right: 2rem;
+  color: var(--ivory);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.1rem;
+  border-left: 2px solid var(--gold);
+  padding-left: 1rem;
+}
+
+/* Menu Section */
+.menu-section {
+  margin-top: 6rem;
+  padding-top: 5rem;
+  border-top: 1px solid var(--line);
+}
+.menu-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0;
+}
+.menu-tab {
+  padding: 1rem 1.5rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--text-muted);
+  position: relative;
+  transition: color 0.3s var(--ease);
+  background: none;
+}
+.menu-tab::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform 0.4s var(--ease);
+}
+.menu-tab.active { color: var(--green-deep); }
+.menu-tab.active::after { transform: scaleX(1); }
+.menu-tab:hover { color: var(--green-deep); }
+
+.menu-panel { display: none; animation: fadeUp 0.6s var(--ease); }
+.menu-panel.active { display: block; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.menu-notice {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: var(--ivory-warm);
+  border: 1px dashed var(--line);
+}
+.menu-notice .icon {
+  font-family: var(--serif);
+  font-size: 2rem;
+  color: var(--gold);
+  margin-bottom: 1rem;
+}
+.menu-notice h4 {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  color: var(--green-deep);
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+}
+.menu-notice p {
+  max-width: 520px;
+  margin: 0 auto 1.5rem;
+  color: var(--text-muted);
+}
+.menu-notice .contact-line {
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--green-deep);
+  font-weight: 600;
+}
+
+/* =========================
+   BAR
+   ========================= */
+.bar {
+  background: var(--green-deep-2);
+  color: var(--ivory);
+  position: relative;
+  overflow: hidden;
+}
+.bar::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 60%;
+  height: 200%;
+  background: radial-gradient(ellipse, rgba(201, 169, 97, 0.08), transparent 60%);
+  pointer-events: none;
+}
+.bar-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  position: relative;
+}
+.bar-visual {
+  position: relative;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+}
+.bar-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.4s var(--ease);
+}
+.bar-visual:hover img { transform: scale(1.05); }
+.bar-visual .overlay-tag {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  padding: 0.5rem 1rem;
+  background: rgba(26, 58, 46, 0.6);
+  backdrop-filter: blur(8px);
+  color: var(--gold-soft);
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  border: 1px solid rgba(201, 169, 97, 0.3);
+}
+.bar-text .eyebrow { color: var(--gold-soft); }
+.bar-text h2 { color: var(--ivory); margin: 1.5rem 0 1.75rem; }
+.bar-text .lead { color: rgba(245, 239, 228, 0.8); margin-bottom: 2.5rem; }
+
+.bar-categories {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+.bar-cat {
+  padding: 1.25rem 1.25rem;
+  background: rgba(245, 239, 228, 0.04);
+  border: 1px solid rgba(245, 239, 228, 0.1);
+  transition: all 0.4s var(--ease);
+}
+.bar-cat:hover {
+  background: rgba(201, 169, 97, 0.08);
+  border-color: var(--gold);
+  transform: translateY(-3px);
+}
+.bar-cat .name {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  color: var(--ivory);
+  margin-bottom: 0.25rem;
+}
+.bar-cat .meta {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+}
+.bar-notice {
+  font-size: 0.82rem;
+  color: rgba(245, 239, 228, 0.6);
+  font-style: italic;
+  margin-bottom: 2rem;
+  padding-left: 1rem;
+  border-left: 1px solid var(--gold-soft);
+}
+
+/* =========================
+   EVENTS
+   ========================= */
+.events { background: var(--ivory-warm); }
+.events-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+.events-intro .eyebrow { margin-bottom: 1.5rem; }
+.events-intro h2 { margin-bottom: 1.75rem; }
+.events-intro .lead { margin-bottom: 2rem; }
+
+.occasion-list {
+  list-style: none;
+  margin-bottom: 2.5rem;
+}
+.occasion-list li {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  color: var(--green-deep);
+  transition: all 0.3s var(--ease);
+}
+.occasion-list li:hover { padding-left: 0.5rem; color: var(--wood); }
+.occasion-list li::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--gold);
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+.events-visual {
+  position: relative;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+}
+.events-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.events-visual .quote {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  right: 2rem;
+  color: var(--ivory);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  padding: 1.5rem;
+  background: rgba(20, 45, 35, 0.6);
+  backdrop-filter: blur(10px);
+  border-left: 2px solid var(--gold);
+}
+
+/* Form */
+.form-card {
+  background: var(--ivory);
+  padding: 2.5rem;
+  margin-top: 3rem;
+  border: 1px solid var(--line);
+}
+.form-card h3 {
+  font-family: var(--serif);
+  font-size: 1.75rem;
+  color: var(--green-deep);
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+.form-card .form-sub {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.form-group { margin-bottom: 1rem; }
+.form-group label {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--green-deep);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+.form-group label .req { color: var(--gold); }
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  background: var(--ivory-warm);
+  border: 1px solid transparent;
+  font-size: 0.92rem;
+  transition: all 0.3s var(--ease);
+  color: var(--text-dark);
+}
+.form-group textarea { resize: vertical; min-height: 100px; }
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--green-deep);
+  background: var(--ivory);
+}
+.form-group .error-msg {
+  display: none;
+  font-size: 0.75rem;
+  color: #a83232;
+  margin-top: 0.35rem;
+}
+.form-group.has-error input,
+.form-group.has-error select,
+.form-group.has-error textarea {
+  border-color: #a83232;
+}
+.form-group.has-error .error-msg { display: block; }
+
+.form-submit {
+  width: 100%;
+  margin-top: 0.5rem;
+  justify-content: center;
+}
+.form-success {
+  display: none;
+  padding: 1.5rem;
+  background: rgba(42, 84, 67, 0.08);
+  border: 1px solid var(--green-mid);
+  color: var(--green-deep);
+  margin-top: 1rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+.form-success.show { display: block; animation: fadeUp 0.5s var(--ease); }
+.form-success strong { display: block; margin-bottom: 0.35rem; font-family: var(--serif); font-size: 1.2rem; }
+
+/* =========================
+   GALLERY
+   ========================= */
+.gallery { background: var(--ivory); }
+.gallery-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+.filter-btn {
+  padding: 0.6rem 1.25rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border: 1px solid var(--line);
+  transition: all 0.3s var(--ease);
+  background: transparent;
+}
+.filter-btn:hover { color: var(--green-deep); border-color: var(--green-deep); }
+.filter-btn.active {
+  background: var(--green-deep);
+  color: var(--ivory);
+  border-color: var(--green-deep);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-auto-rows: 180px;
+  gap: 0.75rem;
+}
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: opacity 0.4s var(--ease);
+}
+.gallery-item.hidden { display: none; }
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s var(--ease);
+}
+.gallery-item::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(20, 45, 35, 0.7));
+  opacity: 0;
+  transition: opacity 0.4s var(--ease);
+}
+.gallery-item .caption {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  right: 1rem;
+  color: var(--ivory);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1rem;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.4s var(--ease);
+}
+.gallery-item:hover img { transform: scale(1.08); }
+.gallery-item:hover::after { opacity: 1; }
+.gallery-item:hover .caption { opacity: 1; transform: translateY(0); }
+
+.g-1 { grid-column: span 6; grid-row: span 2; }
+.g-2 { grid-column: span 3; grid-row: span 1; }
+.g-3 { grid-column: span 3; grid-row: span 1; }
+.g-4 { grid-column: span 3; grid-row: span 1; }
+.g-5 { grid-column: span 3; grid-row: span 1; }
+.g-6 { grid-column: span 4; grid-row: span 2; }
+.g-7 { grid-column: span 4; grid-row: span 2; }
+.g-8 { grid-column: span 4; grid-row: span 2; }
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 45, 35, 0.97);
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  opacity: 0;
+  transition: opacity 0.4s var(--ease);
+}
+.lightbox.open { display: flex; opacity: 1; }
+.lightbox img {
+  max-width: 90%;
+  max-height: 85vh;
+  object-fit: contain;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+}
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  color: var(--ivory);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s var(--ease);
+  background: rgba(245, 239, 228, 0.08);
+  border: 1px solid rgba(245, 239, 228, 0.2);
+}
+.lightbox-close:hover,
+.lightbox-prev:hover,
+.lightbox-next:hover {
+  background: var(--gold);
+  color: var(--green-deep);
+  border-color: var(--gold);
+}
+.lightbox-close { top: 1.5rem; right: 1.5rem; }
+.lightbox-prev { left: 1.5rem; top: 50%; transform: translateY(-50%); }
+.lightbox-next { right: 1.5rem; top: 50%; transform: translateY(-50%); }
+.lightbox-counter {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--ivory);
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+/* =========================
+   WHY VISIT
+   ========================= */
+.why {
+  background: var(--green-deep);
+  color: var(--ivory);
+  position: relative;
+  overflow: hidden;
+}
+.why::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 30%, rgba(201, 169, 97, 0.08), transparent 50%),
+    radial-gradient(ellipse at 80% 70%, rgba(168, 168, 136, 0.06), transparent 50%);
+  pointer-events: none;
+}
+.why-head { text-align: center; margin-bottom: 5rem; position: relative; }
+.why-head h2 { color: var(--ivory); margin: 1.5rem 0 1.5rem; }
+.why-head .lead { color: rgba(245, 239, 228, 0.75); max-width: 600px; margin: 0 auto; }
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  position: relative;
+}
+.why-item {
+  padding: 2.5rem 2rem;
+  border-top: 1px solid rgba(201, 169, 97, 0.3);
+  transition: all 0.4s var(--ease);
+}
+.why-item:hover {
+  background: rgba(245, 239, 228, 0.03);
+  transform: translateY(-5px);
+}
+.why-item .num {
+  font-family: var(--serif);
+  font-size: 3rem;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 1rem;
+  font-weight: 300;
+}
+.why-item h3 {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--ivory);
+  font-weight: 500;
+}
+.why-item p {
+  color: rgba(245, 239, 228, 0.7);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+/* =========================
+   RESERVATIONS
+   ========================= */
+.reservation {
+  background: var(--ivory-warm);
+  position: relative;
+}
+.res-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 4rem;
+  align-items: start;
+}
+.res-intro .eyebrow { margin-bottom: 1.5rem; }
+.res-intro h2 { margin-bottom: 1.75rem; }
+.res-intro .lead { margin-bottom: 2rem; }
+.res-contact {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+.res-contact .row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+  font-size: 0.92rem;
+}
+.res-contact .row .label {
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--olive);
+  min-width: 90px;
+  font-weight: 600;
+}
+.res-contact .row .value { color: var(--green-deep); font-weight: 500; }
+.res-contact .row .value a:hover { color: var(--gold); }
+
+.res-form {
+  background: var(--ivory);
+  padding: 3rem;
+  border: 1px solid var(--line);
+  box-shadow: 0 30px 60px -30px rgba(26, 58, 46, 0.2);
+}
+.res-form h3 {
+  font-family: var(--serif);
+  font-size: 1.75rem;
+  color: var(--green-deep);
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+.res-form .form-sub {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+.seating-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+.seating-opt {
+  position: relative;
+}
+.seating-opt input { position: absolute; opacity: 0; pointer-events: none; }
+.seating-opt label {
+  display: block;
+  padding: 0.85rem 1rem;
+  background: var(--ivory-warm);
+  border: 1px solid transparent;
+  font-size: 0.82rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s var(--ease);
+  letter-spacing: 0.05em;
+}
+.seating-opt input:checked + label {
+  background: var(--green-deep);
+  color: var(--ivory);
+  border-color: var(--green-deep);
+}
+.seating-opt input:focus-visible + label {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.disclaimer {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: rgba(201, 169, 97, 0.08);
+  border-left: 2px solid var(--gold);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* =========================
+   CONTACT
+   ========================= */
+.contact { background: var(--ivory); }
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+.contact-info .eyebrow { margin-bottom: 1.5rem; }
+.contact-info h2 { margin-bottom: 2rem; }
+
+.info-block {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.info-block .label {
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--olive);
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+}
+.info-block .value {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  color: var(--green-deep);
+  line-height: 1.4;
+}
+.info-block .value a:hover { color: var(--gold); }
+
+.directions-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  padding: 0.9rem 1.75rem;
+  background: var(--green-deep);
+  color: var(--ivory);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: all 0.3s var(--ease);
+}
+.directions-btn:hover { background: var(--gold); color: var(--green-deep-2); }
+.directions-btn svg { width: 16px; height: 16px; }
+
+.map-embed {
+  margin-top: 2rem;
+  aspect-ratio: 16/10;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--ivory-warm);
+  position: relative;
+}
+.map-embed iframe { width: 100%; height: 100%; border: 0; filter: grayscale(0.2) contrast(1.05); }
+
+.contact-form {
+  background: var(--ivory-warm);
+  padding: 2.5rem;
+}
+.contact-form h3 {
+  font-family: var(--serif);
+  font-size: 1.75rem;
+  color: var(--green-deep);
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+.contact-form .form-sub {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+.site-footer {
+  background: var(--green-deep-2);
+  color: var(--ivory);
+  padding: 5rem 0 2rem;
+  position: relative;
+}
+.site-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-soft), transparent);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+.footer-brand .brand-name {
+  font-family: var(--serif);
+  font-size: 2rem;
+  letter-spacing: 0.22em;
+  color: var(--ivory);
+  margin-bottom: 0.35rem;
+}
+.footer-brand .brand-tag {
+  font-size: 0.65rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+  margin-bottom: 1.5rem;
+}
+.footer-brand p {
+  font-size: 0.9rem;
+  color: rgba(245, 239, 228, 0.7);
+  line-height: 1.7;
+  max-width: 340px;
+  margin-bottom: 1.5rem;
+}
+.footer-col h4 {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  color: var(--gold-soft);
+  margin-bottom: 1.25rem;
+  font-weight: 500;
+}
+.footer-col ul { list-style: none; }
+.footer-col li { margin-bottom: 0.65rem; }
+.footer-col a {
+  font-size: 0.88rem;
+  color: rgba(245, 239, 228, 0.7);
+  transition: color 0.3s var(--ease);
+}
+.footer-col a:hover { color: var(--gold); }
+.footer-col .info-line {
+  font-size: 0.88rem;
+  color: rgba(245, 239, 228, 0.7);
+  line-height: 1.6;
+  margin-bottom: 0.65rem;
+}
+.footer-col .info-line strong {
+  color: var(--ivory);
+  font-weight: 500;
+  display: block;
+  margin-bottom: 0.15rem;
+}
+
+.footer-reserve {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--gold);
+  color: var(--green-deep-2);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: all 0.3s var(--ease);
+}
+.footer-reserve:hover { background: var(--ivory); }
+
+.footer-bottom {
+  padding-top: 2rem;
+  border-top: 1px solid rgba(245, 239, 228, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.footer-tagline {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--gold-soft);
+  font-size: 0.95rem;
+}
+.footer-copy {
+  font-size: 0.78rem;
+  color: rgba(245, 239, 228, 0.5);
+  letter-spacing: 0.1em;
+}
+
+/* =========================
+   FLOATING CONTROLS
+   ========================= */
+.floating-controls {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s var(--ease);
+  pointer-events: none;
+}
+.floating-controls.visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+.float-btn {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(26, 58, 46, 0.25);
+  transition: all 0.3s var(--ease);
+  position: relative;
+}
+.float-btn:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 12px 28px rgba(26, 58, 46, 0.35); }
+.float-btn.whatsapp { background: #25d366; color: #fff; }
+.float-btn.phone { background: var(--green-deep); color: var(--ivory); }
+.float-btn.top { background: var(--ivory); color: var(--green-deep); border: 1px solid var(--line); }
+.float-btn svg { width: 22px; height: 22px; }
+.float-btn .tooltip {
+  position: absolute;
+  right: 100%;
+  margin-right: 0.75rem;
+  background: var(--green-deep);
+  color: var(--ivory);
+  padding: 0.5rem 0.85rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(10px);
+  transition: all 0.3s var(--ease);
+  pointer-events: none;
+}
+.float-btn:hover .tooltip { opacity: 1; transform: translateX(0); }
+
+/* =========================
+   REVEAL ANIMATIONS
+   ========================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+}
+.reveal.in { opacity: 1; transform: translateY(0); }
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .hero-eyebrow, .hero-title, .hero-sub, .hero-ctas, .hero-meta, .scroll-indicator {
+    opacity: 1; transform: none;
+  }
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 1024px) {
+  .story-grid, .food-layout, .bar-grid, .events-layout, .res-layout, .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .exp-card-1 { grid-column: span 12; grid-row: span 1; min-height: 420px; }
+  .exp-card-2, .exp-card-3, .exp-card-4, .exp-card-5 { grid-column: span 6; min-height: 300px; }
+  .why-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-grid { grid-auto-rows: 160px; }
+  .g-1 { grid-column: span 12; grid-row: span 2; }
+  .g-2, .g-3, .g-4, .g-5 { grid-column: span 6; }
+  .g-6, .g-7, .g-8 { grid-column: span 4; }
+}
+
+@media (max-width: 768px) {
+  .nav-links, .nav-cta { display: none; }
+  .menu-toggle { display: flex; }
+  .nav-links.mobile-open {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--green-deep-2);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    z-index: 105;
+    padding: 2rem;
+  }
+  .nav-links.mobile-open a {
+    font-size: 1.1rem;
+    letter-spacing: 0.2em;
+  }
+  .nav-cta.mobile-open {
+    display: inline-block;
+    position: fixed;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 106;
+  }
+  .hero-content { padding: 7rem 0 5rem; }
+  .hero-meta { display: none; }
+  .scroll-indicator { bottom: 2rem; }
+  .exp-grid { grid-template-columns: 1fr; }
+  .exp-card-1, .exp-card-2, .exp-card-3, .exp-card-4, .exp-card-5 { grid-column: span 1; min-height: 300px; }
+  .exp-card-1 { min-height: 380px; }
+  .why-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .form-row { grid-template-columns: 1fr; }
+  .bar-categories { grid-template-columns: 1fr; }
+  .seating-options { grid-template-columns: 1fr; }
+  .res-form, .form-card, .contact-form { padding: 1.75rem; }
+  .gallery-grid { grid-auto-rows: 140px; }
+  .g-1 { grid-row: span 2; }
+  .g-2, .g-3, .g-4, .g-5, .g-6, .g-7, .g-8 { grid-column: span 6; grid-row: span 1; }
+  .lightbox-prev, .lightbox-next { width: 40px; height: 40px; }
+  .lightbox-prev { left: 0.5rem; }
+  .lightbox-next { right: 0.5rem; }
+  .floating-controls { bottom: 1rem; right: 1rem; }
+  .float-btn { width: 48px; height: 48px; }
+  .float-btn .tooltip { display: none; }
+  .story-visual .badge { width: 90px; height: 90px; top: -10px; right: -10px; }
+  .story-visual .badge .num { font-size: 1.5rem; }
+  .story-visual .img-accent { width: 40%; bottom: -20px; left: -20px; }
+}
+
+@media (max-width: 480px) {
+  .menu-tabs { gap: 0; justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 0; border-bottom: 1px solid var(--line); }
+  .menu-tab { white-space: nowrap; padding: 0.85rem 1rem; }
+  .hero-ctas { flex-direction: column; align-items: stretch; }
+  .hero-ctas .btn { justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- =========================
+     HEADER
+     ========================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <nav class="nav" aria-label="Primary">
+      <a href="#home" class="brand" aria-label="Aloraa Garden Kitchen & Bar — Home">
+        <span class="brand-name">ALORAA</span>
+        <span class="brand-tag">Garden Kitchen &amp; Bar</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#food">Food &amp; Drinks</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#reservation" class="nav-cta" id="navCta">Reserve a Table</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- =========================
+     HERO
+     ========================= -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&q=85" alt="Lush garden dining area at Aloraa with warm evening lighting and greenery" loading="eager" />
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow hero-eyebrow">Mahalunge, Pune</span>
+      <h1 class="display display-xl hero-title">Where Good Food <em>Meets</em> the Garden.</h1>
+      <p class="hero-sub">Step into a setting where beautiful surroundings, memorable flavours, and good company come together.</p>
+      <div class="hero-ctas">
+        <a href="#reservation" class="btn btn-primary">Reserve Your Table <span class="arrow"></span></a>
+        <a href="#experience" class="btn btn-outline">Explore the Experience <span class="arrow"></span></a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-meta">Aloraa · Est. Garden Kitchen &amp; Bar</div>
+  <div class="scroll-indicator" aria-hidden="true">
+    <span>Scroll</span>
+    <span class="line"></span>
+  </div>
+</section>
+
+<!-- =========================
+     OUR STORY
+     ========================= -->
+<section class="story" id="story">
+  <div class="container">
+    <div class="story-grid">
+      <div class="story-text reveal">
+        <span class="eyebrow">Our Story</span>
+        <h2 class="display display-lg">A Little Escape <em style="font-style:italic;color:var(--olive);">from the Everyday.</em></h2>
+        <p class="lead lead-italic">Some places are more than somewhere to eat.</p>
+        <p class="body">They are where conversations last longer, evenings unfold naturally, and ordinary moments become memorable. At Aloraa, discover a garden-inspired setting for great food, refreshing drinks, and time well spent.</p>
+        <p class="body">Tucked away in Mahalunge, our kitchen and bar brings together open-air dining, gazebo seating, and a carefully curated menu — a space designed for lingering, sharing, and celebrating the simple pleasure of being together.</p>
+        <a href="#experience" class="btn btn-outline-dark" style="margin-top:1rem;">Discover Aloraa <span class="arrow"></span></a>
+      </div>
+      <div class="story-visual reveal reveal-delay-2">
+        <div class="img-main">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000&q=85" alt="Lush green garden dining space at Aloraa with warm ambient lighting" loading="lazy" />
+        </div>
+        <div class="img-accent">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=85" alt="Beautifully plated dish served in a garden restaurant setting" loading="lazy" />
+        </div>
+        <div class="badge">
+          <span class="num">A</span>
+          <span class="lbl">Garden · Kitchen · Bar</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     EXPERIENCE
+     ========================= -->
+<section class="experience" id="experience">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow center">The Aloraa Experience</span>
+      <h2 class="display display-lg" style="margin-top:1.5rem;">More Than a Meal. <em style="font-style:italic;color:var(--olive);">It's an Experience.</em></h2>
+    </div>
+
+    <div class="exp-grid">
+      <article class="exp-card exp-card-1 reveal">
+        <div class="img"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=1200&q=85" alt="Lush outdoor garden dining with greenery and warm lighting" loading="lazy" /></div>
+        <div class="content">
+          <span class="num">01 — Garden Dining</span>
+          <h3>Dine Beneath the Canopy.</h3>
+          <p>Open-air tables set among greenery, soft lighting, and the quiet hum of a garden evening. A setting designed for long conversations and slow meals.</p>
+        </div>
+      </article>
+
+      <article class="exp-card exp-card-2 reveal reveal-delay-1">
+        <div class="img"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900&q=85" alt="Intimate gazebo dining setup with warm lights" loading="lazy" /></div>
+        <div class="content">
+          <span class="num">02 — Gazebo</span>
+          <h3>Private Gazebo Seating.</h3>
+          <p>Intimate, enclosed seating for small gatherings and quiet celebrations.</p>
+        </div>
+      </article>
+
+      <article class="exp-card exp-card-3 reveal reveal-delay-2">
+        <div class="img"><img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=900&q=85" alt="Comfortable indoor restaurant dining area" loading="lazy" /></div>
+        <div class="content">
+          <span class="num">03 — Indoors</span>
+          <h3>Refined Indoor Dining.</h3>
+          <p>A comfortable, climate-controlled space with the same warmth and attention to detail.</p>
+        </div>
+      </article>
+
+      <article class="exp-card exp-card-4 reveal">
+        <div class="img"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1200&q=85" alt="Atmospheric bar with warm lighting and cocktail glasses" loading="lazy" /></div>
+        <div class="content">
+          <span class="num">04 — The Bar</span>
+          <h3>Evenings, Elevated.</h3>
+          <p>A dedicated bar experience with carefully prepared cocktails, spirits, and the kind of atmosphere that turns an ordinary evening into a memorable one.</p>
+        </div>
+      </article>
+
+      <article class="exp-card exp-card-5 reveal reveal-delay-1">
+        <div class="img"><img src="https://images.unsplash.com/photo-1529543544282-ea99407407db?w=1200&q=85" alt="Friends enjoying a social gathering at a garden restaurant" loading="lazy" /></div>
+        <div class="content">
+          <span class="num">05 — Gatherings</span>
+          <h3>Made for Good Company.</h3>
+          <p>Whether it's a family dinner, a catch-up with friends, or a small celebration — Aloraa is a setting that brings people together.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     FOOD
+     ========================= -->
+<section class="food" id="food">
+  <div class="container">
+    <div class="food-layout">
+      <div class="food-intro reveal">
+        <span class="eyebrow">The Kitchen</span>
+        <h2 class="display display-lg" style="margin:1.5rem 0 1.75rem;">Flavours Worth <em style="font-style:italic;color:var(--olive);">Coming Back For.</em></h2>
+        <p class="lead lead-italic">A kitchen that draws from many traditions — and serves them all with care.</p>
+        <p class="body">From regional Maharashtrian favourites to Continental classics, Chinese preparations, slow-cooked kebabs, fragrant biryanis, and a dessert counter that finishes every meal on a high note — the menu at Aloraa is built to offer something for every table.</p>
+        <div class="cuisine-tags">
+          <span class="cuisine-tag">Maharashtrian</span>
+          <span class="cuisine-tag">Continental</span>
+          <span class="cuisine-tag">Chinese</span>
+          <span class="cuisine-tag">Kebabs</span>
+          <span class="cuisine-tag">Biryani</span>
+          <span class="cuisine-tag">Desserts</span>
+          <span class="cuisine-tag">Bar Food</span>
+        </div>
+        <a href="#menu" class="btn btn-outline-dark">Explore the Menu <span class="arrow"></span></a>
+      </div>
+      <div class="food-visual reveal reveal-delay-2">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1000&q=85" alt="Beautifully plated food at a garden restaurant" loading="lazy" />
+        <div class="caption">"A menu shaped by the seasons, the kitchen, and the guest at the table."</div>
+      </div>
+    </div>
+
+    <!-- Interactive Menu -->
+    <div class="menu-section" id="menu">
+      <div class="section-head center reveal">
+        <span class="eyebrow center">The Menu</span>
+        <h2 class="display display-md" style="margin-top:1.25rem;">Browse by Category</h2>
+      </div>
+
+      <div class="menu-tabs reveal" role="tablist">
+        <button class="menu-tab active" data-cat="starters" role="tab">Starters</button>
+        <button class="menu-tab" data-cat="main" role="tab">Main Course</button>
+        <button class="menu-tab" data-cat="indian" role="tab">Indian Specialities</button>
+        <button class="menu-tab" data-cat="continental" role="tab">Continental</button>
+        <button class="menu-tab" data-cat="chinese" role="tab">Chinese</button>
+        <button class="menu-tab" data-cat="kebabs" role="tab">Kebabs</button>
+        <button class="menu-tab" data-cat="biryani" role="tab">Biryani</button>
+        <button class="menu-tab" data-cat="desserts" role="tab">Desserts</button>
+      </div>
+
+      <div class="menu-panels">
+        <div class="menu-panel active" data-panel="starters">
+          <div class="menu-notice">
+            <div class="icon">✦</div>
+            <h4>Starters</h4>
+            <p>The full starters menu — including vegetarian and non-vegetarian options — is available at the restaurant. Please ask our team for today's recommendations.</p>
+            <div class="contact-line">Call +91 97306 99937 to enquire</div>
+          </div>
+        </div>
+        <div class="menu-panel" data-panel="main">
+          <div class="menu-notice">
+            <div class="icon">✦</div>
+            <h4>Main Course</h4>
+            <p>Our main course features a range of Indian, Continental and Asian preparations. Full menu with dietary indicators is available in-venue.</p>
+            <div class="contact-line">Call +91 97306 99937 to enquire</div>
+          </div>
+        </div>
+        <div class="menu-panel" data-panel="indian">
+          <div class="menu-notice">
+            <div class="icon">✦</div>
+            <h4>Indian Specialities</h4>
+            <p>Regional Indian dishes and kitchen specialities, prepared fresh to order.</p>
+            <div class="contact-line">Call +91 97306 99937 to enquire</div>
+          </div>
+        </div>
+        <div class="menu-panel" data-panel="continental">
+          <div class="menu-notice">
+            <div class="icon">✦</div>
+            <h4>Continental</h4>
+            <p>A selection of Continental classics and contemporary plates.</p>
+            <div class="contact-line">Call +91 97306 99937 to enquire</div>
+          </div>
+        </div>
+        <div class="menu-panel" data-panel="chinese">
+          <div class="menu-notice">
+            <div class="icon">✦</div>
+            <h4>Chinese</h4>
+            <p>Indo-Chinese favourites and traditional Chinese preparations.</p>
+            <div class="contact-line">Call +91 97306 99937 to enquire</div>
+          </div>
+        </div>
+        <div class="menu-panel" data-panel="kebabs">
+          <div class="menu-notice">
+            <div class="icon">✦</div>
+            <h4>Kebabs</h4>
+            <p>Charcoal-grilled kebabs and tandoor preparations.</p>
+            <div class="contact-line">Call +91 97306 99937 to enquire</div>
+          </div>
+        </div>
+        <div class="menu-panel" data-panel="biryani">
+          <div class="menu-notice">
+            <div class="icon">✦</div>
+            <h4>Biryani</h4>
+            <p>Slow-cooked biryanis, prepared in traditional style.</p>
+            <div class="contact-line">Call +91 97306 99937 to enquire</div>
+          </div>
+        </div>
+        <div class="menu-panel" data-panel="desserts">
+          <div class="menu-notice">
+            <div class="icon">✦</div>
+            <h4>Desserts</h4>
+            <p>Indulgent desserts to finish your meal.</p>
+            <div class="contact-line">Call +91 97306 99937 to enquire</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     BAR
+     ========================= -->
+<section class="bar" id="bar">
+  <div class="container">
+    <div class="bar-grid">
+      <div class="bar-visual reveal">
+        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=1000&q=85" alt="Craft cocktail being prepared at the Aloraa bar" loading="lazy" />
+        <span class="overlay-tag">The Bar</span>
+      </div>
+      <div class="bar-text reveal reveal-delay-2">
+        <span class="eyebrow dark">The Bar</span>
+        <h2 class="display display-lg">Good Drinks. <em style="font-style:italic;color:var(--gold-soft);">Great Company.</em></h2>
+        <p class="lead">Evenings at Aloraa are best enjoyed with a drink in hand — whether it's a signature cocktail, a classic spirit, or something refreshing to pair with your meal.</p>
+
+        <div class="bar-categories">
+          <div class="bar-cat"><div class="name">Signature Cocktails</div><div class="meta">House Specials</div></div>
+          <div class="bar-cat"><div class="name">Classic Cocktails</div><div class="meta">Timeless Preparations</div></div>
+          <div class="bar-cat"><div class="name">Spirits</div><div class="meta">Curated Selection</div></div>
+          <div class="bar-cat"><div class="name">Beer &amp; Wine</div><div class="meta">International &amp; Local</div></div>
+          <div class="bar-cat"><div class="name">Mocktails</div><div class="meta">Non-Alcoholic</div></div>
+          <div class="bar-cat"><div class="name">Beverages</div><div class="meta">Refreshments</div></div>
+        </div>
+
+        <p class="bar-notice">The full drinks menu — including brands, preparations, and pricing — is available at the venue. Please ask our bartenders for recommendations.</p>
+
+        <a href="#reservation" class="btn btn-outline">Explore the Drinks Menu <span class="arrow"></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     EVENTS
+     ========================= -->
+<section class="events" id="events">
+  <div class="container">
+    <div class="events-layout">
+      <div class="events-intro reveal">
+        <span class="eyebrow">Gatherings</span>
+        <h2 class="display display-lg" style="margin:1.5rem 0 1.75rem;">Make Every Gathering <em style="font-style:italic;color:var(--olive);">a Little More Special.</em></h2>
+        <p class="lead lead-italic">A setting designed for the moments that matter.</p>
+        <p class="body">From intimate family dinners to lively get-togethers with friends, Aloraa offers a warm and welcoming backdrop for a range of occasions. Let our team help you plan a visit that feels just right.</p>
+
+        <ul class="occasion-list">
+          <li>Family Gatherings</li>
+          <li>Birthday Celebrations</li>
+          <li>Friends' Get-Togethers</li>
+          <li>Group Dining Outings</li>
+          <li>Special Occasions</li>
+          <li>Social Brunches &amp; Evenings</li>
+        </ul>
+
+        <a href="#event-enquiry" class="btn btn-outline-dark">Plan Your Gathering <span class="arrow"></span></a>
+      </div>
+
+      <div class="events-visual reveal reveal-delay-2">
+        <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=1000&q=85" alt="Guests enjoying a celebration at a garden restaurant" loading="lazy" />
+        <div class="quote">"The best gatherings happen where the setting feels as considered as the company."</div>
+      </div>
+    </div>
+
+    <!-- Event Enquiry Form -->
+    <div class="form-card reveal" id="event-enquiry">
+      <h3>Plan Your Gathering</h3>
+      <p class="form-sub">Share a few details and our team will get back to you to discuss your occasion.</p>
+      <form id="eventForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ev-name">Full Name <span class="req">*</span></label>
+            <input type="text" id="ev-name" name="name" required />
+            <div class="error-msg">Please enter your name.</div>
+          </div>
+          <div class="form-group">
+            <label for="ev-phone">Phone <span class="req">*</span></label>
+            <input type="tel" id="ev-phone" name="phone" required />
+            <div class="error-msg">Please enter a valid phone number.</div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ev-email">Email</label>
+            <input type="email" id="ev-email" name="email" />
+            <div class="error-msg">Please enter a valid email.</div>
+          </div>
+          <div class="form-group">
+            <label for="ev-occasion">Type of Occasion <span class="req">*</span></label>
+            <select id="ev-occasion" name="occasion" required>
+              <option value="">Select an occasion</option>
+              <option>Family Gathering</option>
+              <option>Birthday Celebration</option>
+              <option>Friends' Get-Together</option>
+              <option>Group Dining</option>
+              <option>Special Occasion</option>
+              <option>Other</option>
+            </select>
+            <div class="error-msg">Please select an occasion.</div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ev-date">Preferred Date <span class="req">*</span></label>
+            <input type="date" id="ev-date" name="date" required />
+            <div class="error-msg">Please choose a future date.</div>
+          </div>
+          <div class="form-group">
+            <label for="ev-guests">Number of Guests <span class="req">*</span></label>
+            <input type="number" id="ev-guests" name="guests" min="1" max="100" required />
+            <div class="error-msg">Please enter number of guests.</div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="ev-requirements">Additional Requirements</label>
+          <textarea id="ev-requirements" name="requirements" rows="3" placeholder="Seating preference, dietary needs, or any other details..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">Send Enquiry <span class="arrow"></span></button>
+        <div class="form-success" id="eventSuccess">
+          <strong>Thank you.</strong>
+          Your gathering enquiry has been received. Our team will contact you shortly to discuss the details. This is an enquiry only — your booking is confirmed once the Aloraa team gets in touch.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     GALLERY
+     ========================= -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow center">Gallery</span>
+      <h2 class="display display-lg" style="margin-top:1.5rem;">A Glimpse Into Aloraa.</h2>
+    </div>
+
+    <div class="gallery-filters reveal" role="tablist">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="garden">Garden</button>
+      <button class="filter-btn" data-filter="gazebos">Gazebos</button>
+      <button class="filter-btn" data-filter="dining">Dining</button>
+      <button class="filter-btn" data-filter="food">Food</button>
+      <button class="filter-btn" data-filter="bar">Bar</button>
+      <button class="filter-btn" data-filter="events">Events</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item g-1" data-cat="garden" data-src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600&q=90">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=85" alt="Garden dining at Aloraa with warm lighting" loading="lazy" />
+        <div class="caption">The garden at dusk</div>
+      </div>
+      <div class="gallery-item g-2" data-cat="gazebos" data-src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1600&q=90">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=85" alt="Gazebo seating" loading="lazy" />
+        <div class="caption">Gazebo evenings</div>
+      </div>
+      <div class="gallery-item g-3" data-cat="food" data-src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1600&q=90">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=85" alt="Plated dish" loading="lazy" />
+        <div class="caption">From the kitchen</div>
+      </div>
+      <div class="gallery-item g-4" data-cat="bar" data-src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=1600&q=90">
+        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&q=85" alt="Cocktail at the bar" loading="lazy" />
+        <div class="caption">Signature cocktails</div>
+      </div>
+      <div class="gallery-item g-5" data-cat="dining" data-src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=1600&q=90">
+        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=600&q=85" alt="Indoor dining" loading="lazy" />
+        <div class="caption">Indoor dining</div>
+      </div>
+      <div class="gallery-item g-6" data-cat="food" data-src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=90">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=85" alt="Beautifully plated food" loading="lazy" />
+        <div class="caption">Plated with care</div>
+      </div>
+      <div class="gallery-item g-7" data-cat="events" data-src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=1600&q=90">
+        <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=800&q=85" alt="Celebration gathering" loading="lazy" />
+        <div class="caption">Moments together</div>
+      </div>
+      <div class="gallery-item g-8" data-cat="bar" data-src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1600&q=90">
+        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800&q=85" alt="Bar atmosphere" loading="lazy" />
+        <div class="caption">The bar at night</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lightbox-close" id="lbClose" aria-label="Close">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </button>
+  <button class="lightbox-prev" id="lbPrev" aria-label="Previous image">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <img id="lbImg" src="" alt="" />
+  <button class="lightbox-next" id="lbNext" aria-label="Next image">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+  <div class="lightbox-counter" id="lbCounter"></div>
+</div>
+
+<!-- =========================
+     WHY VISIT
+     ========================= -->
+<section class="why">
+  <div class="container">
+    <div class="why-head reveal">
+      <span class="eyebrow dark center">Why Aloraa</span>
+      <h2 class="display display-lg">Your Next Favourite Place <em style="font-style:italic;color:var(--gold-soft);">to Unwind.</em></h2>
+      <p class="lead">Six reasons guests return to Aloraa, again and again.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-item reveal">
+        <div class="num">01</div>
+        <h3>Garden-Inspired Atmosphere</h3>
+        <p>A lush, thoughtfully designed outdoor setting that feels like a quiet escape from the city.</p>
+      </div>
+      <div class="why-item reveal reveal-delay-1">
+        <div class="num">02</div>
+        <h3>Outdoor &amp; Gazebo Seating</h3>
+        <p>Choose between open-air garden tables or intimate gazebo seating for a more private experience.</p>
+      </div>
+      <div class="why-item reveal reveal-delay-2">
+        <div class="num">03</div>
+        <h3>Multi-Cuisine Kitchen</h3>
+        <p>From Maharashtrian to Continental, Chinese to biryanis — a menu that offers something for every guest.</p>
+      </div>
+      <div class="why-item reveal">
+        <div class="num">04</div>
+        <h3>Dedicated Bar Experience</h3>
+        <p>A full bar with cocktails, spirits, beer and wine — served in an atmosphere made for long evenings.</p>
+      </div>
+      <div class="why-item reveal reveal-delay-1">
+        <div class="num">05</div>
+        <h3>Comfortable Indoor Dining</h3>
+        <p>A refined indoor space for guests who prefer a climate-controlled setting without losing the ambience.</p>
+      </div>
+      <div class="why-item reveal reveal-delay-2">
+        <div class="num">06</div>
+        <h3>Made for Social Dining</h3>
+        <p>Whether it's a family dinner, a catch-up with friends, or a small celebration — Aloraa is built for gathering.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     RESERVATION
+     ========================= -->
+<section class="reservation" id="reservation">
+  <div class="container">
+    <div class="res-layout">
+      <div class="res-intro reveal">
+        <span class="eyebrow">Reservations</span>
+        <h2 class="display display-lg" style="margin:1.5rem 0 1.75rem;">Your Table <em style="font-style:italic;color:var(--olive);">Is Waiting.</em></h2>
+        <p class="lead lead-italic">Planning a relaxed lunch, an evening out, or a gathering with friends?</p>
+        <p class="body">Get in touch with the Aloraa team to plan your visit. Share a few details and we'll confirm your table.</p>
+
+        <div class="res-contact">
+          <div class="row">
+            <span class="label">Phone</span>
+            <span class="value"><a href="tel:+919730699937">+91 97306 99937</a></span>
+          </div>
+          <div class="row">
+            <span class="label">Hours</span>
+            <span class="value">Daily · 12:00 PM – 12:00 AM</span>
+          </div>
+          <div class="row">
+            <span class="label">Location</span>
+            <span class="value">Mahalunge, Pune</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="res-form reveal reveal-delay-2">
+        <h3>Request a Reservation</h3>
+        <p class="form-sub">This is a reservation enquiry. Your booking is confirmed once the Aloraa team contacts you.</p>
+        <form id="reservationForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rs-name">Full Name <span class="req">*</span></label>
+              <input type="text" id="rs-name" name="name" required />
+              <div class="error-msg">Please enter your name.</div>
+            </div>
+            <div class="form-group">
+              <label for="rs-phone">Phone Number <span class="req">*</span></label>
+              <input type="tel" id="rs-phone" name="phone" required />
+              <div class="error-msg">Please enter a valid phone number.</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="rs-email">Email Address</label>
+            <input type="email" id="rs-email" name="email" />
+            <div class="error-msg">Please enter a valid email.</div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rs-date">Preferred Date <span class="req">*</span></label>
+              <input type="date" id="rs-date" name="date" required />
+              <div class="error-msg">Please choose a future date.</div>
+            </div>
+            <div class="form-group">
+              <label for="rs-time">Preferred Time <span class="req">*</span></label>
+              <input type="time" id="rs-time" name="time" required />
+              <div class="error-msg">Please choose a time.</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="rs-guests">Number of Guests <span class="req">*</span></label>
+            <input type="number" id="rs-guests" name="guests" min="1" max="50" required />
+            <div class="error-msg">Please enter number of guests.</div>
+          </div>
+          <div class="form-group">
+            <label>Seating Preference</label>
+            <div class="seating-options">
+              <div class="seating-opt"><input type="radio" id="seat-garden" name="seating" value="Garden Seating" /><label for="seat-garden">Garden Seating</label></div>
+              <div class="seating-opt"><input type="radio" id="seat-gazebo" name="seating" value="Gazebo" /><label for="seat-gazebo">Gazebo</label></div>
+              <div class="seating-opt"><input type="radio" id="seat-indoor" name="seating" value="Indoor Seating" /><label for="seat-indoor">Indoor Seating</label></div>
+              <div class="seating-opt"><input type="radio" id="seat-none" name="seating" value="No Preference" checked /><label for="seat-none">No Preference</label></div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rs-occasion">Occasion</label>
+              <input type="text" id="rs-occasion" name="occasion" placeholder="Birthday, anniversary..." />
+            </div>
+            <div class="form-group">
+              <label for="rs-requests">Special Requests</label>
+              <input type="text" id="rs-requests" name="requests" placeholder="Dietary needs, high chair..." />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">Request a Reservation <span class="arrow"></span></button>
+          <div class="disclaimer">Your reservation is an enquiry until confirmed by the Aloraa team. We'll contact you to confirm availability and details.</div>
+          <div class="form-success" id="resSuccess">
+            <strong>Thank you.</strong>
+            Your reservation request has been received. The Aloraa team will contact you shortly to confirm your table.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     CONTACT
+     ========================= -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <span class="eyebrow">Visit Us</span>
+        <h2 class="display display-lg" style="margin:1.5rem 0 2rem;">Find Your Way <em style="font-style:italic;color:var(--olive);">to Aloraa.</em></h2>
+
+        <div class="info-block">
+          <div class="label">Address</div>
+          <div class="value">Behind Mercedes-Benz Showroom,<br/>near Vibgyor School Road,<br/>Mahalunge, Pune, Maharashtra 411045, India</div>
+        </div>
+        <div class="info-block">
+          <div class="label">Phone</div>
+          <div class="value"><a href="tel:+919730699937">+91 97306 99937</a></div>
+        </div>
+        <div class="info-block">
+          <div class="label">Opening Hours</div>
+          <div class="value">Daily · 12:00 PM – 12:00 AM</div>
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Aloraa+Garden+Kitchen+Bar+Mahalunge+Pune" target="_blank" rel="noopener" class="directions-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          Get Directions
+        </a>
+
+        <div class="map-embed">
+          <iframe
+            src="https://www.google.com/maps?q=Mahalunge+Pune+411045&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Aloraa Garden Kitchen & Bar location map"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="contact-form reveal reveal-delay-2">
+        <h3>Get in Touch</h3>
+        <p class="form-sub">Have a question or feedback? We'd love to hear from you.</p>
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="ct-name">Name <span class="req">*</span></label>
+            <input type="text" id="ct-name" name="name" required />
+            <div class="error-msg">Please enter your name.</div>
+          </div>
+          <div class="form-group">
+            <label for="ct-contact">Phone or Email <span class="req">*</span></label>
+            <input type="text" id="ct-contact" name="contact" required />
+            <div class="error-msg">Please enter a phone number or email.</div>
+          </div>
+          <div class="form-group">
+            <label for="ct-type">Enquiry Type</label>
+            <select id="ct-type" name="type">
+              <option>General Enquiry</option>
+              <option>Reservation</option>
+              <option>Feedback</option>
+              <option>Events &amp; Gatherings</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ct-message">Message <span class="req">*</span></label>
+            <textarea id="ct-message" name="message" rows="4" required></textarea>
+            <div class="error-msg">Please enter your message.</div>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">Send Message <span class="arrow"></span></button>
+          <div class="form-success" id="contactSuccess">
+            <strong>Thank you.</strong>
+            Your message has been received. We'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     FOOTER
+     ========================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-name">ALORAA</div>
+        <div class="brand-tag">Garden Kitchen &amp; Bar</div>
+        <p>A garden-inspired kitchen and bar in Mahalunge, Pune — where great food, refreshing drinks, and beautiful surroundings come together.</p>
+        <a href="#reservation" class="footer-reserve">Reserve a Table</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#food">Food &amp; Drinks</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Food &amp; Drinks</h4>
+        <ul>
+          <li><a href="#menu">The Menu</a></li>
+          <li><a href="#bar">The Bar</a></li>
+          <li><a href="#food">Indian Specialities</a></li>
+          <li><a href="#food">Continental</a></li>
+          <li><a href="#food">Kebabs &amp; Biryani</a></li>
+          <li><a href="#food">Desserts</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <div class="info-line"><strong>Address</strong>Behind Mercedes-Benz Showroom, Mahalunge, Pune 411045</div>
+        <div class="info-line"><strong>Phone</strong><a href="tel:+919730699937">+91 97306 99937</a></div>
+        <div class="info-line"><strong>Hours</strong>Daily · 12:00 PM – 12:00 AM</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-tagline">Good food. Beautiful surroundings. Moments worth remembering.</div>
+      <div class="footer-copy">© <span id="year"></span> Aloraa Garden Kitchen &amp; Bar. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<!-- =========================
+     FLOATING CONTROLS
+     ========================= -->
+<div class="floating-controls" id="floatingControls">
+  <a href="https://wa.me/919730699937?text=Hi%20Aloraa%2C%20I%20would%20like%20to%20enquire%20about%20a%20table%20reservation." target="_blank" rel="noopener" class="float-btn whatsapp" aria-label="Chat on WhatsApp">
+    <span class="tooltip">WhatsApp</span>
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+  <a href="tel:+919730699937" class="float-btn phone" aria-label="Call Aloraa">
+    <span class="tooltip">Call Us</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+  </a>
+  <button class="float-btn top" id="toTop" aria-label="Back to top">
+    <span class="tooltip">Top</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+</div>
+
+<script>
+/* =========================
+   CONFIG
+   ========================= */
+const CONFIG = {
+  whatsappNumber: '919730699937',
+  whatsappMessage: 'Hi Aloraa, I would like to enquire about a table reservation.',
+  phone: '+919730699937',
+  mapQuery: 'Aloraa+Garden+Kitchen+Bar+Mahalunge+Pune',
+  // If a menu PDF link is available, set it here:
+  menuPdfUrl: null,
+  // If a reservation backend API is available, set it here:
+  reservationApiEndpoint: null
+};
+
+/* =========================
+   HEADER SCROLL
+   ========================= */
+const header = document.getElementById('siteHeader');
+const hero = document.querySelector('.hero');
+const floating = document.getElementById('floatingControls');
+
+const onScroll = () => {
+  const y = window.scrollY;
+  header.classList.toggle('scrolled', y > 80);
+  floating.classList.toggle('visible', y > 500);
+};
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+// Hero loaded animation
+window.addEventListener('load', () => hero.classList.add('loaded'));
+
+/* =========================
+   MOBILE MENU
+   ========================= */
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+const navCta = document.getElementById('navCta');
+
+menuToggle.addEventListener('click', () => {
+  const open = navLinks.classList.toggle('mobile-open');
+  navCta.classList.toggle('mobile-open', open);
+  menuToggle.classList.toggle('open', open);
+  menuToggle.setAttribute('aria-expanded', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    if (navLinks.classList.contains('mobile-open')) {
+      navLinks.classList.remove('mobile-open');
+      navCta.classList.remove('mobile-open');
+      menuToggle.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+  });
+});
+
+/* =========================
+   SMOOTH SCROLL
+   ========================= */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const id = a.getAttribute('href');
+    if (id.length > 1) {
+      const target = document.querySelector(id);
+      if (target) {
+        e.preventDefault();
+        const offset = header.offsetHeight + 10;
+        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    }
+  });
+});
+
+/* =========================
+   REVEAL ON SCROLL
+   ========================= */
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+/* =========================
+   MENU TABS
+   ========================= */
+const menuTabs = document.querySelectorAll('.menu-tab');
+const menuPanels = document.querySelectorAll('.menu-panel');
+menuTabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    const cat = tab.dataset.cat;
+    menuTabs.forEach(t => t.classList.remove('active'));
+    menuPanels.forEach(p => p.classList.remove('active'));
+    tab.classList.add('active');
+    document.querySelector(`.menu-panel[data-panel="${cat}"]`).classList.add('active');
+  });
+});
+
+/* =========================
+   GALLERY FILTER
+   ========================= */
+const filterBtns = document.querySelectorAll('.filter-btn');
+const galleryItems = document.querySelectorAll('.gallery-item');
+
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const filter = btn.dataset.filter;
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    galleryItems.forEach(item => {
+      const cat = item.dataset.cat;
+      if (filter === 'all' || cat === filter) {
+        item.classList.remove('hidden');
+      } else {
+        item.classList.add('hidden');
+      }
+    });
+  });
+});
+
+/* =========================
+   LIGHTBOX
+   ========================= */
+const lightbox = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbClose = document.getElementById('lbClose');
+const lbPrev = document.getElementById('lbPrev');
+const lbNext = document.getElementById('lbNext');
+const lbCounter = document.getElementById('lbCounter');
+let currentLbIndex = 0;
+let visibleItems = [];
+
+function openLightbox(index) {
+  visibleItems = Array.from(galleryItems).filter(i => !i.classList.contains('hidden'));
+  currentLbIndex = index;
+  updateLightbox();
+  lightbox.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  lightbox.classList.remove('open');
+  document.body.style.overflow = '';
+}
+function updateLightbox() {
+  const item = visibleItems[currentLbIndex];
+  if (!item) return;
+  lbImg.src = item.dataset.src;
+  lbImg.alt = item.querySelector('img').alt;
+  lbCounter.textContent = `${currentLbIndex + 1} / ${visibleItems.length}`;
+}
+function nextLb() {
+  currentLbIndex = (currentLbIndex + 1) % visibleItems.length;
+  updateLightbox();
+}
+function prevLb() {
+  currentLbIndex = (currentLbIndex - 1 + visibleItems.length) % visibleItems.length;
+  updateLightbox();
+}
+
+galleryItems.forEach((item, idx) => {
+  item.addEventListener('click', () => {
+    const visIdx = Array.from(galleryItems).filter(i => !i.classList.contains('hidden')).indexOf(item);
+    openLightbox(visIdx >= 0 ? visIdx : 0);
+  });
+});
+
+lbClose.addEventListener('click', closeLightbox);
+lbNext.addEventListener('click', nextLb);
+lbPrev.addEventListener('click', prevLb);
+lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+document.addEventListener('keydown', e => {
+  if (!lightbox.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowRight') nextLb();
+  if (e.key === 'ArrowLeft') prevLb();
+});
+
+/* =========================
+   FORM VALIDATION
+   ========================= */
+function validateField(input) {
+  const group = input.closest('.form-group');
+  if (!group) return true;
+  let valid = true;
+  const val = input.value.trim();
+
+  if (input.required && !val) valid = false;
+  if (input.type === 'email' && val && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) valid = false;
+  if (input.type === 'tel' && input.required && val && !/^[\d\s+\-()]{7,}$/.test(val)) valid = false;
+  if (input.type === 'date' && input.required) {
+    const today = new Date();
+    today.setHours(0,0,0,0);
+    const sel = new Date(val);
+    if (sel < today) valid = false;
+  }
+  if (input.type === 'number' && input.required) {
+    const n = parseInt(val, 10);
+    if (isNaN(n) || n < (parseInt(input.min,10) || 1)) valid = false;
+  }
+
+  group.classList.toggle('has-error', !valid);
+  return valid;
+}
+
+function handleSubmit(form, successId) {
+  const inputs = form.querySelectorAll('input, select, textarea');
+  let allValid = true;
+  inputs.forEach(i => {
+    if (!validateField(i)) allValid = false;
+  });
+  if (!allValid) return;
+
+  // Show success (static fallback)
+  const success = document.getElementById(successId);
+  if (success) {
+    success.classList.add('show');
+    success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  form.reset();
+
+  // If a backend is configured, POST data
+  if (CONFIG.reservationApiEndpoint && form.id === 'reservationForm') {
+    const data = Object.fromEntries(new FormData(form));
+    fetch(CONFIG.reservationApiEndpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    }).catch(() => {});
+  }
+}
+
+// Live validation on blur
+document.querySelectorAll('input, select, textarea').forEach(input => {
+  input.addEventListener('blur', () => validateField(input));
+  input.addEventListener('input', () => {
+    const group = input.closest('.form-group');
+    if (group && group.classList.contains('has-error')) validateField(input);
+  });
+});
+
+// Set min date for date inputs
+const today = new Date().toISOString().split('T')[0];
+document.querySelectorAll('input[type="date"]').forEach(i => i.setAttribute('min', today));
+
+document.getElementById('reservationForm').addEventListener('submit', e => {
+  e.preventDefault();
+  handleSubmit(e.target, 'resSuccess');
+});
+document.getElementById('eventForm').addEventListener('submit', e => {
+  e.preventDefault();
+  handleSubmit(e.target, 'eventSuccess');
+});
+document.getElementById('contactForm').addEventListener('submit', e => {
+  e.preventDefault();
+  handleSubmit(e.target, 'contactSuccess');
+});
+
+/* =========================
+   BACK TO TOP
+   ========================= */
+document.getElementById('toTop').addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* =========================
+   FOOTER YEAR
+   ========================= */
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* =========================
+   PARALLAX HERO (subtle)
+   ========================= */
+const heroBg = document.querySelector('.hero-bg img');
+const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!prefersReduced && heroBg) {
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (y < window.innerHeight) {
+      heroBg.style.transform = `scale(${1 + y * 0.0002}) translateY(${y * 0.25}px)`;
+    }
+  }, { passive: true });
+}
+</script>
+
+</body>
+</html>
