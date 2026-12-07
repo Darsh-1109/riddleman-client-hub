@@ -1,0 +1,2237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brunch Bar Cafe Thane | Unlimited Brunch & Breakfast</title>
+    <meta name="description" content="Discover Brunch Bar Cafe in Manpada, Thane. Enjoy a retro-inspired cafe experience with unlimited breakfast, American and English favourites, Continental and Oriental dishes.">
+    <meta name="keywords" content="Brunch cafe in Thane, Breakfast cafe in Thane, Unlimited breakfast in Thane, Cafe in Manpada, Brunch near Ghodbunder Road, American breakfast in Thane, English breakfast in Thane, Retro cafe in Thane">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Brunch Bar Cafe Thane | Unlimited Brunch & Breakfast">
+    <meta property="og:description" content="Your retro-inspired brunch destination in Manpada, Thane. Good Food. Great Moods. Timeless Vibes.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://brunchbarcafe.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Brunch Bar Cafe",
+      "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Unique Vistas, Neelkanth Greens Road, opposite Satyam Ford Service Center, Manpada",
+        "addressLocality": "Thane",
+        "addressRegion": "Maharashtra",
+        "postalCode": "400610",
+        "addressCountry": "IN"
+      },
+      "telephone": "+919619551000",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "08:30",
+          "closes": "01:30"
+        }
+      ],
+      "servesCuisine": ["American", "English", "Continental", "Oriental", "Cafe"],
+      "priceRange": "₹₹"
+    }
+    </script>
+
+    <style>
+        /* =========================================
+           CSS VARIABLES & RESET
+           ========================================= */
+        :root {
+            --cherry-red: #C83B35;
+            --butter-yellow: #F5D66E;
+            --warm-cream: #FFF5E5;
+            --dark-espresso: #30231F;
+            --muted-teal: #557E7A;
+            --soft-peach: #E9A98C;
+            --white: #FFFFFF;
+            
+            --font-display: 'Anton', sans-serif;
+            --font-accent: 'Fraunces', serif;
+            --font-body: 'DM Sans', sans-serif;
+            
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 4rem;
+            --spacing-xl: 6rem;
+            
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+            --radius-pill: 50px;
+            
+            --shadow-sm: 0 2px 8px rgba(48, 35, 31, 0.08);
+            --shadow-md: 0 8px 24px rgba(48, 35, 31, 0.12);
+            --shadow-lg: 0 16px 48px rgba(48, 35, 31, 0.16);
+            
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--warm-cream);
+            color: var(--dark-espresso);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* =========================================
+           TYPOGRAPHY
+           ========================================= */
+        h1, h2, h3, h4 {
+            font-family: var(--font-display);
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+            line-height: 1.1;
+        }
+
+        h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); }
+        h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
+        h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+        
+        .font-accent {
+            font-family: var(--font-accent);
+            text-transform: none;
+            font-weight: 600;
+        }
+
+        .text-red { color: var(--cherry-red); }
+        .text-yellow { color: var(--butter-yellow); }
+        .text-teal { color: var(--muted-teal); }
+        .bg-cream { background-color: var(--warm-cream); }
+        .bg-espresso { background-color: var(--dark-espresso); color: var(--warm-cream); }
+        .bg-red { background-color: var(--cherry-red); color: var(--white); }
+
+        /* =========================================
+           UTILITY CLASSES
+           ========================================= */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+
+        .section-padding {
+            padding: var(--spacing-xl) 0;
+        }
+
+        .text-center { text-align: center; }
+        
+        .badge {
+            display: inline-block;
+            padding: 0.5rem 1.25rem;
+            border-radius: var(--radius-pill);
+            font-family: var(--font-accent);
+            font-weight: 700;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .badge-yellow {
+            background-color: var(--butter-yellow);
+            color: var(--dark-espresso);
+        }
+
+        .badge-red {
+            background-color: var(--cherry-red);
+            color: var(--white);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            border-radius: var(--radius-pill);
+            font-family: var(--font-body);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .btn-primary {
+            background-color: var(--cherry-red);
+            color: var(--white);
+            box-shadow: 0 4px 12px rgba(200, 59, 53, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: #a82e29;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(200, 59, 53, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: var(--dark-espresso);
+            color: var(--warm-cream);
+        }
+
+        .btn-secondary:hover {
+            background-color: #1a1210;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--dark-espresso);
+            color: var(--dark-espresso);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--dark-espresso);
+            color: var(--warm-cream);
+        }
+
+        /* Checkerboard pattern */
+        .checkerboard {
+            background-color: var(--warm-cream);
+            background-image: 
+                linear-gradient(45deg, var(--butter-yellow) 25%, transparent 25%), 
+                linear-gradient(-45deg, var(--butter-yellow) 25%, transparent 25%), 
+                linear-gradient(45deg, transparent 75%, var(--butter-yellow) 75%), 
+                linear-gradient(-45deg, transparent 75%, var(--butter-yellow) 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+            opacity: 0.3;
+        }
+
+        /* =========================================
+           HEADER & NAVIGATION
+           ========================================= */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: var(--transition);
+            padding: 1rem 0;
+        }
+
+        .header.scrolled {
+            background-color: rgba(255, 245, 229, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-sm);
+            padding: 0.75rem 0;
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .logo-main {
+            font-family: var(--font-display);
+            font-size: 1.75rem;
+            color: var(--dark-espresso);
+            line-height: 1;
+            letter-spacing: 0.05em;
+        }
+
+        .logo-sub {
+            font-family: var(--font-accent);
+            font-size: 0.65rem;
+            letter-spacing: 0.2em;
+            color: var(--cherry-red);
+            font-weight: 700;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.95rem;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--cherry-red);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--dark-espresso);
+            cursor: pointer;
+        }
+
+        /* =========================================
+           HERO SECTION
+           ========================================= */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background-color: var(--warm-cream);
+            overflow: hidden;
+            padding-top: 80px;
+        }
+
+        .hero-bg-pattern {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: radial-gradient(circle at top right, var(--soft-peach) 0%, transparent 60%);
+            opacity: 0.4;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        .hero-text {
+            padding: var(--spacing-md) 0;
+        }
+
+        .hero-eyebrow {
+            display: inline-block;
+            font-family: var(--font-accent);
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 0.15em;
+            color: var(--muted-teal);
+            margin-bottom: var(--spacing-sm);
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            margin-bottom: var(--spacing-md);
+            color: var(--dark-espresso);
+        }
+
+        .hero h1 span {
+            color: var(--cherry-red);
+            display: block;
+        }
+
+        .hero-description {
+            font-size: 1.125rem;
+            color: #5a4a45;
+            margin-bottom: var(--spacing-md);
+            max-width: 500px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: var(--spacing-sm);
+            flex-wrap: wrap;
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+        }
+
+        .hero-image {
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            transform: rotate(2deg);
+            transition: var(--transition);
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .hero-image:hover {
+            transform: rotate(0deg) scale(1.02);
+        }
+
+        .retro-sticker {
+            position: absolute;
+            bottom: -20px;
+            left: -20px;
+            background-color: var(--butter-yellow);
+            color: var(--dark-espresso);
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            line-height: 1.1;
+            box-shadow: var(--shadow-md);
+            transform: rotate(-15deg);
+            border: 3px solid var(--dark-espresso);
+            z-index: 3;
+        }
+
+        .retro-sticker span {
+            font-family: var(--font-accent);
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+        }
+
+        /* =========================================
+           OUR STORY SECTION
+           ========================================= */
+        .story-section {
+            background-color: var(--white);
+        }
+
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        .story-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-sm);
+        }
+
+        .story-img {
+            border-radius: var(--radius-md);
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .story-img:first-child {
+            transform: translateY(2rem);
+        }
+
+        .story-content h2 {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .story-content p {
+            margin-bottom: var(--spacing-sm);
+            font-size: 1.05rem;
+            color: #5a4a45;
+        }
+
+        .story-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-sm);
+            margin-top: var(--spacing-md);
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 500;
+        }
+
+        .feature-item i {
+            color: var(--cherry-red);
+            font-size: 1.25rem;
+        }
+
+        /* =========================================
+           UNLIMITED BRUNCH SECTION
+           ========================================= */
+        .unlimited-section {
+            background-color: var(--dark-espresso);
+            color: var(--warm-cream);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .unlimited-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(var(--cherry-red) 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.1;
+        }
+
+        .unlimited-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-lg);
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .unlimited-content h2 {
+            color: var(--butter-yellow);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .unlimited-content p {
+            font-size: 1.125rem;
+            margin-bottom: var(--spacing-md);
+            opacity: 0.9;
+        }
+
+        .unlimited-details {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius-md);
+            padding: var(--spacing-md);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.75rem 0;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
+        }
+
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+
+        .detail-label {
+            font-family: var(--font-accent);
+            color: var(--soft-peach);
+        }
+
+        .detail-value {
+            font-weight: 700;
+            color: var(--white);
+        }
+
+        .unlimited-image {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            border: 4px solid var(--butter-yellow);
+        }
+
+        .unlimited-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .unlimited-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* =========================================
+           MENU SECTION
+           ========================================= */
+        .menu-section {
+            background-color: var(--warm-cream);
+        }
+
+        .menu-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto var(--spacing-lg);
+        }
+
+        .menu-tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .menu-tab {
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-pill);
+            background-color: transparent;
+            border: 2px solid var(--dark-espresso);
+            color: var(--dark-espresso);
+            font-family: var(--font-body);
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .menu-tab:hover,
+        .menu-tab.active {
+            background-color: var(--dark-espresso);
+            color: var(--warm-cream);
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: var(--spacing-md);
+        }
+
+        .menu-category {
+            display: none;
+        }
+
+        .menu-category.active {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: var(--spacing-md);
+            animation: fadeIn 0.4s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .menu-card {
+            background-color: var(--white);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .menu-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .menu-card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .menu-card-content {
+            padding: var(--spacing-md);
+        }
+
+        .menu-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 0.5rem;
+        }
+
+        .menu-card-title {
+            font-family: var(--font-accent);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--dark-espresso);
+        }
+
+        .menu-card-price {
+            font-family: var(--font-display);
+            color: var(--cherry-red);
+            font-size: 1.1rem;
+        }
+
+        .menu-card-desc {
+            font-size: 0.9rem;
+            color: #6b5b56;
+            line-height: 1.5;
+        }
+
+        .veg-indicator {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            border: 2px solid #2e7d32;
+            margin-right: 6px;
+            position: relative;
+        }
+        .veg-indicator::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 8px;
+            height: 8px;
+            background-color: #2e7d32;
+            border-radius: 50%;
+        }
+
+        .non-veg-indicator {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            border: 2px solid var(--cherry-red);
+            margin-right: 6px;
+            position: relative;
+        }
+        .non-veg-indicator::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 8px;
+            height: 8px;
+            background-color: var(--cherry-red);
+            border-radius: 50%;
+        }
+
+        /* =========================================
+           SIGNATURE FOOD SHOWCASE
+           ========================================= */
+        .showcase-section {
+            background-color: var(--white);
+        }
+
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, 250px);
+            gap: var(--spacing-sm);
+        }
+
+        .showcase-item {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .showcase-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .showcase-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .showcase-item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+        .showcase-item:nth-child(2) { grid-column: span 1; }
+        .showcase-item:nth-child(3) { grid-column: span 1; }
+        .showcase-item:nth-child(4) { grid-column: span 2; }
+
+        .showcase-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: var(--spacing-md);
+            background: linear-gradient(to top, rgba(48, 35, 31, 0.8), transparent);
+            color: var(--white);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .showcase-item:hover .showcase-overlay {
+            opacity: 1;
+        }
+
+        /* =========================================
+           ATMOSPHERE SECTION
+           ========================================= */
+        .atmosphere-section {
+            background-color: var(--muted-teal);
+            color: var(--white);
+            position: relative;
+        }
+
+        .atmosphere-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        .atmosphere-image {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            border: 8px solid var(--white);
+        }
+
+        .atmosphere-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .atmosphere-content h2 {
+            color: var(--butter-yellow);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .atmosphere-content p {
+            font-size: 1.125rem;
+            opacity: 0.9;
+            margin-bottom: var(--spacing-md);
+        }
+
+        /* =========================================
+           OCCASIONS SECTION
+           ========================================= */
+        .occasions-section {
+            background-color: var(--warm-cream);
+        }
+
+        .occasions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-md);
+        }
+
+        .occasion-card {
+            background-color: var(--white);
+            border-radius: var(--radius-md);
+            padding: var(--spacing-md);
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border-top: 4px solid var(--butter-yellow);
+        }
+
+        .occasion-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .occasion-icon {
+            width: 60px;
+            height: 60px;
+            background-color: var(--warm-cream);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--spacing-sm);
+            font-size: 1.5rem;
+            color: var(--cherry-red);
+        }
+
+        .occasion-card h3 {
+            font-family: var(--font-accent);
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+            text-transform: none;
+        }
+
+        .occasion-card p {
+            font-size: 0.95rem;
+            color: #6b5b56;
+        }
+
+        /* =========================================
+           GALLERY SECTION
+           ========================================= */
+        .gallery-section {
+            background-color: var(--white);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: var(--spacing-sm);
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            cursor: pointer;
+            aspect-ratio: 1;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background-color: rgba(48, 35, 31, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay i {
+            color: var(--white);
+            font-size: 2rem;
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(48, 35, 31, 0.95);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: var(--spacing-md);
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-img {
+            max-width: 90%;
+            max-height: 85vh;
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 2rem;
+            cursor: pointer;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .lightbox-close:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 2rem;
+            cursor: pointer;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .lightbox-nav:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .lightbox-prev { left: 20px; }
+        .lightbox-next { right: 20px; }
+
+        /* =========================================
+           REVIEWS SECTION
+           ========================================= */
+        .reviews-section {
+            background-color: var(--warm-cream);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-md);
+        }
+
+        .review-card {
+            background-color: var(--white);
+            padding: var(--spacing-md);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            position: relative;
+        }
+
+        .review-card::before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-family: var(--font-display);
+            font-size: 4rem;
+            color: var(--butter-yellow);
+            opacity: 0.5;
+            line-height: 1;
+        }
+
+        .review-text {
+            font-style: italic;
+            margin-bottom: var(--spacing-sm);
+            color: #5a4a45;
+            position: relative;
+            z-index: 1;
+        }
+
+        .review-author {
+            font-weight: 700;
+            color: var(--dark-espresso);
+        }
+
+        .review-source {
+            font-size: 0.85rem;
+            color: var(--muted-teal);
+        }
+
+        /* =========================================
+           RESERVATION SECTION
+           ========================================= */
+        .reservation-section {
+            background-color: var(--cherry-red);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .reservation-section h2 {
+            color: var(--white);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .reservation-section p {
+            font-size: 1.125rem;
+            opacity: 0.9;
+            margin-bottom: var(--spacing-lg);
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .reservation-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: var(--spacing-md);
+        }
+
+        .reservation-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem 2rem;
+            background-color: var(--white);
+            color: var(--cherry-red);
+            border-radius: var(--radius-pill);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: var(--transition);
+            box-shadow: var(--shadow-md);
+        }
+
+        .reservation-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            background-color: var(--butter-yellow);
+            color: var(--dark-espresso);
+        }
+
+        .reservation-btn i {
+            font-size: 1.25rem;
+        }
+
+        /* =========================================
+           CONTACT SECTION
+           ========================================= */
+        .contact-section {
+            background-color: var(--dark-espresso);
+            color: var(--warm-cream);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-lg);
+        }
+
+        .contact-info h2 {
+            color: var(--butter-yellow);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .contact-detail {
+            display: flex;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .contact-detail i {
+            color: var(--cherry-red);
+            font-size: 1.25rem;
+            margin-top: 4px;
+        }
+
+        .contact-detail h4 {
+            font-family: var(--font-accent);
+            font-size: 1.1rem;
+            margin-bottom: 0.25rem;
+            text-transform: none;
+        }
+
+        .contact-detail p, .contact-detail a {
+            color: rgba(255, 245, 229, 0.8);
+            transition: var(--transition);
+        }
+
+        .contact-detail a:hover {
+            color: var(--butter-yellow);
+        }
+
+        .hours-list {
+            margin-top: var(--spacing-md);
+        }
+
+        .hours-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.95rem;
+        }
+
+        .map-container {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            height: 100%;
+            min-height: 400px;
+            box-shadow: var(--shadow-lg);
+            border: 4px solid var(--butter-yellow);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* =========================================
+           FOOTER
+           ========================================= */
+        .footer {
+            background-color: #1a1210;
+            color: rgba(255, 245, 229, 0.7);
+            padding: var(--spacing-lg) 0 var(--spacing-md);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .footer-brand .logo-main {
+            color: var(--white);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .footer-brand p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .footer-social {
+            display: flex;
+            gap: var(--spacing-sm);
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            transition: var(--transition);
+        }
+
+        .footer-social a:hover {
+            background-color: var(--cherry-red);
+            transform: translateY(-2px);
+        }
+
+        .footer h4 {
+            font-family: var(--font-accent);
+            color: var(--white);
+            font-size: 1.1rem;
+            margin-bottom: var(--spacing-md);
+            text-transform: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--butter-yellow);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: var(--spacing-md);
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .footer-tagline {
+            font-family: var(--font-accent);
+            color: var(--butter-yellow);
+            font-size: 1.1rem;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        /* =========================================
+           BACK TO TOP BUTTON
+           ========================================= */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--cherry-red);
+            color: var(--white);
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            box-shadow: var(--shadow-md);
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            z-index: 900;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: #a82e29;
+            transform: translateY(-4px);
+        }
+
+        /* =========================================
+           SCROLL ANIMATIONS
+           ========================================= */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* =========================================
+           RESPONSIVE DESIGN
+           ========================================= */
+        @media (max-width: 992px) {
+            .hero-content,
+            .story-grid,
+            .unlimited-grid,
+            .atmosphere-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-image-wrapper {
+                order: -1;
+            }
+
+            .hero-image {
+                height: 350px;
+            }
+
+            .story-images {
+                order: -1;
+            }
+
+            .showcase-grid {
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: auto;
+            }
+
+            .showcase-item:nth-child(1) { grid-column: span 2; grid-row: span 1; }
+            .showcase-item:nth-child(4) { grid-column: span 2; }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                max-width: 300px;
+                height: 100vh;
+                background-color: var(--warm-cream);
+                flex-direction: column;
+                padding: 5rem 2rem 2rem;
+                box-shadow: var(--shadow-lg);
+                transition: var(--transition);
+                gap: 1.5rem;
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .mobile-toggle {
+                display: block;
+                z-index: 1001;
+            }
+
+            .hero {
+                padding-top: 100px;
+                min-height: auto;
+                padding-bottom: var(--spacing-xl);
+            }
+
+            .retro-sticker {
+                width: 100px;
+                height: 100px;
+                font-size: 0.8rem;
+                bottom: -10px;
+                left: -10px;
+            }
+
+            .showcase-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .showcase-item:nth-child(1),
+            .showcase-item:nth-child(4) {
+                grid-column: span 1;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .footer-social {
+                justify-content: center;
+            }
+
+            .reservation-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .reservation-btn {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-main">BRUNCH BAR</span>
+                <span class="logo-sub">BRUNCH · FOOD · GOOD TIMES</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#hero" class="active">Home</a></li>
+                    <li><a href="#story">Our Story</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#unlimited-brunch">Unlimited Brunch</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#reservations" class="btn btn-primary">Book a Table</a></li>
+                </ul>
+            </nav>
+            
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg-pattern"></div>
+            <div class="container hero-content">
+                <div class="hero-text fade-in">
+                    <span class="hero-eyebrow">Your Retro Brunch Spot in Thane</span>
+                    <h1>Brunch Better. <span>Live Louder.</span></h1>
+                    <p class="hero-description">From unlimited breakfast favourites to Continental and Oriental delights, discover a cafe experience made for good food, great company and unforgettable moments.</p>
+                    <div class="hero-buttons">
+                        <a href="#reservations" class="btn btn-primary">Book Your Table</a>
+                        <a href="#menu" class="btn btn-outline">Explore Our Menu</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper fade-in">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Delicious brunch spread with pancakes, coffee, and fresh fruits at Brunch Bar Cafe" class="hero-image" loading="eager">
+                    <div class="retro-sticker">
+                        <span>GOOD FOOD.</span>
+                        ALL DAY<br>VIBES.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story Section -->
+        <section class="section-padding story-section" id="story">
+            <div class="container">
+                <div class="story-grid">
+                    <div class="story-images fade-in">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" alt="Retro cafe interior with warm lighting" class="story-img" loading="lazy">
+                        <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=600&q=80" alt="French toast and coffee breakfast plate" class="story-img" loading="lazy">
+                    </div>
+                    <div class="story-content fade-in">
+                        <span class="badge badge-yellow" style="margin-bottom: 1rem;">Our Story</span>
+                        <h2>More Than Just A Breakfast Spot.</h2>
+                        <p>Some places are made for quick coffee. Others are made for memorable meals. At Brunch Bar Cafe, we bring together a retro-inspired atmosphere, satisfying brunch favourites and a menu that gives everyone something to look forward to.</p>
+                        <p>Whether you're craving a classic American breakfast, hearty English favourites, or exploring our Continental and Oriental options, our comfortable setting is designed for catching up with friends and family.</p>
+                        
+                        <div class="story-features">
+                            <div class="feature-item">
+                                <i class="fas fa-coffee"></i>
+                                <span>Retro-Themed Setting</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-utensils"></i>
+                                <span>American & English Breakfast</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-globe-asia"></i>
+                                <span>Continental & Oriental</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-users"></i>
+                                <span>Perfect for Groups</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unlimited Brunch Section -->
+        <section class="section-padding unlimited-section" id="unlimited-brunch">
+            <div class="container">
+                <div class="unlimited-grid">
+                    <div class="unlimited-content fade-in">
+                        <span class="badge badge-red" style="margin-bottom: 1rem;">Primary Experience</span>
+                        <h2>Brunch Without Limits.</h2>
+                        <p>Make your mornings and afternoons more delicious with our unlimited breakfast experience, featuring American and English breakfast favourites.</p>
+                        
+                        <div class="unlimited-details">
+                            <div class="detail-row">
+                                <span class="detail-label">Price</span>
+                                <span class="detail-value">Starting at ₹639</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Days</span>
+                                <span class="detail-value">Monday to Friday</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Timings</span>
+                                <span class="detail-value">8:30 AM – 11:30 AM</span>
+                            </div>
+                        </div>
+                        
+                        <a href="#reservations" class="btn btn-primary">Reserve Your Brunch Experience</a>
+                    </div>
+                    <div class="unlimited-image fade-in">
+                        <img src="https://images.unsplash.com/photo-1533089862017-5614ec95e214?auto=format&fit=crop&w=800&q=80" alt="Unlimited breakfast platter with eggs, sausages, and toast" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="section-padding menu-section" id="menu">
+            <div class="container">
+                <div class="menu-header fade-in">
+                    <span class="badge badge-yellow" style="margin-bottom: 1rem;">Our Menu</span>
+                    <h2>A Menu Full of Good Ideas.</h2>
+                    <p>From breakfast classics to international cafe favourites, find something worth coming back for.</p>
+                </div>
+
+                <div class="menu-tabs fade-in" role="tablist">
+                    <button class="menu-tab active" data-category="american" role="tab" aria-selected="true">American</button>
+                    <button class="menu-tab" data-category="english" role="tab" aria-selected="false">English</button>
+                    <button class="menu-tab" data-category="continental" role="tab" aria-selected="false">Continental</button>
+                    <button class="menu-tab" data-category="oriental" role="tab" aria-selected="false">Oriental</button>
+                    <button class="menu-tab" data-category="pancakes" role="tab" aria-selected="false">Pancakes & Sweets</button>
+                    <button class="menu-tab" data-category="beverages" role="tab" aria-selected="false">Beverages</button>
+                </div>
+
+                <div class="menu-content fade-in">
+                    <!-- American -->
+                    <div class="menu-category active" id="american" role="tabpanel">
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80" alt="Classic American breakfast" class="menu-card-image" loading="lazy">
+                            <div class="menu-card-content">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title"><span class="non-veg-indicator"></span>Classic American Plate</h4>
+                                    <span class="menu-card-price">₹450</span>
+                                </div>
+                                <p class="menu-card-desc">Scrambled eggs, crispy bacon, hash browns, grilled tomatoes, and sourdough toast.</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=600&q=80" alt="Avocado toast" class="menu-card-image" loading="lazy">
+                            <div class="menu-card-content">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title"><span class="veg-indicator"></span>Avocado Smash</h4>
+                                    <span class="menu-card-price">₹380</span>
+                                </div>
+                                <p class="menu-card-desc">Mashed avocado on multigrain toast with cherry tomatoes, feta, and a drizzle of olive oil.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- English -->
+                    <div class="menu-category" id="english" role="tabpanel">
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1544510806-03f5f5e3a0d3?auto=format&fit=crop&w=600&q=80" alt="English breakfast" class="menu-card-image" loading="lazy">
+                            <div class="menu-card-content">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title"><span class="non-veg-indicator"></span>Full English Breakfast</h4>
+                                    <span class="menu-card-price">₹550</span>
+                                </div>
+                                <p class="menu-card-desc">Eggs, sausages, baked beans, grilled mushrooms, tomatoes, and toast.</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1590412200988-5c90d5c07df8?auto=format&fit=crop&w=600&q=80" alt="Veg English breakfast" class="menu-card-image" loading="lazy">
+                            <div class="menu-card-content">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title"><span class="veg-indicator"></span>Classic English Breakfast Veg</h4>
+                                    <span class="menu-card-price">₹450</span>
+                                </div>
+                                <p class="menu-card-desc">Vegetarian sausages, eggs, baked beans, grilled tomatoes, mushrooms, and toast.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Continental -->
+                    <div class="menu-category" id="continental" role="tabpanel">
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=600&q=80" alt="Pasta" class="menu-card-image" loading="lazy">
+                            <div class="menu-card-content">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title"><span class="non-veg-indicator"></span>Alfredo Pasta</h4>
+                                    <span class="menu-card-price">₹420</span>
+                                </div>
+                                <p class="menu-card-desc">Creamy white sauce pasta with grilled chicken and parmesan cheese.</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" alt="Pizza" class="menu-card-image" loading="lazy">
+                            <div class="menu-card-content">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title"><span class="veg-indicator"></span>Margherita Pizza</h4>
+                                    <span class="menu-card-price">₹350</span>
+                                </div>
+                                <p class="menu-card-desc">Classic wood-fired pizza with fresh mozzarella, basil, and tomato sauce.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Oriental -->
+                    <div class="menu-category" id="oriental" role="tabpanel">
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=600&q=80" alt="Oriental noodles" class="menu-card-image" loading="lazy">
+                            <div class="menu-card-content">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title"><span class="non-veg-indicator"></span>Hakka Noodles</h4>
+                                    <span class="menu-card-price">₹380</span>
+                                </div>
+                                <p class="menu-card-desc">Stir-fried noodles with vegetables and your choice of chicken or paneer.</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=600&q=80" alt="Dim sums" class="menu-card-image" loading="lazy">
+                            <div class="menu-card-content">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title"><span class="non-veg-indicator"></span>Steamed Dim Sums</h4>
+                                    <span class="menu-card-price">₹320</span>
+                                </div>
+                                <p class="menu-card-desc">Assorted steamed dumplings served with spicy chilli garlic dip.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pancakes -->
+                    <div class="menu-category" id="pancakes" role="tabpanel">
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=600&q=80" alt="Pancakes" class="menu-card-image" loading="lazy">
+                            <div class="menu-card-content">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title"><span class="veg-indicator"></span>Stack of Pancakes</h4>
+                                    <span class="menu-card-price">₹350</span>
+                                </div>
+                                <p class="menu-card-desc">Fluffy pancakes topped with maple syrup, fresh berries, and whipped cream.</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=600&q=80" alt="French toast" class="menu-card-image" loading="lazy">
+                            <div class="menu-card-content">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title"><span class="veg-indicator"></span>Classic French Toast</h4>
+                                    <span class="menu-card-price">₹320</span>
+                                </div>
+                                <p class="menu-card-desc">Thick-cut bread dipped in egg batter, served with powdered sugar and honey.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Beverages -->
+                    <div class="menu-category" id="beverages" role="tabpanel">
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Coffee" class="menu-card-image" loading="lazy">
+                            <div class="menu-card-content">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title"><span class="veg-indicator"></span>Artisan Coffee</h4>
+                                    <span class="menu-card-price">₹180</span>
+                                </div>
+                                <p class="menu-card-desc">Freshly brewed cappuccino, latte, or americano made with premium beans.</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80" alt="Mocktail" class="menu-card-image" loading="lazy">
+                            <div class="menu-card-content">
+                                <div class="menu-card-header">
+                                    <h4 class="menu-card-title"><span class="veg-indicator"></span>Refreshing Mocktails</h4>
+                                    <span class="menu-card-price">₹220</span>
+                                </div>
+                                <p class="menu-card-desc">Virgin Mojito, Blue Lagoon, and seasonal fruit coolers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center" style="margin-top: 3rem;">
+                    <p style="margin-bottom: 1rem; font-size: 0.9rem; color: #6b5b56;">* Prices and availability are subject to change. Please confirm with the cafe.</p>
+                    <a href="#contact" class="btn btn-secondary">View Full Menu at Cafe</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Signature Food Showcase -->
+        <section class="section-padding showcase-section">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: 3rem;">
+                    <span class="badge badge-yellow" style="margin-bottom: 1rem;">Foodie Moments</span>
+                    <h2>Made for Your Foodie Moments.</h2>
+                </div>
+                <div class="showcase-grid fade-in">
+                    <div class="showcase-item">
+                        <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=80" alt="Brunch platter" loading="lazy">
+                        <div class="showcase-overlay">
+                            <h3>Signature Brunch Platters</h3>
+                        </div>
+                    </div>
+                    <div class="showcase-item">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=600&q=80" alt="Pancakes" loading="lazy">
+                        <div class="showcase-overlay">
+                            <h3>Sweet Treats</h3>
+                        </div>
+                    </div>
+                    <div class="showcase-item">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" alt="Mocktails" loading="lazy">
+                        <div class="showcase-overlay">
+                            <h3>Craft Mocktails</h3>
+                        </div>
+                    </div>
+                    <div class="showcase-item">
+                        <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=800&q=80" alt="Continental dishes" loading="lazy">
+                        <div class="showcase-overlay">
+                            <h3>Continental Favourites</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Atmosphere Section -->
+        <section class="section-padding atmosphere-section">
+            <div class="container">
+                <div class="atmosphere-grid">
+                    <div class="atmosphere-image fade-in">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Brunch Bar Cafe retro interior" loading="lazy">
+                    </div>
+                    <div class="atmosphere-content fade-in">
+                        <span class="badge" style="background-color: var(--butter-yellow); color: var(--dark-espresso); margin-bottom: 1rem;">The Vibe</span>
+                        <h2>A Little Retro. A Lot of Character.</h2>
+                        <p>Step into a space where good food meets timeless vibes. Whether it's a relaxed brunch, a catch-up with friends or a spontaneous food outing, Brunch Bar Cafe brings the right atmosphere to the table.</p>
+                        <p>With our nostalgic diner-inspired decor, warm lighting, and comfortable seating, every visit feels like a scene from your favourite movie.</p>
+                        <a href="#gallery" class="btn" style="background-color: var(--white); color: var(--dark-espresso); margin-top: 1rem;">Explore Gallery</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Occasions Section -->
+        <section class="section-padding occasions-section">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: 3rem;">
+                    <span class="badge badge-yellow" style="margin-bottom: 1rem;">Perfect For</span>
+                    <h2>Every Occasion.</h2>
+                </div>
+                <div class="occasions-grid fade-in">
+                    <div class="occasion-card">
+                        <div class="occasion-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Breakfast Dates</h3>
+                        <p>Start your day with breakfast favourites and good conversation.</p>
+                    </div>
+                    <div class="occasion-card">
+                        <div class="occasion-icon">
+                            <i class="fas fa-glass-cheers"></i>
+                        </div>
+                        <h3>Friends & Catch-ups</h3>
+                        <p>Make time for the people who make every meal better.</p>
+                    </div>
+                    <div class="occasion-card">
+                        <div class="occasion-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Family Outings</h3>
+                        <p>Bring everyone together for a relaxed cafe experience.</p>
+                    </div>
+                    <div class="occasion-card">
+                        <div class="occasion-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Foodie Meetups</h3>
+                        <p>Explore brunch favourites, international dishes and refreshing beverages.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="section-padding gallery-section" id="gallery">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: 3rem;">
+                    <span class="badge badge-yellow" style="margin-bottom: 1rem;">Gallery</span>
+                    <h2>Good Times, Served Fresh.</h2>
+                </div>
+                <div class="gallery-grid fade-in">
+                    <div class="gallery-item" data-index="0">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80" alt="Cafe interior" loading="lazy">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                    <div class="gallery-item" data-index="1">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=600&q=80" alt="Pancakes" loading="lazy">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                    <div class="gallery-item" data-index="2">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Coffee art" loading="lazy">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                    <div class="gallery-item" data-index="3">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" alt="Pizza" loading="lazy">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                    <div class="gallery-item" data-index="4">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" alt="Retro seating" loading="lazy">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                    <div class="gallery-item" data-index="5">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" alt="Mocktails" loading="lazy">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section class="section-padding reviews-section">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: 3rem;">
+                    <span class="badge badge-yellow" style="margin-bottom: 1rem;">Reviews</span>
+                    <h2>Good Food Deserves Good Company.</h2>
+                </div>
+                <div class="reviews-grid fade-in">
+                    <div class="review-card">
+                        <p class="review-text">Amazing food and good variety of breakfast and brunch menu. Excellent retro vibe and very welcoming staff. Perfect spot in Thane!</p>
+                        <div class="review-author">Verified Diner</div>
+                        <div class="review-source">via District.in</div>
+                    </div>
+                    <div class="review-card">
+                        <p class="review-text">The unlimited breakfast is a steal at ₹639. Great portions, fresh ingredients, and the coffee is top-notch. Highly recommend for weekend brunch.</p>
+                        <div class="review-author">Regular Guest</div>
+                        <div class="review-source">via Zomato</div>
+                    </div>
+                    <div class="review-card">
+                        <p class="review-text">Love the aesthetic! The Oriental dishes were surprisingly good, and the mocktails are refreshing. A solid addition to Manpada's food scene.</p>
+                        <div class="review-author">Food Enthusiast</div>
+                        <div class="review-source">via EazyDiner</div>
+                    </div>
+                </div>
+                <div class="text-center" style="margin-top: 2rem;">
+                    <a href="https://www.google.com/search?q=Brunch+Bar+Cafe+Thane+reviews" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Read More on Google</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation Section -->
+        <section class="section-padding reservation-section" id="reservations">
+            <div class="container">
+                <span class="badge" style="background-color: var(--white); color: var(--cherry-red); margin-bottom: 1rem;">Reservations</span>
+                <h2>Your Table Is Waiting.</h2>
+                <p>Planning a brunch outing or a relaxed meal? Reserve your table and make it a Brunch Bar moment.</p>
+                
+                <div class="reservation-buttons">
+                    <a href="https://www.district.in/dining/mumbai/brunch-bar-cafe-ghodbunder-road-thane/book" target="_blank" rel="noopener noreferrer" class="reservation-btn">
+                        <i class="fas fa-calendar-check"></i> Book via District
+                    </a>
+                    <a href="https://www.zomato.com/mumbai/brunch-bar-cafe-ghodbunder-road-thane/book" target="_blank" rel="noopener noreferrer" class="reservation-btn">
+                        <i class="fas fa-utensils"></i> Book via Zomato
+                    </a>
+                    <a href="https://www.eazydiner.com/mumbai/brunch-bar-cafe-ghodbunder-road-thane-region-683686" target="_blank" rel="noopener noreferrer" class="reservation-btn">
+                        <i class="fas fa-concierge-bell"></i> Book via EazyDiner
+                    </a>
+                    <a href="tel:+919702887744" class="reservation-btn">
+                        <i class="fas fa-phone"></i> Call: +91 97028 87744
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section-padding contact-section" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info fade-in">
+                        <span class="badge" style="background-color: var(--butter-yellow); color: var(--dark-espresso); margin-bottom: 1rem;">Find Us</span>
+                        <h2>Come Find Your Brunch Spot.</h2>
+                        
+                        <div class="contact-detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Unique Vistas, Neelkanth Greens Road,<br>Opposite Satyam Ford Service Center,<br>Manpada, Thane, Maharashtra 400610, India.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:+919619551000">+91 96195 51000</a></p>
+                                <p><a href="tel:+919702887744">+91 97028 87744</a> (Prebook)</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <i class="fab fa-instagram"></i>
+                            <div>
+                                <h4>Instagram</h4>
+                                <p><a href="https://www.instagram.com/brunchbarcafe/" target="_blank" rel="noopener noreferrer">@brunchbarcafe</a></p>
+                            </div>
+                        </div>
+
+                        <div class="hours-list">
+                            <h4 style="margin-bottom: 1rem; font-family: var(--font-accent);">Opening Hours</h4>
+                            <div class="hours-row">
+                                <span>Monday – Sunday</span>
+                                <span>8:30 AM – 1:30 AM</span>
+                            </div>
+                            <div class="hours-row" style="color: var(--butter-yellow); font-weight: 700;">
+                                <span>Unlimited Breakfast</span>
+                                <span>Mon-Fri: 8:30 AM – 11:30 AM</span>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 2rem;">
+                            <a href="https://maps.google.com/?q=Brunch+Bar+Cafe+Manpada+Thane" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                                <i class="fas fa-directions"></i> Get Directions
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="map-container fade-in">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3766.1234567890123!2d72.93456789012345!3d19.234567890123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDE0JzA0LjQiTiA3MsKwNTYnMDQuNCJF!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Brunch Bar Cafe Location"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-main">BRUNCH BAR</span>
+                        <span class="logo-sub">BRUNCH · FOOD · GOOD TIMES</span>
+                    </div>
+                    <p>A retro-inspired brunch destination serving unlimited breakfast experiences and a diverse selection of international cafe favourites in the heart of Thane.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/brunchbarcafe/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/brunchbarcafe" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#story">Our Story</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Menu</h4>
+                    <ul class="footer-links">
+                        <li><a href="#menu">American Breakfast</a></li>
+                        <li><a href="#menu">English Breakfast</a></li>
+                        <li><a href="#menu">Continental</a></li>
+                        <li><a href="#menu">Oriental</a></li>
+                        <li><a href="#menu">Beverages</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li>Unique Vistas, Neelkanth Greens Rd</li>
+                        <li>Opp. Satyam Ford, Manpada</li>
+                        <li>Thane, Maharashtra 400610</li>
+                        <li style="margin-top: 1rem;"><a href="tel:+919619551000">+91 96195 51000</a></li>
+                        <li><a href="tel:+919702887744">+91 97028 87744</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-tagline">"Good Food. Great Moods. Timeless Vibes."</p>
+                <p>&copy; <span id="currentYear"></span> Brunch Bar Cafe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image gallery lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox"><i class="fas fa-times"></i></button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+        <img src="" alt="Gallery image" class="lightbox-img" id="lightboxImg">
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // =========================================
+        // DYNAMIC YEAR
+        // =========================================
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // =========================================
+        // STICKY HEADER
+        // =========================================
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // =========================================
+        // MOBILE NAVIGATION
+        // =========================================
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navLinks = document.getElementById('navLinks');
+        const navItems = navLinks.querySelectorAll('a');
+
+        mobileToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = mobileToggle.querySelector('i');
+            if (navLinks.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        navItems.forEach(item => {
+            item.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileToggle.querySelector('i').classList.remove('fa-times');
+                mobileToggle.querySelector('i').classList.add('fa-bars');
+            });
+        });
+
+        // =========================================
+        // ACTIVE NAVIGATION STATE ON SCROLL
+        // =========================================
+        const sections = document.querySelectorAll('section[id]');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navItems.forEach(item => {
+                item.classList.remove('active');
+                if (item.getAttribute('href') === `#${current}`) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // =========================================
+        // MENU TABS
+        // =========================================
+        const menuTabs = document.querySelectorAll('.menu-tab');
+        const menuCategories = document.querySelectorAll('.menu-category');
+
+        menuTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remove active class from all tabs and categories
+                menuTabs.forEach(t => {
+                    t.classList.remove('active');
+                    t.setAttribute('aria-selected', 'false');
+                });
+                menuCategories.forEach(c => c.classList.remove('active'));
+
+                // Add active class to clicked tab and corresponding category
+                tab.classList.add('active');
+                tab.setAttribute('aria-selected', 'true');
+                const category = tab.getAttribute('data-category');
+                document.getElementById(category).classList.add('active');
+            });
+        });
+
+        // =========================================
+        // GALLERY LIGHTBOX
+        // =========================================
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxClose = document.getElementById('lightboxClose');
+        const lightboxPrev = document.getElementById('lightboxPrev');
+        const lightboxNext = document.getElementById('lightboxNext');
+        
+        let currentIndex = 0;
+        const images = Array.from(galleryItems).map(item => item.querySelector('img').src);
+
+        const openLightbox = (index) => {
+            currentIndex = index;
+            lightboxImg.src = images[currentIndex];
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        };
+
+        const closeLightbox = () => {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        };
+
+        const showNext = () => {
+            currentIndex = (currentIndex + 1) % images.length;
+            lightboxImg.src = images[currentIndex];
+        };
+
+        const showPrev = () => {
+            currentIndex = (currentIndex - 1 + images.length) % images.length;
+            lightboxImg.src = images[currentIndex];
+        };
+
+        galleryItems.forEach((item, index) => {
+            item.addEventListener('click', () => openLightbox(index));
+        });
+
+        lightboxClose.addEventListener('click', closeLightbox);
+        lightboxNext.addEventListener('click', (e) => { e.stopPropagation(); showNext(); });
+        lightboxPrev.addEventListener('click', (e) => { e.stopPropagation(); showPrev(); });
+        
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('active')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') showNext();
+            if (e.key === 'ArrowLeft') showPrev();
+        });
+
+        // =========================================
+        // BACK TO TOP BUTTON
+        // =========================================
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // =========================================
+        // SCROLL ANIMATIONS (Intersection Observer)
+        // =========================================
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
