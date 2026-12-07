@@ -1,0 +1,1585 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dalapro | Professionellt spackel för väggar och tak – Scanspac, Saint-Gobain</title>
+  <meta name="description" content="Dalapro erbjuder professionella spackellösningar för väggar, tak och byggprojekt. Utvecklat och tillverkat i Sverige av Saint-Gobain Sweden AB, Scanspac.">
+  <link rel="canonical" href="https://www.dalapro.se/">
+  
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Dalapro | Professionellt spackel för väggar och tak">
+  <meta property="og:description" content="Perfekta ytor och professionella resultat med Dalapro. Utvecklat i nära samarbete med målare i över 70 år.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.dalapro.se/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:site_name" content="Dalapro - Scanspac, Saint-Gobain">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Saint-Gobain Sweden AB, Scanspac",
+    "alternateName": "Dalapro",
+    "url": "https://www.scanspac.com/",
+    "logo": "https://www.dalapro.se/themes/custom/dalapro/logo.svg",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+46-19-46-34-00",
+      "contactType": "customer service",
+      "email": "info.scanspac@saint-gobain.com"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Kemivägen 7",
+      "addressLocality": "Glanshammar",
+      "postalCode": "705 97",
+      "addressCountry": "SE"
+    }
+  }
+  </script>
+
+  <style>
+    /* =========================================
+       1. CSS VARIABLES & RESET
+       ========================================= */
+    :root {
+      --dalapro-red: #D31118;
+      --dalapro-red-dark: #B00E14;
+      --charcoal: #1A1A1A;
+      --charcoal-light: #2D2D2D;
+      --white: #FFFFFF;
+      --light-grey: #F5F5F7;
+      --medium-grey: #8A8A8E;
+      --border: #E5E5E5;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+      --shadow-lg: 0 10px 30px rgba(0,0,0,0.12);
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    body {
+      font-family: var(--font-main);
+      color: var(--charcoal);
+      background-color: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--dalapro-red);
+      outline-offset: 2px;
+    }
+
+    /* =========================================
+       2. TYPOGRAPHY
+       ========================================= */
+    h1, h2, h3, h4, h5, h6 {
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--charcoal);
+    }
+
+    h1 { font-size: clamp(2.5rem, 5vw, 4rem); letter-spacing: -0.02em; }
+    h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -0.01em; margin-bottom: 1.5rem; }
+    h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+    h4 { font-size: 1.25rem; margin-bottom: 0.75rem; }
+    
+    p { margin-bottom: 1rem; color: var(--charcoal-light); }
+    .text-small { font-size: 0.875rem; color: var(--medium-grey); }
+    .text-center { text-align: center; }
+    .text-red { color: var(--dalapro-red); }
+
+    /* =========================================
+       3. UTILITIES & LAYOUT
+       ========================================= */
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .section {
+      padding: 5rem 0;
+    }
+
+    .section-grey {
+      background-color: var(--light-grey);
+    }
+
+    .grid {
+      display: grid;
+      gap: 2rem;
+    }
+
+    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    .grid-4 { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+
+    .flex { display: flex; }
+    .flex-col { flex-direction: column; }
+    .items-center { align-items: center; }
+    .justify-between { justify-content: space-between; }
+    .gap-1 { gap: 1rem; }
+    .gap-2 { gap: 2rem; }
+
+    /* =========================================
+       4. COMPONENTS
+       ========================================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.875rem 1.75rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border-radius: var(--radius-sm);
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--dalapro-red);
+      color: var(--white);
+      border-color: var(--dalapro-red);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--dalapro-red-dark);
+      border-color: var(--dalapro-red-dark);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--charcoal);
+      border-color: var(--charcoal);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--charcoal);
+      color: var(--white);
+    }
+
+    .btn-text {
+      color: var(--dalapro-red);
+      font-weight: 600;
+      padding: 0;
+      border: none;
+      background: none;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .btn-text:hover {
+      color: var(--dalapro-red-dark);
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      border: 1px solid var(--border);
+    }
+
+    .card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+
+    .card-img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      background-color: var(--light-grey);
+    }
+
+    .card-body {
+      padding: 1.5rem;
+    }
+
+    /* =========================================
+       5. HEADER & NAVIGATION
+       ========================================= */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background-color: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid transparent;
+      transition: var(--transition);
+    }
+
+    .header.scrolled {
+      border-bottom-color: var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--charcoal);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo span { color: var(--dalapro-red); }
+    .logo-sub { font-size: 0.75rem; font-weight: 500; color: var(--medium-grey); display: block; line-height: 1; }
+
+    .nav-desktop {
+      display: none;
+    }
+
+    .nav-desktop a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--charcoal);
+      padding: 0.5rem 0;
+      margin: 0 1rem;
+      position: relative;
+    }
+
+    .nav-desktop a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--dalapro-red);
+      transition: var(--transition);
+    }
+
+    .nav-desktop a:hover::after, .nav-desktop a.active::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: none;
+      gap: 1rem;
+    }
+
+    .mobile-menu-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.5rem;
+      color: var(--charcoal);
+    }
+
+    .mobile-drawer {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 85%;
+      max-width: 400px;
+      height: 100vh;
+      background: var(--white);
+      z-index: 1001;
+      padding: 2rem;
+      box-shadow: var(--shadow-lg);
+      transition: right 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      overflow-y: auto;
+    }
+
+    .mobile-drawer.open {
+      right: 0;
+    }
+
+    .mobile-drawer-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 1000;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .mobile-drawer-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mobile-drawer-close {
+      position: absolute;
+      top: 1.5rem;
+      right: 1.5rem;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--charcoal);
+    }
+
+    .mobile-nav-links {
+      list-style: none;
+      margin-top: 3rem;
+    }
+
+    .mobile-nav-links li {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-nav-links a {
+      display: block;
+      padding: 1rem 0;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--charcoal);
+    }
+
+    @media (min-width: 1024px) {
+      .nav-desktop, .header-actions { display: flex; }
+      .mobile-menu-btn { display: none; }
+    }
+
+    /* =========================================
+       6. HERO SECTION
+       ========================================= */
+    .hero {
+      position: relative;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(rgba(26, 26, 26, 0.6), rgba(26, 26, 26, 0.7)), 
+                  url('https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+      color: var(--white);
+      margin-top: 80px;
+    }
+
+    .hero-content {
+      max-width: 700px;
+    }
+
+    .hero h1 { color: var(--white); margin-bottom: 1.5rem; }
+    .hero p { color: rgba(255, 255, 255, 0.9); font-size: 1.25rem; margin-bottom: 2.5rem; }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .hero .btn-secondary { border-color: var(--white); color: var(--white); }
+    .hero .btn-secondary:hover { background: var(--white); color: var(--charcoal); }
+
+    /* =========================================
+       7. PRODUCT FINDER & CATALOGUE
+       ========================================= */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      padding: 1.5rem;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+    }
+
+    .filter-bar input, .filter-bar select {
+      flex: 1;
+      min-width: 200px;
+      padding: 0.75rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-main);
+      font-size: 0.95rem;
+    }
+
+    .filter-bar input:focus, .filter-bar select:focus {
+      border-color: var(--dalapro-red);
+      outline: none;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .product-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .product-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--dalapro-red);
+    }
+
+    .product-card-img {
+      height: 200px;
+      background-color: var(--light-grey);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--medium-grey);
+      font-size: 0.875rem;
+    }
+    
+    .product-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .product-card-body {
+      padding: 1.5rem;
+    }
+
+    .product-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--dalapro-red);
+      margin-bottom: 0.5rem;
+    }
+
+    /* =========================================
+       8. CALCULATOR
+       ========================================= */
+    .calculator-box {
+      background: var(--white);
+      padding: 2.5rem;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 0.875rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-main);
+      font-size: 1rem;
+    }
+
+    .calc-result {
+      margin-top: 2rem;
+      padding: 1.5rem;
+      background: var(--light-grey);
+      border-radius: var(--radius-sm);
+      border-left: 4px solid var(--dalapro-red);
+      display: none;
+    }
+
+    .calc-result.visible { display: block; }
+    .calc-result h4 { margin-bottom: 0.5rem; color: var(--dalapro-red); }
+
+    /* =========================================
+       9. TIMELINE
+       ========================================= */
+    .timeline {
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+      padding-left: 2rem;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--border);
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 2.5rem;
+      padding-left: 1.5rem;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -2rem;
+      top: 0.5rem;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--dalapro-red);
+      border: 3px solid var(--white);
+      box-shadow: 0 0 0 2px var(--dalapro-red);
+    }
+
+    .timeline-year {
+      font-weight: 700;
+      color: var(--dalapro-red);
+      font-size: 1.1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    /* =========================================
+       10. FAQ ACCORDION
+       ========================================= */
+    .accordion-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .accordion-header {
+      width: 100%;
+      text-align: left;
+      padding: 1.5rem 0;
+      background: none;
+      border: none;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--charcoal);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-main);
+    }
+
+    .accordion-header::after {
+      content: '+';
+      font-size: 1.5rem;
+      color: var(--dalapro-red);
+      transition: transform 0.3s ease;
+    }
+
+    .accordion-item.open .accordion-header::after {
+      transform: rotate(45deg);
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out;
+    }
+
+    .accordion-content-inner {
+      padding-bottom: 1.5rem;
+      color: var(--charcoal-light);
+    }
+
+    /* =========================================
+       11. CONTACT FORM
+       ========================================= */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    @media (min-width: 768px) {
+      .contact-grid { grid-template-columns: 1fr 1.5fr; }
+    }
+
+    .contact-info-card {
+      background: var(--charcoal);
+      color: var(--white);
+      padding: 2.5rem;
+      border-radius: var(--radius-md);
+    }
+
+    .contact-info-card h3 { color: var(--white); }
+    .contact-info-card p { color: rgba(255,255,255,0.8); }
+    .contact-info-card a { color: var(--white); text-decoration: underline; }
+
+    .contact-form {
+      background: var(--white);
+      padding: 2.5rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 600px) {
+      .form-row { grid-template-columns: 1fr 1fr; }
+    }
+
+    .checkbox-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+    .checkbox-group input {
+      margin-top: 0.25rem;
+      width: auto;
+    }
+
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 3rem;
+      background: var(--light-grey);
+      border-radius: var(--radius-md);
+    }
+
+    .form-success.visible { display: block; }
+    .form-success h3 { color: #166534; }
+
+    /* =========================================
+       12. FOOTER
+       ========================================= */
+    .footer {
+      background: var(--charcoal);
+      color: rgba(255, 255, 255, 0.8);
+      padding: 4rem 0 2rem;
+      font-size: 0.9rem;
+    }
+
+    .footer h4 { color: var(--white); margin-bottom: 1.5rem; }
+    .footer ul { list-style: none; }
+    .footer li { margin-bottom: 0.75rem; }
+    .footer a:hover { color: var(--white); text-decoration: underline; }
+    
+    .footer-bottom {
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .footer-brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    .footer-brand span { color: var(--dalapro-red); }
+
+    /* =========================================
+       13. ANIMATIONS & BACK TO TOP
+       ========================================= */
+    .animate-on-scroll {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .animate-on-scroll.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      width: 48px;
+      height: 48px;
+      background: var(--dalapro-red);
+      color: var(--white);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+      z-index: 999;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .back-to-top:hover {
+      background: var(--dalapro-red-dark);
+      transform: translateY(-2px);
+    }
+
+    /* Utility for disclaimer */
+    .disclaimer {
+      font-size: 0.8rem;
+      color: var(--medium-grey);
+      font-style: italic;
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Dalapro Hem">
+        <div>
+          DALA<span>PRO</span>
+          <span class="logo-sub">En del av Saint-Gobain Sweden AB, Scanspac</span>
+        </div>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Huvudnavigation">
+        <a href="#produkter">Produkter</a>
+        <a href="#anvandningsomraden">Användningsområden</a>
+        <a href="#kunskap">Inspiration & kunskap</a>
+        <a href="#scanspac">Om Scanspac</a>
+        <a href="#hallbarhet">Hållbarhet</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#produkter" class="btn btn-primary">Hitta rätt spackel</a>
+        <a href="#kontakt" class="btn btn-secondary">Kontakta oss</a>
+      </div>
+
+      <button class="mobile-menu-btn" aria-label="Öppna meny" aria-expanded="false" id="mobileMenuBtn">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-drawer-overlay" id="mobileOverlay"></div>
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <button class="mobile-drawer-close" aria-label="Stäng meny" id="mobileCloseBtn">&times;</button>
+    <div class="logo" style="margin-bottom: 1rem;">DALA<span>PRO</span></div>
+    <ul class="mobile-nav-links">
+      <li><a href="#produkter" class="mobile-link">Produkter</a></li>
+      <li><a href="#anvandningsomraden" class="mobile-link">Användningsområden</a></li>
+      <li><a href="#kunskap" class="mobile-link">Inspiration & kunskap</a></li>
+      <li><a href="#scanspac" class="mobile-link">Om Scanspac</a></li>
+      <li><a href="#hallbarhet" class="mobile-link">Hållbarhet</a></li>
+      <li><a href="#kontakt" class="mobile-link">Kontakt</a></li>
+    </ul>
+    <div style="margin-top: 2rem; display: flex; flex-direction: column; gap: 1rem;">
+      <a href="#produkter" class="btn btn-primary mobile-link">Hitta rätt spackel</a>
+      <a href="#kontakt" class="btn btn-secondary mobile-link">Kontakta oss</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-content animate-on-scroll">
+          <h1>Perfekta ytor.<br>Professionella resultat.</h1>
+          <p>Med över 70 års erfarenhet av att utveckla spackel i nära samarbete med professionella målare erbjuder Dalapro genomtänkta lösningar för väggar, tak och moderna byggprojekt.</p>
+          <div class="hero-actions">
+            <a href="#produkter" class="btn btn-primary">Utforska våra produkter</a>
+            <a href="#scanspac" class="btn btn-secondary">Upptäck Dalapro</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND INTRODUCTION -->
+    <section class="section" id="intro">
+      <div class="container">
+        <div class="grid grid-2 items-center gap-2">
+          <div class="animate-on-scroll">
+            <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=800&q=80" alt="Professionell målare arbetar med spackel" style="border-radius: var(--radius-md); width: 100%; height: 400px; object-fit: cover;" loading="lazy">
+          </div>
+          <div class="animate-on-scroll">
+            <h2>Utvecklat tillsammans med professionella målare.</h2>
+            <p>Dalapro har utvecklat spackelprodukter i nära samarbete med professionella målare i mer än 70 år. Vårt fokus ligger på praktisk användbarhet, hög kvalitet och lösningar som fungerar i verkliga byggprojekt, oavsett om det gäller väggar eller tak.</p>
+            <p>Som en del av Saint-Gobain Sweden AB, Scanspac, kombinerar vi svensk tillverkningstradition med internationell innovationskraft. Varje produkt är framtagen för att ge dig som hantverkare de förutsättningar du behöver för ett perfekt resultat.</p>
+            <a href="#scanspac" class="btn btn-text" style="margin-top: 1rem;">Läs mer om Dalapro &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT CATEGORIES -->
+    <section class="section section-grey" id="kategorier">
+      <div class="container">
+        <div class="text-center animate-on-scroll" style="max-width: 700px; margin: 0 auto 3rem;">
+          <h2>Rätt spackel för varje yta.</h2>
+          <p>Oavsett applikationsmetod eller underlag har vi en lösning som möter professionella krav.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card animate-on-scroll">
+            <div class="card-img" style="background: url('https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=400&q=80') center/cover;"></div>
+            <div class="card-body">
+              <h3>Färdigblandat spackel</h3>
+              <p class="text-small">Klart att använda direkt ur hinken. Optimerat för snabb och effektiv applicering på väggar och tak.</p>
+              <a href="#produkter" class="btn btn-text">Utforska kategorin</a>
+            </div>
+          </article>
+          <article class="card animate-on-scroll">
+            <div class="card-img" style="background: url('https://images.unsplash.com/photo-1590089415225-401eb6b9861d?auto=format&fit=crop&w=400&q=80') center/cover;"></div>
+            <div class="card-body">
+              <h3>Pulverspackel</h3>
+              <p class="text-small">Hög prestanda för djupare hål och specifika reparationsbehov med kontrollerad torktid.</p>
+              <a href="#produkter" class="btn btn-text">Utforska kategorin</a>
+            </div>
+          </article>
+          <article class="card animate-on-scroll">
+            <div class="card-img" style="background: url('https://images.unsplash.com/photo-1504307651254-35680f356f0e?auto=format&fit=crop&w=400&q=80') center/cover;"></div>
+            <div class="card-body">
+              <h3>Fog- och skarvprodukter</h3>
+              <p class="text-small">Specialutvecklade massor för gipsplateskarvar och hörnprofiler som kräver extra slitstyrka.</p>
+              <a href="#produkter" class="btn btn-text">Utforska kategorin</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT FINDER & CATALOGUE -->
+    <section class="section" id="produkter">
+      <div class="container">
+        <div class="text-center animate-on-scroll" style="max-width: 700px; margin: 0 auto 3rem;">
+          <h2>Hitta rätt produkt för ditt projekt.</h2>
+          <p>Använd sökfunktionen eller filtrera ned urvalet för att hitta specifikationer och teknisk information.</p>
+        </div>
+
+        <div class="filter-bar animate-on-scroll">
+          <input type="text" id="productSearch" placeholder="Sök efter produktnamn..." aria-label="Sök produkter">
+          <select id="categoryFilter" aria-label="Filtrera efter kategori">
+            <option value="all">Alla kategorier</option>
+            <option value="Färdigblandat">Färdigblandat spackel</option>
+            <option value="Pulverspackel">Pulverspackel</option>
+            <option value="Rullspackel">Rullspackel</option>
+            <option value="Fog och skarv">Fog och skarv</option>
+          </select>
+          <select id="applicationFilter" aria-label="Filtrera efter användning">
+            <option value="all">Alla användningsområden</option>
+            <option value="Vägg & Tak">Vägg & Tak</option>
+            <option value="Gips">Gips & Skarvar</option>
+            <option value="Reparation">Reparation</option>
+          </select>
+          <button class="btn btn-secondary" id="clearFilters" style="padding: 0.75rem 1.5rem;">Rensa filter</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Products injected via JS -->
+        </div>
+        <p class="disclaimer text-center" style="margin-top: 2rem;">* Observera: Produktinformationen ovan är exempeldata för demonstrationsändamål. Kontrollera alltid aktuella tekniska datablad för exakta specifikationer.</p>
+      </div>
+    </section>
+
+    <!-- FEATURED RANGES -->
+    <section class="section section-grey" id="sortiment">
+      <div class="container">
+        <h2 class="text-center animate-on-scroll">Våra ledande produktserier</h2>
+        <div class="grid grid-3" style="margin-top: 3rem;">
+          <div class="card animate-on-scroll" style="border-top: 4px solid var(--dalapro-red);">
+            <div class="card-body">
+              <h3>Dalapro Nova</h3>
+              <p class="text-small">Vårt mångsidiga allroundspackel. Erbjuder god fyllnadsförmåga och en smidig konsistens som gör det lättarbetat för både nybörjare och proffs.</p>
+              <a href="https://www.dalapro.se/" target="_blank" rel="noopener" class="btn btn-text">Se produktdetaljer</a>
+            </div>
+          </div>
+          <div class="card animate-on-scroll" style="border-top: 4px solid var(--charcoal);">
+            <div class="card-body">
+              <h3>Dalapro Maximum</h3>
+              <p class="text-small">Grovspackel med exceptionell fyllförmåga. Designat för att hantera djupare hål och ojämnheter utan att krympa eller spricka.</p>
+              <a href="https://www.dalapro.se/" target="_blank" rel="noopener" class="btn btn-text">Se produktdetaljer</a>
+            </div>
+          </div>
+          <div class="card animate-on-scroll" style="border-top: 4px solid var(--medium-grey);">
+            <div class="card-body">
+              <h3>Dalapro Joint</h3>
+              <p class="text-small">Slagfast och slitstarkt spackel med vidhäftning, specifikt utvecklat för professionell spackling av gipspladeskarvar och hörn.</p>
+              <a href="https://www.dalapro.se/" target="_blank" rel="noopener" class="btn btn-text">Se produktdetaljer</a>
+            </div>
+          </div>
+        </div>
+        <div class="text-center" style="margin-top: 3rem;">
+          <a href="https://www.dalapro.se/" target="_blank" rel="noopener" class="btn btn-primary">Se alla produkter</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPLICATION METHODS -->
+    <section class="section" id="anvandningsomraden">
+      <div class="container">
+        <div class="grid grid-2 items-center gap-2">
+          <div class="animate-on-scroll">
+            <h2>För professionell ytbehandling från grund till finish.</h2>
+            <p>Våra produkter är anpassade för olika applikationsmetoder för att maximera effektiviteten på arbetsplatsen.</p>
+            <ul style="margin: 1.5rem 0; padding-left: 1.5rem; color: var(--charcoal-light);">
+              <li style="margin-bottom: 0.75rem;"><strong>Handapplicering:</strong> Traditionell spackling med spackelspade för maximal kontroll vid detaljarbete och mindre ytor.</li>
+              <li style="margin-bottom: 0.75rem;"><strong>Rullapplicering:</strong> Effektiva rullspackel för snabb och jämn täckning av större väggar och tak, vilket minskar fysisk belastning.</li>
+            </ul>
+            <a href="#kunskap" class="btn btn-text">Läs våra applikationsguider &rarr;</a>
+          </div>
+          <div class="animate-on-scroll">
+            <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80" alt="Närbild på spackelarbete" style="border-radius: var(--radius-md); width: 100%; height: 400px; object-fit: cover;" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="section section-grey" id="berakna">
+      <div class="container">
+        <div class="text-center animate-on-scroll" style="max-width: 700px; margin: 0 auto 3rem;">
+          <h2>Beräkna materialåtgången för ditt projekt.</h2>
+          <p>Få en uppskattning av hur mycket spackel du behöver för att planera ditt inköp effektivt.</p>
+        </div>
+        
+        <div class="calculator-box animate-on-scroll">
+          <div class="form-group">
+            <label for="calcArea">Yta (m²)</label>
+            <input type="number" id="calcArea" min="1" step="0.1" placeholder="T.ex. 50" required>
+          </div>
+          <div class="form-group">
+            <label for="calcThickness">Genomsnittlig tjocklek (mm)</label>
+            <input type="number" id="calcThickness" min="0.1" step="0.1" placeholder="T.ex. 1.5" required>
+          </div>
+          <div class="form-group">
+            <label for="calcProduct">Produkttyp (för uppskattad densitet)</label>
+            <select id="calcProduct">
+              <option value="1.2">Färdigblandat lättspackel (ca 1.2 kg/m²/mm)</option>
+              <option value="1.4">Färdigblandat standardspackel (ca 1.4 kg/m²/mm)</option>
+              <option value="1.0">Rullspackel (ca 1.0 kg/m²/mm)</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" style="width: 100%;" id="calcBtn">Beräkna åtgång</button>
+          
+          <div class="calc-result" id="calcResult">
+            <h4>Uppskattad åtgång: <span id="calcOutput">0</span> kg</h4>
+            <p class="text-small" style="margin: 0;"><strong>Viktigt:</strong> Detta är en förenklad beräkningsmodell för demonstrationsändamål. Verkliga åtgångstal varierar beroende på underlagets sugförmåga, verktyg och exakt produkt. Konsultera alltid respektive produkts tekniska datablad för exakta värden och rekommendationer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSPIRATION & KNOWLEDGE -->
+    <section class="section" id="kunskap">
+      <div class="container">
+        <div class="text-center animate-on-scroll" style="max-width: 700px; margin: 0 auto 3rem;">
+          <h2>Kunskap som ger bättre resultat.</h2>
+          <p>Utforska våra guider, handböcker och utbildningsresurser för professionella målare.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card animate-on-scroll">
+            <div class="card-body">
+              <h4>Spacklingshandbok</h4>
+              <p class="text-small">En komplett guide till val av produkter, förberedelse av underlag och steg-för-steg applikationstekniker.</p>
+              <a href="https://www.dalapro.se/dokument" target="_blank" rel="noopener" class="btn btn-text">Ladda ner handbok</a>
+            </div>
+          </article>
+          <article class="card animate-on-scroll">
+            <div class="card-body">
+              <h4>Spacklingskurs</h4>
+              <p class="text-small">Praktisk utbildning och demonstrationer för att höja kvaliteten i ditt dagliga arbete med spackel.</p>
+              <a href="https://www.dalapro.se/" target="_blank" rel="noopener" class="btn btn-text">Läs mer om kurser</a>
+            </div>
+          </article>
+          <article class="card animate-on-scroll">
+            <div class="card-body">
+              <h4>Tekniska datablad</h4>
+              <p class="text-small">Hämta officiella produktdatablad, säkerhetsdatablad (SDB) och miljöinformation för alla våra produkter.</p>
+              <a href="https://www.dalapro.se/dokument" target="_blank" rel="noopener" class="btn btn-text">Gå till dokumentation</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCANSPAC MANUFACTURER -->
+    <section class="section section-grey" id="scanspac">
+      <div class="container">
+        <div class="grid grid-2 items-center gap-2">
+          <div class="animate-on-scroll">
+            <h2>Bakom Dalapro finns Scanspac.</h2>
+            <p>Saint-Gobain Sweden AB, Scanspac utvecklar och tillverkar spackelprodukter, tillbehör och lösningar för professionella ytbehandlingsbehov. Med lång erfarenhet och nära kontakt med yrkesmålare arbetar Scanspac med att utveckla produkter för dagens och morgondagens byggprojekt.</p>
+            <p>Scanspac är en del av Saint-Gobain-koncernen, en global ledare inom lätta och hållbara byggmaterial. Vi erbjuder även private-label-tillverkning för företag som söker en pålitlig produktionspartner.</p>
+            <a href="#kontakt" class="btn btn-primary" style="margin-top: 1rem;">Diskutera ett samarbete</a>
+          </div>
+          <div class="animate-on-scroll">
+            <img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=800&q=80" alt="Modern industriell tillverkningsmiljö" style="border-radius: var(--radius-md); width: 100%; height: 400px; object-fit: cover;" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SWEDISH MANUFACTURING TIMELINE -->
+    <section class="section" id="historia">
+      <div class="container">
+        <h2 class="text-center animate-on-scroll">Svensk produktion. Lång erfarenhet. Professionellt kunnande.</h2>
+        <div class="timeline" style="margin-top: 3rem;">
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-year">1955</div>
+            <p>Produktionen av spackelprodukter inleds i Sala, Sverige.</p>
+          </div>
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-year">1965</div>
+            <p>Verksamheten expanderar och produktionen etableras även i Glanshammar.</p>
+          </div>
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-year">1993</div>
+            <p>Varumärket Dalapro lanseras officiellt på marknaden.</p>
+          </div>
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-year">1999</div>
+            <p>Fusion mellan Scanspac i Sala och Dalaspack i Glanshammar. Scanspac AB bildas i sin nuvarande form.</p>
+          </div>
+          <div class="timeline-item animate-on-scroll">
+            <div class="timeline-year">2007</div>
+            <p>Scanspac förvärvas av Saint-Gobain, vilket stärker resurserna för forskning, utveckling och hållbar produktion.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVATE LABEL B2B -->
+    <section class="section" style="background: var(--charcoal); color: var(--white);">
+      <div class="container text-center animate-on-scroll">
+        <h2 style="color: var(--white);">Behöver ni en egen spackellösning?</h2>
+        <p style="color: rgba(255,255,255,0.8); max-width: 700px; margin: 0 auto 2rem;">Scanspac erbjuder private-label-tillverkning och produktutveckling för färgtillverkare, byggmaterialdistributörer, detaljhandlare och industriella kunder. Vi kombinerar svensk tillverkningskompetens med skalbar produktion.</p>
+        <a href="#kontakt" class="btn btn-primary">Kontakta oss för B2B-förfrågan</a>
+      </div>
+    </section>
+
+    <!-- SUSTAINABILITY -->
+    <section class="section section-grey" id="hallbarhet">
+      <div class="container">
+        <div class="text-center animate-on-scroll" style="max-width: 800px; margin: 0 auto;">
+          <h2>Ansvarsfull produktutveckling med långsiktigt perspektiv.</h2>
+          <p>Som en del av Saint-Gobain arbetar vi målmedvetet med att minska vår miljöpåverkan. Våra fabriker i Sverige fokuserar på effektiv resursanvändning, hög produktkvalitet som förlänger byggnaders livslängd, och ansvarsfulla inköp av råvaror. Vi strävar efter klimatneutral produktion och transparens genom miljövarudeklarationer (EPD) där tillgängligt.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL DOCUMENTATION -->
+    <section class="section" id="dokumentation">
+      <div class="container">
+        <h2 class="text-center animate-on-scroll">Teknisk information när du behöver den.</h2>
+        <div class="grid grid-3" style="margin-top: 2rem;">
+          <a href="https://www.dalapro.se/dokument" target="_blank" rel="noopener" class="card animate-on-scroll" style="padding: 2rem; text-align: center; border: 1px solid var(--border);">
+            <h4>Produktdatablad</h4>
+            <p class="text-small">Tekniska specifikationer och prestandadata.</p>
+          </a>
+          <a href="https://www.dalapro.se/dokument" target="_blank" rel="noopener" class="card animate-on-scroll" style="padding: 2rem; text-align: center; border: 1px solid var(--border);">
+            <h4>Säkerhetsdatablad (SDB)</h4>
+            <p class="text-small">Hantering, förvaring och säkerhetsföreskrifter.</p>
+          </a>
+          <a href="https://www.dalapro.se/dokument" target="_blank" rel="noopener" class="card animate-on-scroll" style="padding: 2rem; text-align: center; border: 1px solid var(--border);">
+            <h4>Övriga certifikat</h4>
+            <p class="text-small">Miljöinformation, EPD och bruksanvisningar.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-grey" id="faq">
+      <div class="container" style="max-width: 800px;">
+        <h2 class="text-center animate-on-scroll">Vanliga frågor</h2>
+        <div class="accordion animate-on-scroll" style="margin-top: 2rem;">
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">Vad är skillnaden mellan handspackel och rullspackel?</button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>Handspackel är formulerade för applicering med spackelspade och erbjuder hög kontroll för detaljer och mindre ytor. Rullspackel har en specifik konsistens som är optimerad för att rullas ut, vilket gör det snabbare och mer ergonomiskt att täcka stora, jämna ytor som väggar och tak.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">Hur väljer jag rätt spackel för mitt projekt?</button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>Valet beror på underlag, skadans djup och önskad applikationsmetod. För djupa hål rekommenderas grovspackel eller pulverspackel, medan fina slutspacklingar kräver färdigblandade lättspackel. Använd vår produktguide ovan eller kontakta vår tekniska support för vägledning.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">Var hittar jag tekniska datablad och säkerhetsdatablad?</button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>Alla officiella dokument, inklusive produktdatablad, säkerhetsdatablad (SDB) och miljödeklarationer, finns samlade i vår <a href="https://www.dalapro.se/dokument" target="_blank" rel="noopener" style="color: var(--dalapro-red); text-decoration: underline;">dokumentdatabas</a>.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">Var tillverkas Dalapros produkter?</button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>Dalapros produkter utvecklas och tillverkas i Sverige vid våra anläggningar i Sala och Glanshammar, vilket säkerställer hög kvalitet och korta transportvägar inom Norden.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">Kan Scanspac erbjuda private-label-produkter?</button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                <p>Ja, Scanspac erbjuder tillverkning av egna varumärken (private label) för kvalificerade B2B-kunder inom färg, byggmaterial och detaljhandel. Kontakta oss via formuläret nedan för att diskutera era behov.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="kontakt">
+      <div class="container">
+        <h2 class="text-center animate-on-scroll">Vi hjälper dig hitta rätt lösning.</h2>
+        <div class="contact-grid" style="margin-top: 3rem;">
+          <div class="contact-info-card animate-on-scroll">
+            <h3>Kontaktuppgifter</h3>
+            <p style="margin-top: 1.5rem;"><strong>Saint-Gobain Sweden AB, Scanspac</strong></p>
+            <p>Telefon: <a href="tel:+4619463400">+46 19 46 34 00</a><br>
+            E-post: <a href="mailto:info.scanspac@saint-gobain.com">info.scanspac@saint-gobain.com</a></p>
+            
+            <h4 style="margin-top: 2rem; color: var(--white);">Våra platser</h4>
+            <p class="text-small" style="color: rgba(255,255,255,0.7); margin-bottom: 0.5rem;">
+              <strong>Huvudkontor och fabrik:</strong><br>
+              Kemivägen 7, 705 97 Glanshammar
+            </p>
+            <p class="text-small" style="color: rgba(255,255,255,0.7); margin-bottom: 0.5rem;">
+              <strong>Sala kontor och fabrik:</strong><br>
+              Norrängsgatan 35, 733 38 Sala
+            </p>
+            <p class="text-small" style="color: rgba(255,255,255,0.7);">
+              <strong>Fabrik och tekniskt testcenter:</strong><br>
+              Hjälmarsberg 311, 705 10 Örebro
+            </p>
+          </div>
+
+          <div class="animate-on-scroll">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Namn *</label>
+                  <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                  <label for="company">Företag</label>
+                  <input type="text" id="company" name="company">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">E-post *</label>
+                  <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Telefon</label>
+                  <input type="tel" id="phone" name="phone">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="enquiryType">Ärendetyp *</label>
+                <select id="enquiryType" name="enquiryType" required>
+                  <option value="">Välj ärendetyp...</option>
+                  <option value="Produktfråga">Produktfråga</option>
+                  <option value="Teknisk support">Teknisk support</option>
+                  <option value="Återförsäljare och distribution">Återförsäljare och distribution</option>
+                  <option value="Private label">Private label / Tillverkning</option>
+                  <option value="Övrigt">Övrigt</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Meddelande *</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <div class="checkbox-group">
+                <input type="checkbox" id="consent" name="consent" required>
+                <label for="consent" class="text-small">Jag godkänner att mina uppgifter behandlas för att hantera denna förfrågan enligt integritetspolicyn.</label>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;">Skicka förfrågan</button>
+              <p class="disclaimer">* Detta är ett demonstrationsformulär. I en produktionmiljö skulle detta kopplas till en säker backend-tjänst.</p>
+            </form>
+            
+            <div class="form-success" id="formSuccess">
+              <h3>Tack för ditt meddelande!</h3>
+              <p>Vi har tagit emot din förfrågan och återkommer till dig så snart som möjligt.</p>
+              <button class="btn btn-secondary" id="resetFormBtn" style="margin-top: 1rem;">Skicka ett nytt meddelande</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid grid-4">
+        <div>
+          <div class="footer-brand">DALA<span>PRO</span></div>
+          <p class="text-small" style="color: rgba(255,255,255,0.6);">Utvecklat för professionella resultat. En del av Saint-Gobain Sweden AB, Scanspac.</p>
+        </div>
+        <div>
+          <h4>Produkter</h4>
+          <ul>
+            <li><a href="#produkter">Färdigblandat spackel</a></li>
+            <li><a href="#produkter">Pulverspackel</a></li>
+            <li><a href="#produkter">Rullspackel</a></li>
+            <li><a href="#produkter">Fog och skarv</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resurser</h4>
+          <ul>
+            <li><a href="https://www.dalapro.se/dokument" target="_blank" rel="noopener">Dokumentation & Datablad</a></li>
+            <li><a href="#kunskap">Spacklingshandbok</a></li>
+            <li><a href="#berakna">Åtgångsberäkning</a></li>
+            <li><a href="#faq">Vanliga frågor</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Företaget</h4>
+          <ul>
+            <li><a href="#scanspac">Om Scanspac</a></li>
+            <li><a href="#hallbarhet">Hållbarhet</a></li>
+            <li><a href="https://www.scanspac.com/" target="_blank" rel="noopener">Scanspac.com</a></li>
+            <li><a href="https://www.saint-gobain.se/" target="_blank" rel="noopener">Saint-Gobain Sverige</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="text-small" style="color: rgba(255,255,255,0.5);">&copy; 2026 Saint-Gobain Sweden AB, Scanspac. Alla rättigheter förbehållna.</p>
+        <div class="text-small" style="color: rgba(255,255,255,0.5);">
+          <a href="#" style="margin-right: 1rem;">Integritetspolicy</a>
+          <a href="#">Cookie-policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Tillbaka till toppen">&uarr;</button>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      
+      /* =========================================
+         1. STICKY HEADER
+         ========================================= */
+      const header = document.getElementById('header');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      });
+
+      /* =========================================
+         2. MOBILE NAVIGATION
+         ========================================= */
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const mobileOverlay = document.getElementById('mobileOverlay');
+      const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      function toggleMenu(open) {
+        if (open) {
+          mobileDrawer.classList.add('open');
+          mobileOverlay.classList.add('open');
+          mobileDrawer.setAttribute('aria-hidden', 'false');
+          mobileMenuBtn.setAttribute('aria-expanded', 'true');
+          document.body.style.overflow = 'hidden';
+        } else {
+          mobileDrawer.classList.remove('open');
+          mobileOverlay.classList.remove('open');
+          mobileDrawer.setAttribute('aria-hidden', 'true');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          document.body.style.overflow = '';
+        }
+      }
+
+      mobileMenuBtn.addEventListener('click', () => toggleMenu(true));
+      mobileCloseBtn.addEventListener('click', () => toggleMenu(false));
+      mobileOverlay.addEventListener('click', () => toggleMenu(false));
+      mobileLinks.forEach(link => link.addEventListener('click', () => toggleMenu(false)));
+
+      /* =========================================
+         3. SMOOTH SCROLL & ACTIVE NAV
+         ========================================= */
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const targetId = this.getAttribute('href');
+          if (targetId === '#') return;
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            e.preventDefault();
+            const headerOffset = 80;
+            const elementPosition = targetElement.getBoundingClientRect().top;
+            const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+            window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+          }
+        });
+      });
+
+      /* =========================================
+         4. PRODUCT CATALOGUE & FILTERING
+         ========================================= */
+      // OBS: Exempeldata. Ersätt med verifierade produkter från Dalapros officiella katalog.
+      const products = [
+        { id: 1, name: "Dalapro Nova", category: "Färdigblandat", application: "Vägg & Tak", description: "Grått färdigblandat allroundspackel med god fyllnadsförmåga och smidig konsistens.", image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=400&q=80" },
+        { id: 2, name: "Dalapro Maximum", category: "Färdigblandat", application: "Vägg", description: "Grovspackel med mycket hög fyllförmåga för djupa hål och ojämnheter.", image: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=400&q=80" },
+        { id: 3, name: "Dalapro Joint", category: "Fog och skarv", application: "Gips", description: "Slagfast och slitstarkt spackel med vidhäftning för gipspladeskarvar och hörnprofiler.", image: "https://images.unsplash.com/photo-1504307651254-35680f356f0e?auto=format&fit=crop&w=400&q=80" },
+        { id: 4, name: "Dalapro Roll Nova", category: "Rullspackel", application: "Vägg & Tak", description: "Ergonomiskt rullspackel för snabb och jämn applicering på stora ytor.", image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=400&q=80" },
+        { id: 5, name: "Dalapro DM20", category: "Pulverspackel", application: "Reparation", description: "Snabbtorkande pulverspackel för inomhusreparationer, kan appliceras i lager upp till 50 mm.", image: "https://images.unsplash.com/photo-1590089415225-401eb6b9861d?auto=format&fit=crop&w=400&q=80" }
+      ];
+
+      const productGrid = document.getElementById('productGrid');
+      const productSearch = document.getElementById('productSearch');
+      const categoryFilter = document.getElementById('categoryFilter');
+      const applicationFilter = document.getElementById('applicationFilter');
+      const clearFiltersBtn = document.getElementById('clearFilters');
+
+      function renderProducts(items) {
+        productGrid.innerHTML = '';
+        if (items.length === 0) {
+          productGrid.innerHTML = '<p class="text-center" style="grid-column: 1/-1; padding: 2rem;">Inga produkter matchar dina filter.</p>';
+          return;
+        }
+        items.forEach(product => {
+          const card = document.createElement('article');
+          card.className = 'product-card animate-on-scroll visible';
+          card.innerHTML = `
+            <div class="product-card-img">
+              <img src="${product.image}" alt="${product.name}" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <span class="product-tag">${product.category}</span>
+              <h4>${product.name}</h4>
+              <p class="text-small" style="margin-bottom: 1rem;">${product.description}</p>
+              <p class="text-small"><strong>Användning:</strong> ${product.application}</p>
+              <a href="https://www.dalapro.se/" target="_blank" rel="noopener" class="btn btn-text" style="margin-top: 1rem; display: inline-block;">Se teknisk info</a>
+            </div>
+          `;
+          productGrid.appendChild(card);
+        });
+      }
+
+      function filterProducts() {
+        const searchVal = productSearch.value.toLowerCase();
+        const catVal = categoryFilter.value;
+        const appVal = applicationFilter.value;
+
+        const filtered = products.filter(p => {
+          const matchesSearch = p.name.toLowerCase().includes(searchVal) || p.description.toLowerCase().includes(searchVal);
+          const matchesCat = catVal === 'all' || p.category === catVal;
+          const matchesApp = appVal === 'all' || p.application.includes(appVal);
+          return matchesSearch && matchesCat && matchesApp;
+        });
+        renderProducts(filtered);
+      }
+
+      productSearch.addEventListener('input', filterProducts);
+      categoryFilter.addEventListener('change', filterProducts);
+      applicationFilter.addEventListener('change', filterProducts);
+      
+      clearFiltersBtn.addEventListener('click', () => {
+        productSearch.value = '';
+        categoryFilter.value = 'all';
+        applicationFilter.value = 'all';
+        filterProducts();
+      });
+
+      renderProducts(products);
+
+      /* =========================================
+         5. MATERIAL CONSUMPTION CALCULATOR
+         ========================================= */
+      const calcBtn = document.getElementById('calcBtn');
+      const calcResult = document.getElementById('calcResult');
+      const calcOutput = document.getElementById('calcOutput');
+
+      calcBtn.addEventListener('click', () => {
+        const area = parseFloat(document.getElementById('calcArea').value);
+        const thickness = parseFloat(document.getElementById('calcThickness').value);
+        const density = parseFloat(document.getElementById('calcProduct').value);
+
+        if (!area || !thickness || area <= 0 || thickness <= 0) {
+          alert('Vänligen ange giltiga värden för yta och tjocklek (måste vara större än 0).');
+          return;
+        }
+
+        // Formel: Area * Tjocklek * Densitetsfaktor (kg per m2 per mm)
+        // OBS: Detta är en förenklad modell för demonstration. 
+        const estimatedKg = (area * thickness * density).toFixed(1);
+        
+        calcOutput.textContent = estimatedKg;
+        calcResult.classList.add('visible');
+      });
+
+      /* =========================================
+         6. FAQ ACCORDION
+         ========================================= */
+      const accordionHeaders = document.querySelectorAll('.accordion-header');
+      accordionHeaders.forEach(header => {
+        header.addEventListener('click', () => {
+          const item = header.parentElement;
+          const content = item.querySelector('.accordion-content');
+          const isOpen = item.classList.contains('open');
+
+          // Close all others
+          document.querySelectorAll('.accordion-item').forEach(i => {
+            i.classList.remove('open');
+            i.querySelector('.accordion-content').style.maxHeight = null;
+            i.querySelector('.accordion-header').setAttribute('aria-expanded', 'false');
+          });
+
+          if (!isOpen) {
+            item.classList.add('open');
+            content.style.maxHeight = content.scrollHeight + "px";
+            header.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      /* =========================================
+         7. CONTACT FORM VALIDATION & SUBMISSION
+         ========================================= */
+      const contactForm = document.getElementById('contactForm');
+      const formSuccess = document.getElementById('formSuccess');
+      const resetFormBtn = document.getElementById('resetFormBtn');
+
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Basic validation check
+        const email = document.getElementById('email').value;
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        
+        if (!emailRegex.test(email)) {
+          alert('Vänligen ange en giltig e-postadress.');
+          return;
+        }
+
+        if (!document.getElementById('consent').checked) {
+          alert('Du måste godkänna behandlingen av dina personuppgifter.');
+          return;
+        }
+
+        // Simulate API call / form submission
+        // Här integreras backend eller formulärtjänst (t.ex. Formspree, Netlify Forms eller egen API-endpoint).
+        contactForm.style.display = 'none';
+        formSuccess.classList.add('visible');
+      });
+
+      resetFormBtn.addEventListener('click', () => {
+        contactForm.reset();
+        contactForm.style.display = 'block';
+        formSuccess.classList.remove('visible');
+      });
+
+      /* =========================================
+         8. SCROLL ANIMATIONS (Intersection Observer)
+         ========================================= */
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll('.animate-on-scroll').forEach(el => {
+        observer.observe(el);
+      });
+
+      /* =========================================
+         9. BACK TO TOP BUTTON
+         ========================================= */
+      const backToTopBtn = document.getElementById('backToTop');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 500) {
+          backToTopBtn.classList.add('visible');
+        } else {
+          backToTopBtn.classList.remove('visible');
+        }
+      });
+
+      backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+    });
+  </script>
+</body>
+</html>
