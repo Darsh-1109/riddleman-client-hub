@@ -1,0 +1,1762 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tyko Coffee Co. Amritsar | Coffee, Cold Brews & All-Day Cafe</title>
+    <meta name="description" content="Discover Tyko Coffee Co. in Ranjit Avenue, Amritsar. Explore specialty coffee, creative cold brews, refreshing matcha, breakfast, bakery and all-day cafe favourites.">
+    <meta name="keywords" content="Coffee shop in Amritsar, Cafe in Ranjit Avenue, Specialty coffee Amritsar, Cold brew coffee Amritsar, Best cafe in Ranjit Avenue, Breakfast cafe Amritsar, Matcha in Amritsar, Coffee and brunch Amritsar">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Tyko Coffee Co. Amritsar | Coffee, Cold Brews & All-Day Cafe">
+    <meta property="og:description" content="Discover thoughtfully crafted coffee, creative cold brews, refreshing matcha and an all-day menu made for every kind of craving.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:locale" content="en_IN">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CafeOrCoffeeShop",
+      "name": "Tyko Coffee Co.",
+      "image": "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1600&q=80",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "SCO 47, D Block Building, Gumtala Sub Urban, D Block, Ranjit Avenue",
+        "addressLocality": "Amritsar",
+        "addressRegion": "Punjab",
+        "postalCode": "143001",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.6644,
+        "longitude": 74.8503
+      },
+      "telephone": "+919815514141",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "08:00",
+          "closes": "23:00"
+        }
+      ],
+      "servesCuisine": ["Coffee", "Cafe", "Breakfast", "Bakery"],
+      "priceRange": "₹₹"
+    }
+    </script>
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --color-espresso: #30251F;
+            --color-ivory: #F6F2E9;
+            --color-sand: #D9CCB8;
+            --color-olive: #777B5C;
+            --color-caramel: #B77C4C;
+            --color-charcoal: #272725;
+            --color-white: #FFFFFF;
+            
+            --font-heading: 'DM Serif Display', serif;
+            --font-body: 'Manrope', sans-serif;
+            --font-label: 'Space Mono', monospace;
+            
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 4rem;
+            --spacing-xl: 6rem;
+            
+            --transition-base: 0.3s ease;
+            --shadow-soft: 0 4px 20px rgba(48, 37, 31, 0.08);
+        }
+
+        /* Reset & Base */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        body {
+            background-color: var(--color-ivory);
+            color: var(--color-espresso);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: color var(--transition-base);
+        }
+
+        a:focus-visible, button:focus-visible {
+            outline: 2px solid var(--color-caramel);
+            outline-offset: 3px;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            font-weight: 400;
+            line-height: 1.2;
+        }
+
+        .label {
+            font-family: var(--font-label);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--color-olive);
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: var(--spacing-sm);
+            color: var(--color-espresso);
+        }
+
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: var(--color-olive);
+            max-width: 600px;
+            margin-bottom: var(--spacing-md);
+        }
+
+        /* Layout Utilities */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+
+        .section {
+            padding: var(--spacing-xl) 0;
+        }
+
+        .grid {
+            display: grid;
+            gap: var(--spacing-md);
+        }
+
+        .grid-2 { grid-template-columns: repeat(2, 1fr); }
+        .grid-3 { grid-template-columns: repeat(3, 1fr); }
+        .grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+        @media (max-width: 900px) {
+            .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.875rem 2rem;
+            font-family: var(--font-label);
+            font-size: 0.8rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            border: 1px solid transparent;
+            cursor: pointer;
+            transition: all var(--transition-base);
+        }
+
+        .btn-primary {
+            background-color: var(--color-espresso);
+            color: var(--color-ivory);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-caramel);
+            color: var(--color-white);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--color-espresso);
+            border-color: var(--color-espresso);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--color-espresso);
+            color: var(--color-ivory);
+        }
+
+        .btn-light {
+            background-color: var(--color-ivory);
+            color: var(--color-espresso);
+        }
+
+        .btn-light:hover {
+            background-color: var(--color-sand);
+        }
+
+        /* Animations */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: var(--spacing-sm) 0;
+            transition: background-color var(--transition-base), box-shadow var(--transition-base);
+        }
+
+        .header.scrolled {
+            background-color: var(--color-ivory);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            color: var(--color-espresso);
+            letter-spacing: -0.02em;
+        }
+
+        .nav-desktop {
+            display: none;
+        }
+
+        @media (min-width: 900px) {
+            .nav-desktop {
+                display: flex;
+                align-items: center;
+                gap: var(--spacing-md);
+            }
+        }
+
+        .nav-link {
+            font-family: var(--font-label);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--color-espresso);
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: var(--color-caramel);
+            transition: width var(--transition-base);
+        }
+
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+
+        .mobile-toggle {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        @media (min-width: 900px) {
+            .mobile-toggle { display: none; }
+        }
+
+        .mobile-toggle span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background-color: var(--color-espresso);
+            transition: transform var(--transition-base);
+        }
+
+        .mobile-nav {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 80%;
+            max-width: 400px;
+            height: 100vh;
+            background-color: var(--color-ivory);
+            padding: var(--spacing-lg) var(--spacing-md);
+            transition: right var(--transition-base);
+            z-index: 1001;
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-md);
+        }
+
+        .mobile-nav.open {
+            right: 0;
+        }
+
+        .mobile-nav-overlay {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(48, 37, 31, 0.5);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity var(--transition-base);
+            z-index: 1000;
+        }
+
+        .mobile-nav-overlay.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .mobile-nav-close {
+            align-self: flex-end;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--color-espresso);
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .hero-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: var(--spacing-lg);
+            }
+        }
+
+        .hero-content {
+            z-index: 2;
+        }
+
+        .hero-eyebrow {
+            margin-bottom: var(--spacing-sm);
+            color: var(--color-caramel);
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            margin-bottom: var(--spacing-md);
+            color: var(--color-espresso);
+        }
+
+        .hero-text {
+            font-size: 1.125rem;
+            color: var(--color-olive);
+            margin-bottom: var(--spacing-md);
+            max-width: 500px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: var(--spacing-sm);
+            flex-wrap: wrap;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .hero-detail {
+            font-family: var(--font-label);
+            font-size: 0.75rem;
+            letter-spacing: 0.1em;
+            color: var(--color-sand);
+            border-top: 1px solid var(--color-sand);
+            padding-top: var(--spacing-sm);
+            display: inline-block;
+        }
+
+        .hero-image {
+            position: relative;
+            height: 60vh;
+            min-height: 400px;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Brand Intro */
+        .brand-intro {
+            background-color: var(--color-white);
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        @media (min-width: 900px) {
+            .intro-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .intro-image {
+            height: 500px;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .intro-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Coffee Experience */
+        .coffee-card {
+            background-color: var(--color-white);
+            padding: var(--spacing-md);
+            border-radius: 4px;
+            transition: transform var(--transition-base);
+        }
+
+        .coffee-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .coffee-card-image {
+            height: 250px;
+            margin-bottom: var(--spacing-sm);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .coffee-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .coffee-card:hover .coffee-card-image img {
+            transform: scale(1.05);
+        }
+
+        .coffee-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .coffee-card p {
+            color: var(--color-olive);
+            font-size: 0.95rem;
+        }
+
+        /* Menu Section */
+        .menu-section {
+            background-color: var(--color-white);
+        }
+
+        .menu-tabs {
+            display: flex;
+            gap: var(--spacing-sm);
+            overflow-x: auto;
+            padding-bottom: var(--spacing-sm);
+            margin-bottom: var(--spacing-md);
+            border-bottom: 1px solid var(--color-sand);
+            scrollbar-width: none;
+        }
+
+        .menu-tabs::-webkit-scrollbar {
+            display: none;
+        }
+
+        .menu-tab {
+            background: none;
+            border: none;
+            font-family: var(--font-label);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--color-olive);
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            white-space: nowrap;
+            border-bottom: 2px solid transparent;
+            transition: all var(--transition-base);
+        }
+
+        .menu-tab.active {
+            color: var(--color-espresso);
+            border-bottom-color: var(--color-caramel);
+        }
+
+        .menu-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .menu-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: var(--spacing-sm) 0;
+            border-bottom: 1px dashed var(--color-sand);
+        }
+
+        .menu-item-name {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            color: var(--color-espresso);
+        }
+
+        .menu-item-desc {
+            font-size: 0.9rem;
+            color: var(--color-olive);
+            margin-top: 0.25rem;
+        }
+
+        .menu-disclaimer {
+            margin-top: var(--spacing-md);
+            font-size: 0.8rem;
+            color: var(--color-olive);
+            font-style: italic;
+        }
+
+        /* Signature Drinks */
+        .signature-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+        }
+
+        @media (min-width: 768px) {
+            .signature-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .signature-item {
+            position: relative;
+            height: 400px;
+            border-radius: 4px;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+        }
+
+        .signature-item img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .signature-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .signature-overlay {
+            position: relative;
+            z-index: 2;
+            background: linear-gradient(to top, rgba(48, 37, 31, 0.9), transparent);
+            width: 100%;
+            padding: var(--spacing-md);
+            color: var(--color-ivory);
+        }
+
+        .signature-overlay h3 {
+            font-size: 1.75rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* All-Day Dining */
+        .dining-item {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+            align-items: center;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        @media (min-width: 768px) {
+            .dining-item {
+                grid-template-columns: 1fr 1fr;
+            }
+            .dining-item:nth-child(even) .dining-image {
+                order: 2;
+            }
+        }
+
+        .dining-image {
+            height: 350px;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .dining-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .dining-content h3 {
+            font-size: 2rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        /* Our Space */
+        .space-section {
+            background-color: var(--color-espresso);
+            color: var(--color-ivory);
+        }
+
+        .space-section .section-title,
+        .space-section .section-subtitle {
+            color: var(--color-ivory);
+        }
+
+        .space-section .section-subtitle {
+            color: var(--color-sand);
+        }
+
+        .space-image {
+            width: 100%;
+            height: 60vh;
+            min-height: 400px;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-top: var(--spacing-md);
+        }
+
+        .space-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Why Visit */
+        .reason-card {
+            padding: var(--spacing-md);
+            border: 1px solid var(--color-sand);
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .reason-card h3 {
+            font-size: 1.25rem;
+            margin: var(--spacing-sm) 0;
+        }
+
+        .reason-card p {
+            font-size: 0.95rem;
+            color: var(--color-olive);
+        }
+
+        /* Gallery */
+        .gallery-grid {
+            column-count: 3;
+            column-gap: var(--spacing-sm);
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid { column-count: 2; }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-grid { column-count: 1; }
+        }
+
+        .gallery-item {
+            break-inside: avoid;
+            margin-bottom: var(--spacing-sm);
+            border-radius: 4px;
+            overflow: hidden;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.03);
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(39, 39, 37, 0.95);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: var(--spacing-md);
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-img {
+            max-width: 90%;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 4px;
+        }
+
+        .lightbox-close, .lightbox-prev, .lightbox-next {
+            position: absolute;
+            background: none;
+            border: none;
+            color: var(--color-ivory);
+            font-size: 2rem;
+            cursor: pointer;
+            padding: var(--spacing-sm);
+            transition: color var(--transition-base);
+        }
+
+        .lightbox-close:hover, .lightbox-prev:hover, .lightbox-next:hover {
+            color: var(--color-caramel);
+        }
+
+        .lightbox-close { top: 1rem; right: 1rem; }
+        .lightbox-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
+        .lightbox-next { right: 1rem; top: 50%; transform: translateY(-50%); }
+
+        /* Reviews Placeholder */
+        .reviews-placeholder {
+            background-color: var(--color-white);
+            border: 1px dashed var(--color-sand);
+            border-radius: 4px;
+            padding: var(--spacing-lg);
+            text-align: center;
+        }
+
+        .reviews-placeholder p {
+            color: var(--color-olive);
+            font-style: italic;
+        }
+
+        /* Reservations */
+        .reservation-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-md);
+        }
+
+        @media (min-width: 768px) {
+            .reservation-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .reservation-card {
+            background-color: var(--color-white);
+            padding: var(--spacing-md);
+            border-radius: 4px;
+            text-align: center;
+            border: 1px solid var(--color-sand);
+            transition: all var(--transition-base);
+        }
+
+        .reservation-card:hover {
+            border-color: var(--color-caramel);
+            transform: translateY(-3px);
+        }
+
+        .reservation-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        /* Contact */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+        }
+
+        @media (min-width: 900px) {
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .contact-info p {
+            margin-bottom: var(--spacing-sm);
+            font-size: 1.1rem;
+        }
+
+        .contact-info a {
+            color: var(--color-caramel);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 4px;
+            overflow: hidden;
+            background-color: var(--color-sand);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Enquiry Form */
+        .form-group {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .form-label {
+            display: block;
+            font-family: var(--font-label);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+            color: var(--color-olive);
+        }
+
+        .form-input, .form-textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--color-sand);
+            background-color: var(--color-white);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            color: var(--color-espresso);
+            border-radius: 2px;
+            transition: border-color var(--transition-base);
+        }
+
+        .form-input:focus, .form-textarea:focus {
+            outline: none;
+            border-color: var(--color-caramel);
+        }
+
+        .form-error {
+            color: #c0392b;
+            font-size: 0.85rem;
+            margin-top: 0.25rem;
+            display: none;
+        }
+
+        .form-success {
+            background-color: var(--color-olive);
+            color: var(--color-white);
+            padding: var(--spacing-sm);
+            border-radius: 4px;
+            margin-top: var(--spacing-sm);
+            display: none;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--color-espresso);
+            color: var(--color-ivory);
+            padding: var(--spacing-xl) 0 var(--spacing-md);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        @media (min-width: 768px) {
+            .footer-grid {
+                grid-template-columns: 2fr 1fr 1fr 1fr;
+            }
+        }
+
+        .footer-brand {
+            font-family: var(--font-heading);
+            font-size: 1.75rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .footer-desc {
+            color: var(--color-sand);
+            font-size: 0.95rem;
+            max-width: 300px;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .footer-title {
+            font-family: var(--font-label);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--color-caramel);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-links a {
+            color: var(--color-sand);
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--color-white);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(217, 204, 184, 0.2);
+            padding-top: var(--spacing-md);
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--color-sand);
+        }
+
+        /* Back to top */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 48px;
+            height: 48px;
+            background-color: var(--color-caramel);
+            color: var(--color-white);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all var(--transition-base);
+            z-index: 900;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--color-espresso);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#home" class="logo">TYKO COFFEE CO.</a>
+            
+            <nav class="nav-desktop">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#coffee" class="nav-link">Coffee</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#space" class="nav-link">Our Space</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#reservations" class="btn btn-primary">Find Your Table</a>
+            </nav>
+
+            <button class="mobile-toggle" aria-label="Open menu" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav-overlay" id="mobileOverlay"></div>
+    <nav class="mobile-nav" id="mobileNav">
+        <button class="mobile-nav-close" aria-label="Close menu" id="mobileClose">&times;</button>
+        <a href="#home" class="nav-link mobile-link">Home</a>
+        <a href="#coffee" class="nav-link mobile-link">Coffee</a>
+        <a href="#menu" class="nav-link mobile-link">Menu</a>
+        <a href="#space" class="nav-link mobile-link">Our Space</a>
+        <a href="#gallery" class="nav-link mobile-link">Gallery</a>
+        <a href="#contact" class="nav-link mobile-link">Contact</a>
+        <a href="#reservations" class="btn btn-primary mobile-link">Find Your Table</a>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content animate-on-scroll">
+                        <p class="label hero-eyebrow">SPECIALTY COFFEE · ALL-DAY CAFE · AMRITSAR</p>
+                        <h1 class="hero-title">A Better Kind of Coffee Break.</h1>
+                        <p class="hero-text">From carefully crafted espresso to refreshing cold brews and all-day cafe favourites, find your next favourite moment at Tyko.</p>
+                        <div class="hero-actions">
+                            <a href="#coffee" class="btn btn-primary">Explore Our Coffee</a>
+                            <a href="#menu" class="btn btn-secondary">Discover the Menu</a>
+                        </div>
+                        <span class="hero-detail">COFFEE, FOOD & GOOD COMPANY.</span>
+                    </div>
+                    <div class="hero-image animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=800&q=80" alt="Specialty coffee extraction in a contemporary cafe setting" loading="eager">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Introduction -->
+        <section class="section brand-intro" id="intro">
+            <div class="container">
+                <div class="intro-grid">
+                    <div class="intro-content animate-on-scroll">
+                        <p class="label">Our Philosophy</p>
+                        <h2 class="section-title">Not Just Coffee. A Whole Experience.</h2>
+                        <p class="section-subtitle">Some days call for a strong espresso. Others call for a refreshing cold brew, a matcha, a good meal or a long conversation. At Tyko Coffee Co., explore a menu that brings together coffee favourites, creative beverages and all-day cafe dining.</p>
+                        <p style="color: var(--color-olive); margin-bottom: var(--spacing-md);">We are a destination for coffee lovers, a place to explore different coffee preparations and flavours, and a relaxed meeting place for friends. Our contemporary cafe atmosphere and all-day dining menu complete the experience.</p>
+                        <p class="label" style="color: var(--color-caramel);">Coffee, Curiosity & Everything In Between.</p>
+                    </div>
+                    <div class="intro-image animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Contemporary cafe interior with warm lighting" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Coffee Experience -->
+        <section class="section" id="coffee">
+            <div class="container">
+                <div class="animate-on-scroll" style="text-align: center; margin-bottom: var(--spacing-lg);">
+                    <p class="label">The Craft</p>
+                    <h2 class="section-title">The Coffee Side of Life.</h2>
+                    <p class="section-subtitle" style="margin: 0 auto;">From familiar espresso favourites to refreshing and experimental combinations, explore coffee in more than one way.</p>
+                </div>
+                
+                <div class="grid grid-3">
+                    <div class="coffee-card animate-on-scroll">
+                        <div class="coffee-card-image">
+                            <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=600&q=80" alt="Espresso and classic coffee preparations" loading="lazy">
+                        </div>
+                        <p class="label">01</p>
+                        <h3>Espresso & Classics</h3>
+                        <p>Espresso, Doppio, Americano, Cortado, Flat White, and other carefully crafted espresso-based drinks.</p>
+                    </div>
+                    
+                    <div class="coffee-card animate-on-scroll">
+                        <div class="coffee-card-image">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80" alt="Signature latte with latte art" loading="lazy">
+                        </div>
+                        <p class="label">02</p>
+                        <h3>Signature Lattes</h3>
+                        <p>Thoughtfully crafted coffee and milk-based beverages, designed for comfort and flavour exploration.</p>
+                    </div>
+
+                    <div class="coffee-card animate-on-scroll">
+                        <div class="coffee-card-image">
+                            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=600&q=80" alt="Iced cold brew coffee in a transparent glass" loading="lazy">
+                        </div>
+                        <p class="label">03</p>
+                        <h3>Cold Brew Collection</h3>
+                        <p>Creative combinations including Orange, Lemon, Dates, Honey, and Vietnamese-inspired cold brew.</p>
+                    </div>
+
+                    <div class="coffee-card animate-on-scroll">
+                        <div class="coffee-card-image">
+                            <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=600&q=80" alt="Refreshing matcha drink" loading="lazy">
+                        </div>
+                        <p class="label">04</p>
+                        <h3>Matcha & Alternatives</h3>
+                        <p>Premium matcha, iced matcha, smoothies, hot chocolate, mocktails, and other refreshing beverages.</p>
+                    </div>
+
+                    <div class="coffee-card animate-on-scroll">
+                        <div class="coffee-card-image">
+                            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80" alt="Coffee paired with bakery items" loading="lazy">
+                        </div>
+                        <p class="label">05</p>
+                        <h3>Coffee Pairings</h3>
+                        <p>Connect your favourite beverages with our curated selection of bakery items and cafe meals.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="section menu-section" id="menu">
+            <div class="container">
+                <div class="animate-on-scroll" style="text-align: center; margin-bottom: var(--spacing-lg);">
+                    <p class="label">The Menu</p>
+                    <h2 class="section-title">Good Food. Great Coffee. No Compromises.</h2>
+                    <p class="section-subtitle" style="margin: 0 auto;">Explore a menu that goes beyond the cup, with breakfast favourites, bakery treats and satisfying cafe meals.</p>
+                </div>
+
+                <div class="menu-tabs animate-on-scroll" role="tablist">
+                    <button class="menu-tab active" data-target="menu-coffee" role="tab" aria-selected="true">Coffee & Espresso</button>
+                    <button class="menu-tab" data-target="menu-cold" role="tab" aria-selected="false">Cold Coffee & Beverages</button>
+                    <button class="menu-tab" data-target="menu-breakfast" role="tab" aria-selected="false">Breakfast & Brunch</button>
+                    <button class="menu-tab" data-target="menu-bakery" role="tab" aria-selected="false">Bakery</button>
+                    <button class="menu-tab" data-target="menu-sandwiches" role="tab" aria-selected="false">Sandwiches & Light Meals</button>
+                    <button class="menu-tab" data-target="menu-pasta" role="tab" aria-selected="false">Pasta & Cafe Meals</button>
+                    <button class="menu-tab" data-target="menu-desserts" role="tab" aria-selected="false">Desserts</button>
+                </div>
+
+                <div class="menu-content active" id="menu-coffee" role="tabpanel">
+                    <div class="menu-item"><div><div class="menu-item-name">Espresso</div><div class="menu-item-desc">Classic, concentrated coffee shot.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Doppio</div><div class="menu-item-desc">Double shot of espresso.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Americano</div><div class="menu-item-desc">Espresso diluted with hot water.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Cortado</div><div class="menu-item-desc">Equal parts espresso and steamed milk.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Flat White</div><div class="menu-item-desc">Espresso with microfoam milk.</div></div></div>
+                </div>
+
+                <div class="menu-content" id="menu-cold" role="tabpanel">
+                    <div class="menu-item"><div><div class="menu-item-name">Cold Brew (Orange)</div><div class="menu-item-desc">Slow-steeped cold brew with a hint of orange.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Cold Brew (Lemon)</div><div class="menu-item-desc">Refreshing cold brew with citrus notes.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Cold Brew (Dates)</div><div class="menu-item-desc">Naturally sweetened cold brew infusion.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Cold Brew (Honey)</div><div class="menu-item-desc">Smooth cold brew with a touch of honey.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Vietnamese-Inspired Cold Brew</div><div class="menu-item-desc">Strong cold brew with sweet condensed milk.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Matcha & Smoothies</div><div class="menu-item-desc">Iced matcha, fruit smoothies, and mocktails.</div></div></div>
+                </div>
+
+                <div class="menu-content" id="menu-breakfast" role="tabpanel">
+                    <div class="menu-item"><div><div class="menu-item-name">Omelettes</div><div class="menu-item-desc">Freshly prepared to order.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Bagels</div><div class="menu-item-desc">Toasted bagels with various spreads.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Croissants</div><div class="menu-item-desc">Buttery, flaky, and freshly baked.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Pancakes</div><div class="menu-item-desc">Fluffy breakfast pancakes.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Breakfast Plates</div><div class="menu-item-desc">Hearty combinations to start your day.</div></div></div>
+                </div>
+
+                <div class="menu-content" id="menu-bakery" role="tabpanel">
+                    <div class="menu-item"><div><div class="menu-item-name">Pastries</div><div class="menu-item-desc">Daily selection of freshly baked pastries.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Bakery Selections</div><div class="menu-item-desc">Curated treats to pair with your coffee.</div></div></div>
+                </div>
+
+                <div class="menu-content" id="menu-sandwiches" role="tabpanel">
+                    <div class="menu-item"><div><div class="menu-item-name">Sandwiches</div><div class="menu-item-desc">Freshly made cafe-style sandwiches.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Wraps & Burritos</div><div class="menu-item-desc">Satisfying light meals for any time of day.</div></div></div>
+                </div>
+
+                <div class="menu-content" id="menu-pasta" role="tabpanel">
+                    <div class="menu-item"><div><div class="menu-item-name">Pasta</div><div class="menu-item-desc">Classic and contemporary pasta preparations.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Rice Bowls & Salads</div><div class="menu-item-desc">Nutritious and satisfying cafe meals.</div></div></div>
+                </div>
+
+                <div class="menu-content" id="menu-desserts" role="tabpanel">
+                    <div class="menu-item"><div><div class="menu-item-name">Waffles & Pancakes</div><div class="menu-item-desc">Sweet treats served with toppings.</div></div></div>
+                    <div class="menu-item"><div><div class="menu-item-name">Affogato</div><div class="menu-item-desc">Espresso poured over vanilla gelato.</div></div></div>
+                </div>
+
+                <p class="menu-disclaimer animate-on-scroll">Representative selections based on available categories. Please verify current availability and pricing in-store. <a href="#reservations" class="btn btn-secondary" style="margin-top: 1rem; display: inline-block;">Explore the Full Menu In-Store</a></p>
+            </div>
+        </section>
+
+        <!-- Signature Drinks -->
+        <section class="section">
+            <div class="container">
+                <div class="animate-on-scroll" style="text-align: center; margin-bottom: var(--spacing-lg);">
+                    <p class="label">Beverages</p>
+                    <h2 class="section-title">Something Different in Every Sip.</h2>
+                </div>
+                <div class="signature-grid">
+                    <div class="signature-item animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=80" alt="Creative cold brew combination" loading="lazy">
+                        <div class="signature-overlay">
+                            <p class="label" style="color: var(--color-sand);">Cold Brew Collection</p>
+                            <h3>Experimental & Refreshing</h3>
+                        </div>
+                    </div>
+                    <div class="signature-item animate-on-scroll">
+                        <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=80" alt="Iced matcha latte" loading="lazy">
+                        <div class="signature-overlay">
+                            <p class="label" style="color: var(--color-sand);">Matcha & Alternatives</p>
+                            <h3>Vibrant & Smooth</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- All-Day Dining -->
+        <section class="section" style="background-color: var(--color-white);">
+            <div class="container">
+                <div class="animate-on-scroll" style="text-align: center; margin-bottom: var(--spacing-lg);">
+                    <p class="label">Dining</p>
+                    <h2 class="section-title">Stay for the Coffee. Come Back for the Food.</h2>
+                    <p class="section-subtitle" style="margin: 0 auto;">Whether you're looking for a relaxed breakfast, something light or a satisfying meal, Tyko brings together cafe favourites for different moments of the day.</p>
+                </div>
+
+                <div class="dining-item animate-on-scroll">
+                    <div class="dining-image">
+                        <img src="https://images.unsplash.com/photo-1533089862017-5614ecb352ae?auto=format&fit=crop&w=800&q=80" alt="Breakfast and brunch plate" loading="lazy">
+                    </div>
+                    <div class="dining-content">
+                        <p class="label">Morning</p>
+                        <h3>Breakfast & Brunch</h3>
+                        <p style="color: var(--color-olive);">Start the day with breakfast favourites and something freshly brewed.</p>
+                    </div>
+                </div>
+
+                <div class="dining-item animate-on-scroll">
+                    <div class="dining-image">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Bakery items and coffee" loading="lazy">
+                    </div>
+                    <div class="dining-content">
+                        <p class="label">Snack</p>
+                        <h3>Bakery & Light Bites</h3>
+                        <p style="color: var(--color-olive);">Pair your coffee with a pastry, bagel or something delicious in between.</p>
+                    </div>
+                </div>
+
+                <div class="dining-item animate-on-scroll">
+                    <div class="dining-image">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80" alt="Pasta and cafe meals" loading="lazy">
+                    </div>
+                    <div class="dining-content">
+                        <p class="label">Lunch & Dinner</p>
+                        <h3>Cafe Meals</h3>
+                        <p style="color: var(--color-olive);">Explore pasta, bowls, salads, sandwiches and other satisfying meal options.</p>
+                    </div>
+                </div>
+
+                <div class="dining-item animate-on-scroll">
+                    <div class="dining-image">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=800&q=80" alt="Desserts and sweet treats" loading="lazy">
+                    </div>
+                    <div class="dining-content">
+                        <p class="label">Indulge</p>
+                        <h3>Sweet Treats</h3>
+                        <p style="color: var(--color-olive);">Make room for waffles, pancakes and dessert-inspired favourites.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Space -->
+        <section class="section space-section" id="space">
+            <div class="container">
+                <div class="animate-on-scroll" style="text-align: center; max-width: 700px; margin: 0 auto;">
+                    <p class="label" style="color: var(--color-caramel);">The Atmosphere</p>
+                    <h2 class="section-title">A Space to Slow Down.</h2>
+                    <p class="section-subtitle" style="margin: 0 auto; color: var(--color-sand);">Some of the best moments happen over a cup of coffee. Whether you're catching up with friends, taking a break or spending time over a good meal, Tyko offers a setting to enjoy the moment.</p>
+                </div>
+                <div class="space-image animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1200&q=80" alt="Contemporary cafe interior and seating" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Visit -->
+        <section class="section">
+            <div class="container">
+                <div class="animate-on-scroll" style="text-align: center; margin-bottom: var(--spacing-lg);">
+                    <p class="label">The Experience</p>
+                    <h2 class="section-title">Your Kind of Coffee Place.</h2>
+                </div>
+                <div class="grid grid-3">
+                    <div class="reason-card animate-on-scroll">
+                        <h3>Coffee Exploration</h3>
+                        <p>Espresso classics, cold brews and alternative beverages crafted with care.</p>
+                    </div>
+                    <div class="reason-card animate-on-scroll">
+                        <h3>More Than Coffee</h3>
+                        <p>Breakfast, bakery and full cafe meals to satisfy every craving.</p>
+                    </div>
+                    <div class="reason-card animate-on-scroll">
+                        <h3>Something Refreshing</h3>
+                        <p>Matcha, smoothies and cold beverages for a vibrant pick-me-up.</p>
+                    </div>
+                    <div class="reason-card animate-on-scroll">
+                        <h3>Everyday Meetups</h3>
+                        <p>A welcoming cafe destination designed for casual gatherings.</p>
+                    </div>
+                    <div class="reason-card animate-on-scroll">
+                        <h3>All-Day Experience</h3>
+                        <p>A versatile place to visit for different food and beverage occasions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="section" style="background-color: var(--color-white);" id="gallery">
+            <div class="container">
+                <div class="animate-on-scroll" style="text-align: center; margin-bottom: var(--spacing-lg);">
+                    <p class="label">Visuals</p>
+                    <h2 class="section-title">A Taste of Tyko.</h2>
+                </div>
+                <div class="gallery-grid animate-on-scroll">
+                    <div class="gallery-item" data-index="0">
+                        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=600&q=80" alt="Coffee preparation detail" loading="lazy">
+                    </div>
+                    <div class="gallery-item" data-index="1">
+                        <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=600&q=80" alt="Cold brew coffee" loading="lazy">
+                    </div>
+                    <div class="gallery-item" data-index="2">
+                        <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=600&q=80" alt="Matcha beverage" loading="lazy">
+                    </div>
+                    <div class="gallery-item" data-index="3">
+                        <img src="https://images.unsplash.com/photo-1533089862017-5614ecb352ae?auto=format&fit=crop&w=600&q=80" alt="Breakfast plate" loading="lazy">
+                    </div>
+                    <div class="gallery-item" data-index="4">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=80" alt="Cafe meal" loading="lazy">
+                    </div>
+                    <div class="gallery-item" data-index="5">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80" alt="Cafe interior atmosphere" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image gallery lightbox">
+            <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+            <button class="lightbox-prev" aria-label="Previous image">&#8249;</button>
+            <img src="" alt="Gallery image" class="lightbox-img" id="lightboxImg">
+            <button class="lightbox-next" aria-label="Next image">&#8250;</button>
+        </div>
+
+        <!-- Reviews Placeholder -->
+        <section class="section">
+            <div class="container">
+                <div class="animate-on-scroll" style="text-align: center; margin-bottom: var(--spacing-md);">
+                    <p class="label">Community</p>
+                    <h2 class="section-title">Made Better by Good Company.</h2>
+                </div>
+                <div class="reviews-placeholder animate-on-scroll">
+                    <p>"Verified customer reviews will be featured here. We believe in authentic experiences and only share genuine feedback."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservations -->
+        <section class="section" style="background-color: var(--color-sand);" id="reservations">
+            <div class="container">
+                <div class="animate-on-scroll" style="text-align: center; margin-bottom: var(--spacing-md);">
+                    <p class="label">Bookings</p>
+                    <h2 class="section-title">Your Next Coffee Moment Starts Here.</h2>
+                    <p class="section-subtitle" style="margin: 0 auto;">Planning a cafe visit? Find Tyko, explore the menu and reserve through your preferred dining platform.</p>
+                </div>
+                <div class="reservation-grid animate-on-scroll">
+                    <a href="https://www.zomato.com/amritsar/tyko-coffee-co-ranjit-avenue/book" target="_blank" rel="noopener noreferrer" class="reservation-card">
+                        <h3>Zomato</h3>
+                        <p>Reserve your table seamlessly via Zomato.</p>
+                        <span class="btn btn-primary" style="margin-top: 1rem;">Book on Zomato</span>
+                    </a>
+                    <a href="https://www.swiggy.com/restaurants/tyko-coffee-co-ranjit-avenue-koramangala-amritsar-1370302/dineout" target="_blank" rel="noopener noreferrer" class="reservation-card">
+                        <h3>Swiggy Dineout</h3>
+                        <p>Discover offers and book via Swiggy Dineout.</p>
+                        <span class="btn btn-primary" style="margin-top: 1rem;">Book on Swiggy</span>
+                    </a>
+                    <a href="https://www.eazydiner.com/amritsar/tyko-coffee-co-ranjit-avenue-amritsar-713826" target="_blank" rel="noopener noreferrer" class="reservation-card">
+                        <h3>EazyDiner</h3>
+                        <p>Secure your spot with EazyDiner.</p>
+                        <span class="btn btn-primary" style="margin-top: 1rem;">Book on EazyDiner</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Location -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="animate-on-scroll" style="text-align: center; margin-bottom: var(--spacing-lg);">
+                    <p class="label">Visit Us</p>
+                    <h2 class="section-title">Find Your Way to Tyko.</h2>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info animate-on-scroll">
+                        <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Tyko Coffee Co.</h3>
+                        <p>SCO 47, D Block Building,<br>Gumtala Sub Urban, D Block,<br>Ranjit Avenue, Amritsar,<br>Punjab 143001, India.</p>
+                        <p><strong>Phone:</strong> <a href="tel:+919815514141">+91 98155 14141</a></p>
+                        <p><strong>Hours:</strong> Approximately 8:00 AM – 11:00 PM daily.<br><span style="font-size: 0.85rem; color: var(--color-olive);">(Please verify daily schedule before visiting)</span></p>
+                        
+                        <div style="margin-top: var(--spacing-md);">
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Ranjit+Avenue,+Amritsar,+Punjab+143001" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Get Directions</a>
+                        </div>
+                    </div>
+                    <div class="map-container animate-on-scroll">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13592.0!2d74.840!3d31.660!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391965a0a0a0a0a0%3A0x0!2sRanjit+Avenue%2C+Amritsar!5e0!3m2!1sen!2sin!4v1600000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Ranjit Avenue, Amritsar"></iframe>
+                    </div>
+                </div>
+
+                <!-- Enquiry Form -->
+                <div class="animate-on-scroll" style="margin-top: var(--spacing-xl); max-width: 600px; margin-left: auto; margin-right: auto;">
+                    <h3 style="text-align: center; margin-bottom: var(--spacing-md);">General Enquiry</h3>
+                    <form id="enquiryForm" novalidate>
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name *</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                            <span class="form-error" id="nameError">Please enter your name.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone *</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" required>
+                            <span class="form-error" id="phoneError">Please enter a valid 10-digit Indian phone number.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email (Optional)</label>
+                            <input type="email" id="email" name="email" class="form-input">
+                        </div>
+                        <div class="grid grid-2" style="gap: 1rem;">
+                            <div class="form-group">
+                                <label for="guests" class="form-label">Guests *</label>
+                                <input type="number" id="guests" name="guests" class="form-input" min="1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="date" class="form-label">Preferred Date *</label>
+                                <input type="date" id="date" name="date" class="form-input" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="time" class="form-label">Preferred Time *</label>
+                            <input type="time" id="time" name="time" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message (Optional)</label>
+                            <textarea id="message" name="message" class="form-textarea" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Enquiry</button>
+                        <p style="font-size: 0.8rem; color: var(--color-olive); margin-top: 1rem; text-align: center;">
+                            Note: This form is for general enquiries only. For confirmed table reservations, please use the booking platforms above or call us directly. We do not store personal information in browser storage.
+                        </p>
+                        <div class="form-success" id="formSuccess">
+                            Thank you for your enquiry. Please note that this form is for enquiries only. For confirmed reservations, please use our partner platforms or call us directly at +91 98155 14141.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">TYKO COFFEE CO.</div>
+                    <p class="footer-desc">Discover thoughtfully crafted coffee, creative cold brews, refreshing matcha and an all-day menu made for every kind of craving.</p>
+                    <p class="label" style="color: var(--color-caramel); margin-top: 1rem;">Good coffee. Good food. Good moments.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Navigate</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#coffee">Coffee</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#space">Our Space</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#menu">Specialty Coffee</a></li>
+                        <li><a href="#menu">Cold Brews</a></li>
+                        <li><a href="#menu">Breakfast & Brunch</a></li>
+                        <li><a href="#menu">Bakery</a></li>
+                        <li><a href="#menu">Cafe Meals</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Contact</h4>
+                    <ul class="footer-links">
+                        <li>SCO 47, D Block Building, Ranjit Avenue, Amritsar, Punjab 143001</li>
+                        <li><a href="tel:+919815514141">+91 98155 14141</a></li>
+                        <li style="margin-top: 1rem;"><a href="https://www.zomato.com/amritsar/tyko-coffee-co-ranjit-avenue/book" target="_blank" rel="noopener noreferrer">Zomato</a></li>
+                        <li><a href="https://www.swiggy.com/restaurants/tyko-coffee-co-ranjit-avenue-koramangala-amritsar-1370302/dineout" target="_blank" rel="noopener noreferrer">Swiggy Dineout</a></li>
+                        <li><a href="https://www.eazydiner.com/amritsar/tyko-coffee-co-ranjit-avenue-amritsar-713826" target="_blank" rel="noopener noreferrer">EazyDiner</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Tyko Coffee Co. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Dynamic Year
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // Header Scroll Effect
+            const header = document.getElementById('header');
+            const backToTop = document.getElementById('backToTop');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                    backToTop.classList.add('visible');
+                } else {
+                    header.classList.remove('scrolled');
+                    backToTop.classList.remove('visible');
+                }
+                
+                // Active Nav State
+                const sections = document.querySelectorAll('section[id]');
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    if (scrollY >= sectionTop - 100) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                document.querySelectorAll('.nav-link').forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            backToTop.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // Mobile Navigation
+            const mobileToggle = document.getElementById('mobileToggle');
+            const mobileNav = document.getElementById('mobileNav');
+            const mobileOverlay = document.getElementById('mobileOverlay');
+            const mobileClose = document.getElementById('mobileClose');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function openMobileNav() {
+                mobileNav.classList.add('open');
+                mobileOverlay.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeMobileNav() {
+                mobileNav.classList.remove('open');
+                mobileOverlay.classList.remove('open');
+                document.body.style.overflow = '';
+            }
+
+            mobileToggle.addEventListener('click', openMobileNav);
+            mobileClose.addEventListener('click', closeMobileNav);
+            mobileOverlay.addEventListener('click', closeMobileNav);
+            mobileLinks.forEach(link => link.addEventListener('click', closeMobileNav));
+
+            // Menu Tabs
+            const tabs = document.querySelectorAll('.menu-tab');
+            const contents = document.querySelectorAll('.menu-content');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => {
+                        t.classList.remove('active');
+                        t.setAttribute('aria-selected', 'false');
+                    });
+                    contents.forEach(c => c.classList.remove('active'));
+                    
+                    tab.classList.add('active');
+                    tab.setAttribute('aria-selected', 'true');
+                    document.getElementById(tab.dataset.target).classList.add('active');
+                });
+            });
+
+            // Gallery Lightbox
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+            const lightboxClose = document.querySelector('.lightbox-close');
+            const lightboxPrev = document.querySelector('.lightbox-prev');
+            const lightboxNext = document.querySelector('.lightbox-next');
+            
+            const images = Array.from(galleryItems).map(item => item.querySelector('img').src);
+            let currentIndex = 0;
+
+            function openLightbox(index) {
+                currentIndex = index;
+                lightboxImg.src = images[currentIndex];
+                lightbox.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeLightbox() {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+
+            function showPrev() {
+                currentIndex = (currentIndex - 1 + images.length) % images.length;
+                lightboxImg.src = images[currentIndex];
+            }
+
+            function showNext() {
+                currentIndex = (currentIndex + 1) % images.length;
+                lightboxImg.src = images[currentIndex];
+            }
+
+            galleryItems.forEach((item, index) => {
+                item.addEventListener('click', () => openLightbox(index));
+            });
+
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightboxPrev.addEventListener('click', showPrev);
+            lightboxNext.addEventListener('click', showNext);
+            
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) closeLightbox();
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (!lightbox.classList.contains('active')) return;
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') showPrev();
+                if (e.key === 'ArrowRight') showNext();
+            });
+
+            // Scroll Animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.animate-on-scroll').forEach(el => {
+                observer.observe(el);
+            });
+
+            // Form Validation
+            const form = document.getElementById('enquiryForm');
+            const formSuccess = document.getElementById('formSuccess');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                let isValid = true;
+
+                const name = document.getElementById('name');
+                const phone = document.getElementById('phone');
+                const nameError = document.getElementById('nameError');
+                const phoneError = document.getElementById('phoneError');
+
+                // Reset errors
+                nameError.style.display = 'none';
+                phoneError.style.display = 'none';
+                name.style.borderColor = 'var(--color-sand)';
+                phone.style.borderColor = 'var(--color-sand)';
+
+                if (!name.value.trim()) {
+                    nameError.style.display = 'block';
+                    name.style.borderColor = '#c0392b';
+                    isValid = false;
+                }
+
+                const phoneRegex = /^[6-9]\d{9}$/;
+                if (!phoneRegex.test(phone.value.trim())) {
+                    phoneError.style.display = 'block';
+                    phone.style.borderColor = '#c0392b';
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    formSuccess.style.display = 'block';
+                    form.reset();
+                    setTimeout(() => {
+                        formSuccess.style.display = 'none';
+                    }, 8000);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
