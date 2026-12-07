@@ -1,0 +1,2594 @@
+
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aussie Home and Building Services provides comprehensive residential, commercial and retail property maintenance, handyman services and renovation-related assistance in Manly and across Sydney.">
+    <meta name="keywords" content="Aussie Handyman, Aussie Home and Building Services, Handyman Manly, Handyman Services Sydney, Home Maintenance Manly, Home Repairs Sydney, Building Maintenance Sydney, Residential Property Maintenance Sydney, Commercial Building Maintenance Sydney, Retail Property Maintenance Sydney, Home Improvement Manly, Renovation Services Sydney, General Handyman Services Sydney">
+    <meta name="author" content="Aussie Home and Building Services Pty Ltd">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Aussie Handyman | Home & Building Maintenance Sydney">
+    <meta property="og:description" content="Reliable home and building maintenance for residential, commercial and retail properties across Sydney. From a light bulb to a renovation, we take care of your needs.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.aussiehandyman.com.au/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:locale" content="en_AU">
+
+    <link rel="canonical" href="https://www.aussiehandyman.com.au/">
+    
+    <title>Aussie Handyman | Home & Building Maintenance Sydney</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Aussie Home and Building Services Pty Ltd",
+      "alternateName": "Aussie Handyman",
+      "email": "aussiehandyman@bigpond.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "PO Box 915",
+        "addressLocality": "Manly",
+        "addressRegion": "NSW",
+        "postalCode": "2095",
+        "addressCountry": "AU"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Sydney"
+      },
+      "description": "Professional residential, commercial and retail property maintenance, handyman services and renovation-related assistance."
+    }
+    </script>
+
+    <style>
+        /* =========================================
+           CSS VARIABLES & RESET
+           ========================================= */
+        :root {
+            --navy: #172A3A;
+            --charcoal: #252B30;
+            --warm-white: #F7F6F2;
+            --light-grey: #E8EAEB;
+            --yellow: #D9B64C;
+            --yellow-hover: #c4a340;
+            --white: #FFFFFF;
+            --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+            --font-heading: 'Playfair Display', Georgia, serif;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--warm-white);
+            color: var(--charcoal);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul { list-style: none; }
+
+        /* =========================================
+           UTILITY CLASSES
+           ========================================= */
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .section-padding {
+            padding: 5rem 0;
+        }
+
+        @media (min-width: 768px) {
+            .section-padding { padding: 7rem 0; }
+        }
+
+        .text-center { text-align: center; }
+        .text-navy { color: var(--navy); }
+        .text-yellow { color: var(--yellow); }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem 2.25rem;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+
+        .btn-primary {
+            background-color: var(--yellow);
+            color: var(--navy);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--yellow-hover);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--white);
+            border-color: var(--white);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--white);
+            color: var(--navy);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--navy);
+            border-color: var(--navy);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--navy);
+            color: var(--white);
+        }
+
+        .section-header {
+            margin-bottom: 3.5rem;
+            max-width: 800px;
+        }
+
+        .section-header h2 {
+            font-family: var(--font-heading);
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 1.25rem;
+            line-height: 1.2;
+        }
+
+        .section-header p {
+            font-size: 1.125rem;
+            color: var(--charcoal);
+            opacity: 0.85;
+            line-height: 1.7;
+        }
+
+        @media (min-width: 768px) {
+            .section-header h2 { font-size: 2.75rem; }
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* =========================================
+           HEADER & NAVIGATION
+           ========================================= */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: transparent;
+            transition: var(--transition);
+            padding: 1.25rem 0;
+        }
+
+        .header.scrolled {
+            background-color: var(--white);
+            box-shadow: var(--shadow-sm);
+            padding: 0.75rem 0;
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 800;
+            font-size: 1.15rem;
+            color: var(--white);
+            transition: var(--transition);
+            letter-spacing: -0.01em;
+        }
+
+        .header.scrolled .logo { color: var(--navy); }
+
+        .logo-icon {
+            width: 36px;
+            height: 36px;
+            background-color: var(--yellow);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-icon svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--navy);
+        }
+
+        .nav-desktop {
+            display: none;
+            align-items: center;
+            gap: 2.5rem;
+        }
+
+        @media (min-width: 1024px) {
+            .nav-desktop { display: flex; }
+        }
+
+        .nav-link {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: rgba(255,255,255,0.9);
+            position: relative;
+        }
+
+        .header.scrolled .nav-link { color: var(--charcoal); }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--yellow);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .header-cta {
+            display: none;
+        }
+
+        @media (min-width: 1024px) {
+            .header-cta { display: inline-flex; }
+        }
+
+        .mobile-menu-btn {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+            z-index: 1001;
+        }
+
+        @media (min-width: 1024px) {
+            .mobile-menu-btn { display: none; }
+        }
+
+        .mobile-menu-btn span {
+            display: block;
+            width: 26px;
+            height: 2px;
+            background-color: var(--white);
+            transition: var(--transition);
+        }
+
+        .header.scrolled .mobile-menu-btn span {
+            background-color: var(--navy);
+        }
+
+        .mobile-menu-btn[aria-expanded="true"] span:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 6px);
+        }
+        .mobile-menu-btn[aria-expanded="true"] span:nth-child(2) {
+            opacity: 0;
+        }
+        .mobile-menu-btn[aria-expanded="true"] span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+
+        .nav-mobile {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 85%;
+            max-width: 360px;
+            height: 100vh;
+            background-color: var(--navy);
+            padding: 6rem 2rem 2rem;
+            transition: var(--transition);
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .nav-mobile.open {
+            right: 0;
+            box-shadow: -5px 0 25px rgba(0,0,0,0.3);
+        }
+
+        .nav-mobile .nav-link {
+            color: var(--white);
+            font-size: 1.25rem;
+            font-weight: 500;
+            display: block;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .nav-mobile .btn {
+            margin-top: 1.5rem;
+            width: 100%;
+        }
+
+        .mobile-overlay {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0,0,0,0.6);
+            z-index: 998;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            backdrop-filter: blur(2px);
+        }
+
+        .mobile-overlay.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* =========================================
+           HERO SECTION
+           ========================================= */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background-color: var(--navy);
+            color: var(--white);
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+        }
+
+        .hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.35;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to right, rgba(23, 42, 58, 0.98) 0%, rgba(23, 42, 58, 0.85) 40%, rgba(23, 42, 58, 0.5) 100%);
+            z-index: 2;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            max-width: 750px;
+            padding-top: 4rem;
+        }
+
+        .hero-location {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--yellow);
+            margin-bottom: 2rem;
+            background: rgba(217, 182, 76, 0.1);
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            border: 1px solid rgba(217, 182, 76, 0.3);
+        }
+
+        .hero h1 {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 1.75rem;
+            letter-spacing: -0.01em;
+        }
+
+        @media (min-width: 768px) {
+            .hero h1 { font-size: 4rem; }
+        }
+
+        @media (min-width: 1024px) {
+            .hero h1 { font-size: 4.5rem; }
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            line-height: 1.7;
+            margin-bottom: 3rem;
+            opacity: 0.9;
+            max-width: 600px;
+            font-weight: 300;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+        }
+
+        .hero-geometric {
+            position: absolute;
+            right: 5%;
+            bottom: 10%;
+            width: 400px;
+            height: 400px;
+            border: 1px solid rgba(217, 182, 76, 0.15);
+            z-index: 2;
+            transform: rotate(45deg);
+            display: none;
+        }
+
+        .hero-geometric::before {
+            content: '';
+            position: absolute;
+            inset: 40px;
+            border: 1px solid rgba(217, 182, 76, 0.1);
+        }
+
+        @media (min-width: 1024px) {
+            .hero-geometric { display: block; }
+        }
+
+        /* =========================================
+           ABOUT SECTION
+           ========================================= */
+        .about {
+            background-color: var(--white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        @media (min-width: 992px) {
+            .about-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 6rem;
+            }
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            aspect-ratio: 4/5;
+        }
+
+        .about-image-accent {
+            position: absolute;
+            bottom: -24px;
+            right: -24px;
+            width: 200px;
+            height: 200px;
+            background-color: var(--yellow);
+            z-index: -1;
+            border-radius: 4px;
+            opacity: 0.8;
+        }
+
+        .about-content h2 {
+            font-family: var(--font-heading);
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 2rem;
+            line-height: 1.2;
+        }
+
+        .about-content p {
+            margin-bottom: 1.75rem;
+            font-size: 1.1rem;
+            color: var(--charcoal);
+            line-height: 1.8;
+        }
+
+        .about-highlight {
+            background-color: var(--warm-white);
+            border-left: 4px solid var(--yellow);
+            padding: 2rem;
+            margin-top: 2.5rem;
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            color: var(--navy);
+            font-weight: 600;
+            line-height: 1.4;
+            border-radius: 0 4px 4px 0;
+        }
+
+        /* =========================================
+           SERVICES SECTION
+           ========================================= */
+        .services {
+            background-color: var(--warm-white);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .service-card:nth-child(1) { grid-column: span 2; }
+            .service-card:nth-child(4) { grid-column: span 2; }
+        }
+
+        .service-card {
+            background-color: var(--white);
+            padding: 3rem 2.5rem;
+            border-radius: 4px;
+            border: 1px solid var(--light-grey);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background-color: var(--yellow);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: transparent;
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            background-color: rgba(217, 182, 76, 0.15);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 2rem;
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-icon {
+            background-color: var(--yellow);
+        }
+
+        .service-icon svg {
+            width: 28px;
+            height: 28px;
+            fill: var(--navy);
+            transition: var(--transition);
+        }
+
+        .service-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 1.25rem;
+        }
+
+        .service-card p {
+            font-size: 1rem;
+            color: var(--charcoal);
+            margin-bottom: 2rem;
+            flex-grow: 1;
+            line-height: 1.7;
+        }
+
+        .service-list {
+            margin-bottom: 2rem;
+            padding-left: 0;
+        }
+
+        .service-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+            color: var(--charcoal);
+        }
+
+        .service-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 6px;
+            height: 6px;
+            background-color: var(--yellow);
+            border-radius: 50%;
+        }
+
+        .service-link {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--navy);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .service-link:hover {
+            color: var(--yellow-hover);
+            gap: 0.75rem;
+        }
+
+        /* =========================================
+           INDUSTRIES SECTION
+           ========================================= */
+        .industries {
+            background-color: var(--navy);
+            color: var(--white);
+        }
+
+        .industries .section-header h2 { color: var(--white); }
+        .industries .section-header p { color: rgba(255,255,255,0.75); }
+
+        .industries-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .industries-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .industry-card {
+            position: relative;
+            border-radius: 4px;
+            overflow: hidden;
+            aspect-ratio: 3/4;
+            group: industry;
+        }
+
+        .industry-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+
+        .industry-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .industry-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(23, 42, 58, 0.98) 0%, rgba(23, 42, 58, 0.6) 50%, rgba(23, 42, 58, 0.2) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 2.5rem;
+            transition: var(--transition);
+        }
+
+        .industry-card:hover .industry-overlay {
+            background: linear-gradient(to top, rgba(23, 42, 58, 0.99) 0%, rgba(23, 42, 58, 0.7) 60%, rgba(23, 42, 58, 0.3) 100%);
+        }
+
+        .industry-overlay h3 {
+            font-family: var(--font-heading);
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+
+        .industry-overlay p {
+            font-size: 1rem;
+            color: rgba(255,255,255,0.85);
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .industry-btn {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--yellow);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+            background: none;
+            border: none;
+            padding: 0;
+            font-family: inherit;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: var(--transition);
+        }
+
+        .industry-btn:hover {
+            color: var(--white);
+            gap: 0.75rem;
+        }
+
+        /* =========================================
+           WHY CHOOSE US
+           ========================================= */
+        .why-us {
+            background-color: var(--white);
+        }
+
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        @media (min-width: 992px) {
+            .why-us-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 6rem;
+            }
+        }
+
+        .why-us-image {
+            position: sticky;
+            top: 120px;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .why-us-image img {
+            width: 100%;
+            aspect-ratio: 4/5;
+            object-fit: cover;
+        }
+
+        .pillars-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+        }
+
+        .pillar {
+            display: flex;
+            gap: 1.75rem;
+        }
+
+        .pillar-number {
+            flex-shrink: 0;
+            width: 48px;
+            height: 48px;
+            background-color: var(--navy);
+            color: var(--yellow);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1rem;
+            border: 2px solid var(--yellow);
+        }
+
+        .pillar-content h3 {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 0.75rem;
+        }
+
+        .pillar-content p {
+            font-size: 1rem;
+            color: var(--charcoal);
+            line-height: 1.7;
+        }
+
+        /* =========================================
+           AFTER-HOURS SECTION
+           ========================================= */
+        .after-hours {
+            background-color: var(--yellow);
+            color: var(--navy);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .after-hours::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .after-hours-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .after-hours h2 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1.75rem;
+            color: var(--navy);
+        }
+
+        .after-hours p {
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            line-height: 1.7;
+            font-weight: 500;
+        }
+
+        .btn-dark {
+            background-color: var(--navy);
+            color: var(--white);
+        }
+
+        .btn-dark:hover {
+            background-color: var(--charcoal);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* =========================================
+           OUR WORK / GALLERY
+           ========================================= */
+        .gallery {
+            background-color: var(--warm-white);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: repeat(4, 1fr);
+                grid-auto-rows: 280px;
+            }
+            .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+            .gallery-item:nth-child(4) { grid-column: span 2; }
+            .gallery-item:nth-child(5) { grid-row: span 2; }
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 4px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background-color: rgba(23, 42, 58, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay span {
+            color: var(--white);
+            font-weight: 700;
+            font-size: 1rem;
+            border: 2px solid var(--yellow);
+            padding: 0.75rem 2rem;
+            border-radius: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .gallery-disclaimer {
+            text-align: center;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+            color: var(--charcoal);
+            opacity: 0.7;
+            font-style: italic;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0,0,0,0.95);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            backdrop-filter: blur(5px);
+        }
+
+        .lightbox.active { display: flex; }
+
+        .lightbox-img {
+            max-width: 90%;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 4px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            background: rgba(255,255,255,0.1);
+            border: none;
+            color: var(--white);
+            font-size: 2rem;
+            cursor: pointer;
+            width: 56px;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .lightbox-close:hover { background: rgba(255,255,255,0.2); }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255,255,255,0.1);
+            border: none;
+            color: var(--white);
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .lightbox-nav:hover { background: rgba(255,255,255,0.2); }
+        .lightbox-prev { left: 2rem; }
+        .lightbox-next { right: 2rem; }
+
+        /* =========================================
+           HOW IT WORKS
+           ========================================= */
+        .how-it-works {
+            background-color: var(--white);
+        }
+
+        .steps-container {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+            position: relative;
+        }
+
+        @media (min-width: 768px) {
+            .steps-container {
+                flex-direction: row;
+                justify-content: space-between;
+                gap: 2rem;
+            }
+            .steps-container::before {
+                content: '';
+                position: absolute;
+                top: 24px;
+                left: 10%;
+                right: 10%;
+                height: 2px;
+                background-color: var(--light-grey);
+                z-index: 0;
+            }
+        }
+
+        .step {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            flex: 1;
+            padding: 0 1rem;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background-color: var(--white);
+            border: 2px solid var(--yellow);
+            color: var(--navy);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1rem;
+            margin: 0 auto 2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .step h3 {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 1rem;
+        }
+
+        .step p {
+            font-size: 0.95rem;
+            color: var(--charcoal);
+            line-height: 1.7;
+            max-width: 280px;
+            margin: 0 auto;
+        }
+
+        /* =========================================
+           FAQS
+           ========================================= */
+        .faqs {
+            background-color: var(--warm-white);
+        }
+
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .faq-item {
+            background-color: var(--white);
+            border-radius: 4px;
+            border: 1px solid var(--light-grey);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .faq-item.active {
+            border-color: var(--yellow);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 1.75rem 2rem;
+            background: none;
+            border: none;
+            text-align: left;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--navy);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .faq-question:hover {
+            background-color: rgba(217, 182, 76, 0.05);
+        }
+
+        .faq-icon {
+            width: 24px;
+            height: 24px;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .faq-icon::before,
+        .faq-icon::after {
+            content: '';
+            position: absolute;
+            background-color: var(--navy);
+            transition: var(--transition);
+        }
+
+        .faq-icon::before {
+            width: 100%;
+            height: 2px;
+            top: 50%;
+            left: 0;
+            transform: translateY(-50%);
+        }
+
+        .faq-icon::after {
+            width: 2px;
+            height: 100%;
+            left: 50%;
+            top: 0;
+            transform: translateX(-50%);
+        }
+
+        .faq-item.active .faq-icon::after {
+            transform: translateX(-50%) rotate(90deg);
+            opacity: 0;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out;
+        }
+
+        .faq-answer-inner {
+            padding: 0 2rem 2rem;
+            font-size: 1.05rem;
+            color: var(--charcoal);
+            line-height: 1.8;
+        }
+
+        /* =========================================
+           CONTACT & FORM
+           ========================================= */
+        .contact {
+            background-color: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 4rem;
+        }
+
+        @media (min-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr 1.3fr;
+                gap: 6rem;
+            }
+        }
+
+        .contact-info h3 {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info > p {
+            font-size: 1.1rem;
+            color: var(--charcoal);
+            margin-bottom: 3rem;
+            line-height: 1.7;
+        }
+
+        .contact-detail {
+            display: flex;
+            gap: 1.25rem;
+            margin-bottom: 2rem;
+            align-items: flex-start;
+        }
+
+        .contact-detail-icon {
+            width: 48px;
+            height: 48px;
+            background-color: rgba(217, 182, 76, 0.15);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-detail-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: var(--navy);
+        }
+
+        .contact-detail-text h4 {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .contact-detail-text p, .contact-detail-text a {
+            font-size: 1.05rem;
+            color: var(--charcoal);
+            line-height: 1.6;
+        }
+
+        .contact-detail-text a:hover {
+            color: var(--yellow-hover);
+        }
+
+        .contact-map {
+            margin-top: 3rem;
+            border-radius: 4px;
+            overflow: hidden;
+            height: 200px;
+            background-color: var(--light-grey);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--charcoal);
+            font-size: 0.9rem;
+            border: 1px solid var(--light-grey);
+        }
+
+        .form-container {
+            background-color: var(--warm-white);
+            padding: 3rem;
+            border-radius: 4px;
+            border: 1px solid var(--light-grey);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .form-group {
+            margin-bottom: 1.75rem;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.75rem;
+        }
+
+        @media (min-width: 768px) {
+            .form-row { grid-template-columns: 1fr 1fr; }
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .form-input,
+        .form-select,
+        .form-textarea {
+            width: 100%;
+            padding: 1rem 1.25rem;
+            border: 1px solid var(--light-grey);
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 1rem;
+            color: var(--charcoal);
+            background-color: var(--white);
+            transition: var(--transition);
+        }
+
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--yellow);
+            box-shadow: 0 0 0 3px rgba(217, 182, 76, 0.2);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 140px;
+        }
+
+        .form-error {
+            color: #dc2626;
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+            display: none;
+            font-weight: 500;
+        }
+
+        .form-input.error,
+        .form-select.error {
+            border-color: #dc2626;
+        }
+
+        .form-input.error + .form-error,
+        .form-select.error + .form-error {
+            display: block;
+        }
+
+        .form-notice {
+            font-size: 0.85rem;
+            color: var(--charcoal);
+            opacity: 0.7;
+            margin-top: 1.5rem;
+            line-height: 1.6;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--light-grey);
+        }
+
+        .form-status {
+            margin-top: 1.5rem;
+            padding: 1.25rem;
+            border-radius: 4px;
+            font-size: 0.95rem;
+            display: none;
+            line-height: 1.6;
+        }
+
+        .form-status.info {
+            display: block;
+            background-color: rgba(217, 182, 76, 0.15);
+            color: var(--navy);
+            border: 1px solid var(--yellow);
+        }
+
+        /* =========================================
+           FOOTER
+           ========================================= */
+        .footer {
+            background-color: var(--navy);
+            color: var(--white);
+            padding: 5rem 0 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3.5rem;
+            margin-bottom: 4rem;
+        }
+
+        @media (min-width: 768px) {
+            .footer-grid {
+                grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            }
+        }
+
+        .footer-brand .logo {
+            color: var(--white);
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-brand p {
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.65);
+            line-height: 1.7;
+            max-width: 320px;
+        }
+
+        .footer-col h4 {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 1.75rem;
+            color: var(--yellow);
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .footer-links a {
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.65);
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+            padding-left: 5px;
+        }
+
+        .footer-contact p {
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.65);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            line-height: 1.6;
+        }
+
+        .footer-contact a {
+            color: rgba(255,255,255,0.65);
+        }
+        
+        .footer-contact a:hover {
+            color: var(--yellow);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .footer-bottom {
+                flex-direction: row;
+                justify-content: space-between;
+                text-align: left;
+            }
+        }
+
+        .footer-bottom p {
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.4);
+        }
+
+        /* =========================================
+           BACK TO TOP
+           ========================================= */
+        .back-to-top {
+            position: fixed;
+            bottom: 2.5rem;
+            right: 2.5rem;
+            width: 52px;
+            height: 52px;
+            background-color: var(--yellow);
+            color: var(--navy);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            z-index: 900;
+            box-shadow: var(--shadow-md);
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--yellow-hover);
+            transform: translateY(-3px);
+        }
+
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--yellow);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#hero" class="logo" aria-label="Aussie Handyman Home">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+                </div>
+                <span>Aussie Handyman</span>
+            </a>
+
+            <nav class="nav-desktop" aria-label="Main Navigation">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#industries" class="nav-link">Industries</a>
+                <a href="#our-work" class="nav-link">Our Work</a>
+                <a href="#faqs" class="nav-link">FAQs</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <a href="#contact" class="btn btn-primary header-cta">Request a Quote</a>
+
+            <button class="mobile-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+    <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#about" class="nav-link mobile-nav-link">About</a>
+        <a href="#services" class="nav-link mobile-nav-link">Services</a>
+        <a href="#industries" class="nav-link mobile-nav-link">Industries</a>
+        <a href="#our-work" class="nav-link mobile-nav-link">Our Work</a>
+        <a href="#faqs" class="nav-link mobile-nav-link">FAQs</a>
+        <a href="#contact" class="nav-link mobile-nav-link">Contact</a>
+        <a href="#contact" class="btn btn-primary mobile-nav-link">Request a Quote</a>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1920&q=80" alt="Professional tradesperson working on home maintenance" loading="eager">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-geometric" aria-hidden="true"></div>
+            
+            <div class="container hero-content">
+                <div class="hero-location">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    Serving Manly and Greater Sydney
+                </div>
+                <h1>FROM THE LITTLE FIXES<br>TO THE BIGGER PROJECTS.</h1>
+                <p>From everyday home repairs and routine property maintenance to larger renovation requirements, Aussie Handyman helps keep residential, commercial, and retail properties in excellent condition. Your property is our priority.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Request a Quote</a>
+                    <a href="#services" class="btn btn-secondary">Explore Our Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section-padding about" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image reveal">
+                        <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80" alt="Skilled tradesperson carrying out detailed property maintenance" loading="lazy">
+                        <div class="about-image-accent" aria-hidden="true"></div>
+                    </div>
+                    <div class="about-content reveal">
+                        <h2>GOOD WORKMANSHIP.<br>FRIENDLY SERVICE.<br>LESS HASSLE.</h2>
+                        <p>At Aussie Home and Building Services, we understand that property maintenance should not become another inconvenience in your day. Whether you manage a busy retail storefront, a commercial office, or a family home, the last thing you need is unreliable service or substandard repairs.</p>
+                        <p>Whether it is a small repair, routine maintenance, or a larger renovation requirement, our focus is firmly on providing friendly service, quality workmanship, and meticulous attention to detail. We treat your property with the same care and respect as our own.</p>
+                        <p>We know that customers want work handled by capable, skilled tradespeople who take time and budget commitments seriously. Our aim is to make looking after your property as straightforward, transparent, and stress-free as possible.</p>
+                        <div class="about-highlight">
+                            "From a light bulb to a renovation — we can take care of all your needs."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section-padding services" id="services">
+            <div class="container">
+                <div class="section-header text-center reveal" style="margin-left: auto; margin-right: auto;">
+                    <h2>ONE CALL FOR A WIDE RANGE OF PROPERTY NEEDS.</h2>
+                    <p>Whether you need a small household repair or assistance with a larger property improvement, explore the comprehensive maintenance services offered by Aussie Handyman.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg>
+                        </div>
+                        <h3>General Handyman Services</h3>
+                        <p>Everyday repair and maintenance requirements handled efficiently and professionally. We tackle the jobs that keep your property functioning smoothly and looking its best.</p>
+                        <ul class="service-list">
+                            <li>Minor household and office repairs</li>
+                            <li>Hanging pictures, mirrors, and fixtures</li>
+                            <li>Shelving, fittings, and furniture assembly</li>
+                            <li>Door, window, and hardware repairs</li>
+                            <li>General property maintenance and upkeep</li>
+                        </ul>
+                        <a href="#contact" class="service-link" onclick="preselectService('general-handyman')">Discuss Your Requirements &rarr;</a>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                        </div>
+                        <h3>Residential Maintenance</h3>
+                        <p>Comprehensive support for maintaining homes and residential properties. We help homeowners and property managers keep their investments in top condition year-round.</p>
+                        <ul class="service-list">
+                            <li>General household maintenance</li>
+                            <li>Proactive property repairs</li>
+                            <li>Home improvement requirements</li>
+                            <li>Small maintenance jobs and odd jobs</li>
+                            <li>Renovation-related enquiries and support</li>
+                        </ul>
+                        <a href="#contact" class="service-link" onclick="preselectService('residential')">Discuss Your Requirements &rarr;</a>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+                        </div>
+                        <h3>Renovations & Improvements</h3>
+                        <p>Support for larger property improvement requirements. We help customers discuss, plan, and execute renovation projects with careful attention to scope, quality, and budget expectations.</p>
+                        <ul class="service-list">
+                            <li>Renovation project support</li>
+                            <li>Home improvement consultations</li>
+                            <li>Coordinating improvement works</li>
+                            <li>Quality-focused project execution</li>
+                        </ul>
+                        <a href="#contact" class="service-link" onclick="preselectService('renovation')">Discuss Your Requirements &rarr;</a>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/></svg>
+                        </div>
+                        <h3>Commercial Property Maintenance</h3>
+                        <p>Practical building maintenance support for commercial environments. We focus on keeping your premises functional, maintained, and presentable with minimal disruption to your daily operations.</p>
+                        <ul class="service-list">
+                            <li>Office and workspace maintenance</li>
+                            <li>Facility upkeep and repairs</li>
+                            <li>Minimal-disruption scheduling</li>
+                            <li>Reliable commercial service</li>
+                        </ul>
+                        <a href="#contact" class="service-link" onclick="preselectService('commercial')">Discuss Your Requirements &rarr;</a>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V6h16v12zM6 10h2v2H6zm0 4h2v2H6zm4-4h2v2h-2zm0 4h2v2h-2zm4-4h2v2h-2zm0 4h2v2h-2z"/></svg>
+                        </div>
+                        <h3>Retail Property Maintenance</h3>
+                        <p>Maintenance support tailored specifically for retail premises. We help businesses address property repairs and upkeep requirements promptly to ensure a safe and appealing environment for customers.</p>
+                        <ul class="service-list">
+                            <li>Storefront and interior repairs</li>
+                            <li>Fitting and fixture maintenance</li>
+                            <li>Prompt issue resolution</li>
+                            <li>Customer-focused service delivery</li>
+                        </ul>
+                        <a href="#contact" class="service-link" onclick="preselectService('retail')">Discuss Your Requirements &rarr;</a>
+                    </div>
+
+                    <!-- Service 6 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24"><path d="M19 12h-2v3h-3v2h5v-5zM7 9h3V7H5v5h2V9zm14-6H3c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16.01H3V4.99h18v14.02z"/></svg>
+                        </div>
+                        <h3>General Building Maintenance</h3>
+                        <p>Broad property maintenance and repair enquiries across our residential, commercial, and retail customer base, ensuring your building remains in optimal, safe, and compliant condition.</p>
+                        <ul class="service-list">
+                            <li>Comprehensive building upkeep</li>
+                            <li>Preventative maintenance checks</li>
+                            <li>Multi-sector property experience</li>
+                            <li>Reliable, long-term maintenance</li>
+                        </ul>
+                        <a href="#contact" class="service-link" onclick="preselectService('general-building')">Discuss Your Requirements &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Industries Section -->
+        <section class="section-padding industries" id="industries">
+            <div class="container">
+                <div class="section-header text-center reveal" style="margin-left: auto; margin-right: auto;">
+                    <h2>SUPPORTING THE PLACES PEOPLE LIVE, WORK AND SHOP.</h2>
+                    <p>Tailored maintenance solutions designed around the unique challenges of every environment.</p>
+                </div>
+
+                <div class="industries-grid">
+                    <div class="industry-card reveal">
+                        <img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=600&q=80" alt="Residential property interior maintenance" loading="lazy">
+                        <div class="industry-overlay">
+                            <h3>Residential Properties</h3>
+                            <p>From small household fixes to larger home improvement requirements, discuss your residential property maintenance needs. We respect your home and work cleanly and efficiently.</p>
+                            <button class="industry-btn" onclick="preselectIndustry('Residential')">Enquire for Residential &rarr;</button>
+                        </div>
+                    </div>
+
+                    <div class="industry-card reveal">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80" alt="Commercial office building maintenance" loading="lazy">
+                        <div class="industry-overlay">
+                            <h3>Commercial Properties</h3>
+                            <p>Practical building maintenance support for commercial environments, with a focus on quality workmanship, professional conduct, and minimal inconvenience to your business operations.</p>
+                            <button class="industry-btn" onclick="preselectIndustry('Commercial')">Enquire for Commercial &rarr;</button>
+                        </div>
+                    </div>
+
+                    <div class="industry-card reveal">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=80" alt="Retail shop maintenance and upkeep" loading="lazy">
+                        <div class="industry-overlay">
+                            <h3>Retail Properties</h3>
+                            <p>Maintenance support for retail premises, helping businesses address property repairs and upkeep requirements swiftly to maintain a safe, attractive environment for shoppers.</p>
+                            <button class="industry-btn" onclick="preselectIndustry('Retail')">Enquire for Retail &rarr;</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="section-padding why-us" id="why-choose-us">
+            <div class="container">
+                <div class="why-us-grid">
+                    <div class="why-us-image reveal">
+                        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80" alt="Detail-oriented professional handyman at work" loading="lazy">
+                    </div>
+                    <div class="reveal">
+                        <div class="section-header">
+                            <h2>THE DETAILS MATTER.<br>SO DOES YOUR TIME.</h2>
+                            <p>Our service philosophy is built on five core pillars that guide every job we undertake, ensuring a consistently high standard of service.</p>
+                        </div>
+                        <div class="pillars-list">
+                            <div class="pillar">
+                                <div class="pillar-number">1</div>
+                                <div class="pillar-content">
+                                    <h3>Quality Workmanship</h3>
+                                    <p>We focus on doing the job properly the first time. We pay close attention to the details, ensuring lasting, high-quality results that stand the test of time.</p>
+                                </div>
+                            </div>
+                            <div class="pillar">
+                                <div class="pillar-number">2</div>
+                                <div class="pillar-content">
+                                    <h3>Friendly Service</h3>
+                                    <p>We communicate clearly and provide a helpful, approachable customer experience from the first point of contact through to the completion of the job.</p>
+                                </div>
+                            </div>
+                            <div class="pillar">
+                                <div class="pillar-number">3</div>
+                                <div class="pillar-content">
+                                    <h3>Skilled Tradespeople</h3>
+                                    <p>Our work is carried out by capable, experienced professionals who take genuine pride in their craft and the condition of your property.</p>
+                                </div>
+                            </div>
+                            <div class="pillar">
+                                <div class="pillar-number">4</div>
+                                <div class="pillar-content">
+                                    <h3>Respect for Your Time</h3>
+                                    <p>We emphasise minimising disruption to your day. We take all time and budget commitments seriously, keeping you informed every step of the way.</p>
+                                </div>
+                            </div>
+                            <div class="pillar">
+                                <div class="pillar-number">5</div>
+                                <div class="pillar-content">
+                                    <h3>Broad Sector Experience</h3>
+                                    <p>Proven capability and understanding of the distinct maintenance requirements across residential, commercial, and retail property environments.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- After Hours Section -->
+        <section class="section-padding after-hours" id="after-hours">
+            <div class="container after-hours-content reveal">
+                <h2>MAINTENANCE THAT FITS AROUND YOUR DAY.</h2>
+                <p>Need to discuss a maintenance requirement outside standard working hours? Get in touch to ask about our after-hours service availability. We understand that property issues and business maintenance needs don't always happen between 9 and 5, and we strive to accommodate your schedule.</p>
+                <a href="#contact" class="btn btn-dark">Make an Enquiry</a>
+            </div>
+        </section>
+
+        <!-- Our Work / Gallery -->
+        <section class="section-padding gallery" id="our-work">
+            <div class="container">
+                <div class="section-header text-center reveal" style="margin-left: auto; margin-right: auto;">
+                    <h2>A CLOSER LOOK AT THE WORK THAT MATTERS.</h2>
+                    <p>Representative examples of the types of maintenance, repair, and improvement projects we handle across Sydney.</p>
+                </div>
+
+                <div class="gallery-grid reveal">
+                    <div class="gallery-item" onclick="openLightbox(0)" tabindex="0" role="button" aria-label="View home maintenance image">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80" alt="Kitchen renovation and maintenance detail" loading="lazy">
+                        <div class="gallery-overlay"><span>Home Maintenance</span></div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox(1)" tabindex="0" role="button" aria-label="View repair work image">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="Door and window repair work" loading="lazy">
+                        <div class="gallery-overlay"><span>Repairs</span></div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox(2)" tabindex="0" role="button" aria-label="View renovation image">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Property improvement and renovation work" loading="lazy">
+                        <div class="gallery-overlay"><span>Renovations</span></div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox(3)" tabindex="0" role="button" aria-label="View commercial maintenance image">
+                        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80" alt="Commercial building maintenance" loading="lazy">
+                        <div class="gallery-overlay"><span>Commercial</span></div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox(4)" tabindex="0" role="button" aria-label="View retail maintenance image">
+                        <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=800&q=80" alt="Retail premises maintenance" loading="lazy">
+                        <div class="gallery-overlay"><span>Retail</span></div>
+                    </div>
+                </div>
+                <p class="gallery-disclaimer">Note: Images are representative of the types of work and environments we service. Specific project portfolios and verified case studies are available upon request.</p>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="section-padding how-it-works" id="how-it-works">
+            <div class="container">
+                <div class="section-header text-center reveal" style="margin-left: auto; margin-right: auto;">
+                    <h2>A STRAIGHTFORWARD APPROACH TO PROPERTY MAINTENANCE.</h2>
+                    <p>We have streamlined our process to make getting your property fixed or improved as simple and transparent as possible.</p>
+                </div>
+                <div class="steps-container reveal">
+                    <div class="step">
+                        <div class="step-number">01</div>
+                        <h3>Tell Us What You Need</h3>
+                        <p>Reach out via our contact form or email to share the type of repair, maintenance, or renovation requirement you have.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">02</div>
+                        <h3>Discuss the Requirements</h3>
+                        <p>We will review your details and discuss the specific information needed about the property and the work involved.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">03</div>
+                        <h3>Agree on the Scope</h3>
+                        <p>We will discuss the proposed work, timing, and budget expectations clearly so there are no surprises.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">04</div>
+                        <h3>Get the Work Underway</h3>
+                        <p>Proceed with the work based on the agreed arrangements, with a focus on quality and minimal disruption.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQs -->
+        <section class="section-padding faqs" id="faqs">
+            <div class="container">
+                <div class="section-header text-center reveal" style="margin-left: auto; margin-right: auto;">
+                    <h2>QUESTIONS BEFORE YOU GET STARTED?</h2>
+                    <p>Find answers to common questions about our services, process, and coverage areas.</p>
+                </div>
+                <div class="faq-list reveal">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            What types of jobs does Aussie Handyman undertake?
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">The business covers a broad range of residential, commercial, and retail maintenance requirements. This spans from smaller, everyday repairs and odd jobs to larger renovation-related enquiries and property improvement projects.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Do you handle small jobs as well as larger projects?
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">Yes, absolutely. Our core positioning specifically includes everything from small household jobs (like hanging fixtures or minor repairs) to larger renovation requirements. We believe no job is too small, and we are equally equipped to discuss larger project scopes. Customers should contact the company to discuss their particular needs.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Do you work on commercial properties?
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">Yes, commercial property maintenance is a key part of our professional service area. We understand the need for reliable, unobtrusive service that keeps business operations running smoothly.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Do you provide retail property maintenance?
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">Retail properties are among the sectors the company identifies as part of its professional service area. We help retail businesses address property repairs and upkeep requirements promptly to maintain a safe and appealing environment for customers.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Do you provide after-hours services?
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">After-hours service is available and mentioned in our business description. We understand that maintenance sometimes needs to happen outside standard working hours to minimise disruption. Customers should contact the company directly to confirm availability for their particular requirements.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Which areas do you service?
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">The business is based in and strongly associated with Manly, New South Wales, and our wider service positioning covers the greater Sydney area. Please contact us to confirm service availability for your specific suburb.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            How do I request a quote?
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">Customers can request a quote by using the enquiry form below or by emailing us directly at aussiehandyman@bigpond.com. Please provide details about the property type, job description, and location so we can assist you efficiently.</div>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Do you undertake renovations?
+                            <span class="faq-icon" aria-hidden="true"></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">Yes, our description includes renovation requirements. We can assist with renovation and home improvement projects. Customers should contact the business to discuss the specific scope of work and confirm suitability for their project.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Form Section -->
+        <section class="section-padding contact" id="contact">
+            <div class="container">
+                <div class="section-header text-center reveal" style="margin-left: auto; margin-right: auto;">
+                    <h2>TELL US WHAT NEEDS FIXING, IMPROVING OR MAINTAINING.</h2>
+                    <p>From the small jobs that have been waiting on your list to larger building and renovation requirements, tell us what you need and we can discuss the next steps.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <h3>LET'S TALK ABOUT YOUR PROPERTY.</h3>
+                        <p>Have a repair, maintenance, or renovation requirement? Get in touch with Aussie Handyman to discuss how we can help keep your property in excellent condition.</p>
+                        
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>Email Us</h4>
+                                <a href="mailto:aussiehandyman@bigpond.com">aussiehandyman@bigpond.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>Postal Address</h4>
+                                <p>PO Box 915<br>Manly NSW 2095<br>Australia</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-detail-icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>Service Location</h4>
+                                <p>Manly and Greater Sydney,<br>New South Wales</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-map">
+                            <span>Service Area: Manly & Sydney, NSW</span>
+                        </div>
+                    </div>
+
+                    <div class="form-container reveal">
+                        <form id="enquiryForm" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="fullName" class="form-label">Full Name *</label>
+                                    <input type="text" id="fullName" name="fullName" class="form-input" required placeholder="John Smith">
+                                    <span class="form-error">Please enter your full name.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="company" class="form-label">Company / Business Name</label>
+                                    <input type="text" id="company" name="company" class="form-input" placeholder="Optional">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" id="email" name="email" class="form-input" required placeholder="john@example.com">
+                                    <span class="form-error">Please enter a valid email address.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="Optional">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="propertyType" class="form-label">Property Type *</label>
+                                    <select id="propertyType" name="propertyType" class="form-select" required>
+                                        <option value="">Select property type...</option>
+                                        <option value="Residential">Residential</option>
+                                        <option value="Commercial">Commercial</option>
+                                        <option value="Retail">Retail</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                    <span class="form-error">Please select a property type.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="serviceRequired" class="form-label">Service Required *</label>
+                                    <select id="serviceRequired" name="serviceRequired" class="form-select" required>
+                                        <option value="">Select service...</option>
+                                        <option value="General Handyman Work">General handyman work</option>
+                                        <option value="Residential Maintenance">Residential maintenance</option>
+                                        <option value="Renovation / Home Improvement">Renovation / home improvement</option>
+                                        <option value="Commercial Maintenance">Commercial maintenance</option>
+                                        <option value="Retail Maintenance">Retail maintenance</option>
+                                        <option value="General Building Maintenance">General building maintenance</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                    <span class="form-error">Please select a service.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="suburb" class="form-label">Property Suburb / Location *</label>
+                                    <input type="text" id="suburb" name="suburb" class="form-input" required placeholder="e.g., Manly, Chatswood">
+                                    <span class="form-error">Please enter your suburb or location.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactMethod" class="form-label">Preferred Contact Method *</label>
+                                    <select id="contactMethod" name="contactMethod" class="form-select" required>
+                                        <option value="">Select method...</option>
+                                        <option value="Email">Email</option>
+                                        <option value="Phone">Phone</option>
+                                    </select>
+                                    <span class="form-error">Please select a contact method.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="timeframe" class="form-label">Preferred Timeframe</label>
+                                <input type="text" id="timeframe" name="timeframe" class="form-input" placeholder="e.g., Within 2 weeks, Flexible, After hours preferred">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="description" class="form-label">Description of the Job *</label>
+                                <textarea id="description" name="description" class="form-textarea" required placeholder="Please describe the work you need done, including any specific details or concerns..."></textarea>
+                                <span class="form-error">Please provide a description of the job.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="photo" class="form-label">Optional Photo Attachment</label>
+                                <input type="file" id="photo" name="photo" class="form-input" accept="image/*">
+                                <p style="font-size: 0.85rem; color: var(--charcoal); opacity: 0.7; margin-top: 0.5rem;">Note: As this form opens your email client, please attach any relevant photos directly to the email before sending.</p>
+                            </div>
+
+                            <p class="form-notice">Your information is used solely to discuss your maintenance requirements. We respect your privacy and will not share your details with third parties.</p>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;">Open Email Client to Send Enquiry</button>
+                            
+                            <div id="formStatus" class="form-status info" role="alert"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg>
+                        </div>
+                        <span>Aussie Handyman</span>
+                    </a>
+                    <p>Aussie Home and Building Services Pty Ltd provides reliable, professional, and friendly property maintenance for residential, commercial, and retail clients across Manly and Greater Sydney.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <div class="footer-links">
+                        <a href="#about">About Us</a>
+                        <a href="#services">Our Services</a>
+                        <a href="#industries">Industries Served</a>
+                        <a href="#our-work">Our Work</a>
+                        <a href="#faqs">Frequently Asked Questions</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Core Services</h4>
+                    <div class="footer-links">
+                        <a href="#services" onclick="preselectService('general-handyman')">General Handyman</a>
+                        <a href="#services" onclick="preselectService('residential')">Residential Maintenance</a>
+                        <a href="#services" onclick="preselectService('commercial')">Commercial Maintenance</a>
+                        <a href="#services" onclick="preselectService('retail')">Retail Maintenance</a>
+                        <a href="#services" onclick="preselectService('renovation')">Renovations</a>
+                    </div>
+                </div>
+
+                <div class="footer-col footer-contact">
+                    <h4>Contact Details</h4>
+                    <p>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="margin-top: 3px;"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        <a href="mailto:aussiehandyman@bigpond.com">aussiehandyman@bigpond.com</a>
+                    </p>
+                    <p>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="margin-top: 3px;"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        PO Box 915, Manly NSW 2095, Australia
+                    </p>
+                    <p>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="margin-top: 3px;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                        Servicing Manly & Greater Sydney, NSW
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="copyright-year"></span> Aussie Home and Building Services Pty Ltd. All rights reserved.</p>
+                <p>Trading as Aussie Handyman. | <a href="#" style="color: rgba(255,255,255,0.4); text-decoration: underline;">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-nav lightbox-prev" aria-label="Previous image">&lsaquo;</button>
+        <img src="" alt="" class="lightbox-img" id="lightbox-img">
+        <button class="lightbox-nav lightbox-next" aria-label="Next image">&rsaquo;</button>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+    </button>
+
+    <script>
+        // =========================================
+        // DYNAMIC COPYRIGHT YEAR
+        // =========================================
+        document.getElementById('copyright-year').textContent = new Date().getFullYear();
+
+        // =========================================
+        // HEADER SCROLL BEHAVIOUR
+        // =========================================
+        const header = document.getElementById('header');
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+                backToTop.classList.add('visible');
+            } else {
+                header.classList.remove('scrolled');
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // =========================================
+        // MOBILE MENU
+        // =========================================
+        const menuBtn = document.querySelector('.mobile-menu-btn');
+        const mobileNav = document.getElementById('mobile-nav');
+        const mobileOverlay = document.getElementById('mobile-overlay');
+        const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+        function toggleMenu() {
+            const isExpanded = menuBtn.getAttribute('aria-expanded') === 'true';
+            menuBtn.setAttribute('aria-expanded', !isExpanded);
+            mobileNav.classList.toggle('open');
+            mobileOverlay.classList.toggle('open');
+            document.body.style.overflow = isExpanded ? '' : 'hidden';
+        }
+
+        menuBtn.addEventListener('click', toggleMenu);
+        mobileOverlay.addEventListener('click', toggleMenu);
+        mobileLinks.forEach(link => link.addEventListener('click', toggleMenu));
+
+        // =========================================
+        // ACTIVE NAV STATE ON SCROLL
+        // =========================================
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-desktop .nav-link');
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '-20% 0px -80% 0px',
+            threshold: 0
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${id}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(section => observer.observe(section));
+
+        // =========================================
+        // SCROLL REVEAL ANIMATION
+        // =========================================
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // =========================================
+        // FAQ ACCORDION
+        // =========================================
+        const faqItems = document.querySelectorAll('.faq-item');
+
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            const answer = item.querySelector('.faq-answer');
+            
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                
+                // Close all
+                faqItems.forEach(i => {
+                    i.classList.remove('active');
+                    i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                    i.querySelector('.faq-answer').style.maxHeight = null;
+                });
+
+                // Open clicked if it wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                    question.setAttribute('aria-expanded', 'true');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                }
+            });
+        });
+
+        // =========================================
+        // GALLERY LIGHTBOX
+        // =========================================
+        const galleryImages = [
+            'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=80',
+            'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
+            'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80',
+            'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80',
+            'https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1200&q=80'
+        ];
+        const galleryAlts = [
+            'Kitchen renovation and maintenance detail',
+            'Door and window repair work',
+            'Property improvement and renovation work',
+            'Commercial building maintenance',
+            'Retail premises maintenance'
+        ];
+
+        let currentImageIndex = 0;
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxClose = document.querySelector('.lightbox-close');
+        const lightboxPrev = document.querySelector('.lightbox-prev');
+        const lightboxNext = document.querySelector('.lightbox-next');
+
+        function openLightbox(index) {
+            currentImageIndex = index;
+            updateLightboxImage();
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            lightboxClose.focus();
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function updateLightboxImage() {
+            lightboxImg.src = galleryImages[currentImageIndex];
+            lightboxImg.alt = galleryAlts[currentImageIndex];
+        }
+
+        function nextImage() {
+            currentImageIndex = (currentImageIndex + 1) % galleryImages.length;
+            updateLightboxImage();
+        }
+
+        function prevImage() {
+            currentImageIndex = (currentImageIndex - 1 + galleryImages.length) % galleryImages.length;
+            updateLightboxImage();
+        }
+
+        lightboxClose.addEventListener('click', closeLightbox);
+        lightboxNext.addEventListener('click', nextImage);
+        lightboxPrev.addEventListener('click', prevImage);
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('active')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') nextImage();
+            if (e.key === 'ArrowLeft') prevImage();
+        });
+
+        // =========================================
+        // FORM PRESELECTION
+        // =========================================
+        function preselectService(serviceValue) {
+            const select = document.getElementById('serviceRequired');
+            const options = select.options;
+            for (let i = 0; i < options.length; i++) {
+                if (options[i].value.toLowerCase().replace(/ /g, '-') === serviceValue || 
+                    options[i].value.toLowerCase().includes(serviceValue.replace('-', ' '))) {
+                    select.selectedIndex = i;
+                    break;
+                }
+            }
+        }
+
+        function preselectIndustry(industry) {
+            const select = document.getElementById('propertyType');
+            for (let i = 0; i < select.options.length; i++) {
+                if (select.options[i].value === industry) {
+                    select.selectedIndex = i;
+                    break;
+                }
+            }
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // =========================================
+        // FORM VALIDATION & MAILTO FALLBACK
+        // =========================================
+        const form = document.getElementById('enquiryForm');
+        const formStatus = document.getElementById('formStatus');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Reset errors
+            document.querySelectorAll('.form-input, .form-select').forEach(el => el.classList.remove('error'));
+            let isValid = true;
+
+            // Validate required fields
+            const requiredFields = ['fullName', 'email', 'propertyType', 'serviceRequired', 'suburb', 'contactMethod', 'description'];
+            requiredFields.forEach(fieldId => {
+                const field = document.getElementById(fieldId);
+                if (!field.value.trim()) {
+                    field.classList.add('error');
+                    isValid = false;
+                }
+            });
+
+            // Validate email format
+            const emailField = document.getElementById('email');
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (emailField.value && !emailRegex.test(emailField.value)) {
+                emailField.classList.add('error');
+                isValid = false;
+            }
+
+            if (!isValid) {
+                formStatus.textContent = 'Please correct the errors above before submitting.';
+                formStatus.className = 'form-status info';
+                formStatus.style.display = 'block';
+                formStatus.style.backgroundColor = 'rgba(220, 38, 38, 0.1)';
+                formStatus.style.color = '#dc2626';
+                formStatus.style.borderColor = '#dc2626';
+                return;
+            }
+
+            // Construct mailto link
+            const fullName = document.getElementById('fullName').value;
+            const company = document.getElementById('company').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const propertyType = document.getElementById('propertyType').value;
+            const serviceRequired = document.getElementById('serviceRequired').value;
+            const suburb = document.getElementById('suburb').value;
+            const contactMethod = document.getElementById('contactMethod').value;
+            const timeframe = document.getElementById('timeframe').value;
+            const description = document.getElementById('description').value;
+
+            const subject = encodeURIComponent(`New Enquiry: ${serviceRequired} - ${suburb}`);
+            
+            let body = `Name: ${fullName}\n`;
+            if (company) body += `Company: ${company}\n`;
+            body += `Email: ${email}\n`;
+            if (phone) body += `Phone: ${phone}\n`;
+            body += `Property Type: ${propertyType}\n`;
+            body += `Service Required: ${serviceRequired}\n`;
+            body += `Location: ${suburb}\n`;
+            body += `Preferred Contact: ${contactMethod}\n`;
+            if (timeframe) body += `Timeframe: ${timeframe}\n`;
+            body += `\nJob Description:\n${description}\n`;
+            body += `\nNote: Please attach any relevant photos to this email before sending.`;
+
+            const mailtoLink = `mailto:aussiehandyman@bigpond.com?subject=${subject}&body=${encodeURIComponent(body)}`;
+
+            // Show status
+            formStatus.textContent = 'Opening your email client to send this enquiry. Please attach any photos manually to the email before sending.';
+            formStatus.className = 'form-status info';
+            formStatus.style.display = 'block';
+            formStatus.style.backgroundColor = 'rgba(217, 182, 76, 0.2)';
+            formStatus.style.color = 'var(--navy)';
+            formStatus.style.borderColor = 'var(--yellow)';
+
+            // Open mailto
+            window.location.href = mailtoLink;
+        });
+
+        // Remove error class on input
+        document.querySelectorAll('.form-input, .form-select').forEach(input => {
+            input.addEventListener('input', function() {
+                this.classList.remove('error');
+            });
+        });
+    </script>
+</body>
+</html>
