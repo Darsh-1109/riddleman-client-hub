@@ -1,0 +1,1319 @@
+
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASPHALT FX | Asphalt Contractors & Paving Melbourne</title>
+  <meta name="description" content="ASPHALT FX provides asphalt pavement construction for residential, commercial and industrial projects across Melbourne and surrounding areas. Explore car parks, roadways, driveways, hardstand areas and footpaths.">
+  <link rel="canonical" href="http://www.asphaltfx.com.au/">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="ASPHALT FX | Asphalt Contractors & Paving Melbourne">
+  <meta property="og:description" content="Professional asphalt pavement construction for residential, commercial and industrial environments across Melbourne and surrounding areas.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="http://www.asphaltfx.com.au/">
+  <meta property="og:image" content="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/45530b195-bd5b-482f-925e-e8d62351aea95221.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "ASPHALT FX",
+    "description": "Asphalt pavement construction contractor serving Melbourne and surrounding areas.",
+    "email": "asphaltfx@ewebzeal.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3 Apoinga Street",
+      "addressLocality": "Dandenong South",
+      "addressRegion": "VIC",
+      "postalCode": "3175",
+      "addressCountry": "AU"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Melbourne and surrounding areas, Victoria, Australia"
+    }
+  }
+  </script>
+
+  <style>
+    /* CSS Variables */
+    :root {
+      --color-asphalt: #151719;
+      --color-graphite: #24282B;
+      --color-concrete: #858B8E;
+      --color-offwhite: #F5F5F2;
+      --color-yellow: #E7C52A;
+      --color-white: #FFFFFF;
+
+      --font-display: 'Oswald', 'Arial Narrow', sans-serif;
+      --font-body: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      --container-width: 1280px;
+      --section-padding: 6rem 1.5rem;
+    }
+
+    /* Reset & Base */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--color-offwhite);
+      color: var(--color-asphalt);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; height: auto; display: block; background-color: var(--color-graphite); }
+    a { color: inherit; text-decoration: none; transition: color var(--transition); }
+    ul { list-style: none; }
+
+    /* Typography */
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      line-height: 1.1;
+    }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 700; }
+    h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 600; margin-bottom: 1.5rem; }
+    h3 { font-size: clamp(1.25rem, 2vw, 1.5rem); font-weight: 600; }
+    p { margin-bottom: 1rem; color: var(--color-concrete); }
+    .text-white { color: var(--color-white); }
+    .text-white p { color: #b0b5b8; }
+
+    /* Utilities */
+    .container { max-width: var(--container-width); margin: 0 auto; padding: 0 1.5rem; }
+    .section { padding: var(--section-padding); }
+    .bg-asphalt { background-color: var(--color-asphalt); }
+    .bg-graphite { background-color: var(--color-graphite); }
+    .bg-offwhite { background-color: var(--color-offwhite); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 1rem 2rem;
+      font-family: var(--font-display); font-size: 1rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.05em;
+      border: 2px solid transparent; cursor: pointer;
+      transition: all var(--transition);
+    }
+    .btn-primary { background-color: var(--color-yellow); color: var(--color-asphalt); }
+    .btn-primary:hover { background-color: #d4b525; }
+    .btn-outline { background-color: transparent; border-color: var(--color-white); color: var(--color-white); }
+    .btn-outline:hover { background-color: var(--color-white); color: var(--color-asphalt); }
+    .btn-dark { background-color: var(--color-asphalt); color: var(--color-white); }
+    .btn-dark:hover { background-color: var(--color-graphite); }
+
+    :focus-visible { outline: 2px solid var(--color-yellow); outline-offset: 3px; }
+
+    /* ============ IMAGE FALLBACK (hazard-stripe pattern if an image fails) ============ */
+    .img-frame { position: relative; overflow: hidden; background-color: var(--color-graphite); }
+    .img-frame > img { width: 100%; height: 100%; object-fit: cover; }
+    .img-frame.fallback > img { display: none; }
+    .img-frame.fallback::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: repeating-linear-gradient(45deg, #1b1e21 0, #1b1e21 24px, #24282B 24px, #24282B 48px);
+    }
+    .img-frame.fallback::after {
+      content: 'REFERENCE IMAGE — REPLACE WITH PROJECT PHOTO';
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      font-family: var(--font-display); font-size: 0.7rem; letter-spacing: 0.15em;
+      color: var(--color-yellow); border: 1px solid var(--color-yellow);
+      padding: 0.5rem 0.9rem; text-align: center; white-space: nowrap;
+    }
+
+    /* Header */
+    .header {
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+      padding: 1.25rem 0;
+      transition: background-color var(--transition), padding var(--transition);
+    }
+    .header.scrolled {
+      background-color: rgba(21, 23, 25, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 0.75rem 0;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; }
+    .logo {
+      font-family: var(--font-display); font-size: 1.75rem; font-weight: 700;
+      color: var(--color-white); letter-spacing: 0.05em;
+      display: flex; align-items: center; gap: 0.5rem;
+    }
+    .logo span { color: var(--color-yellow); }
+    .logo::after {
+      content: ''; display: block; width: 24px; height: 3px;
+      background-color: var(--color-yellow); margin-left: 4px;
+    }
+
+    .nav-desktop { display: none; align-items: center; gap: 2rem; }
+    .nav-desktop a {
+      color: var(--color-white); font-size: 0.9rem; font-weight: 500;
+      text-transform: uppercase; letter-spacing: 0.05em; position: relative;
+    }
+    .nav-desktop a::after {
+      content: ''; position: absolute; bottom: -4px; left: 0;
+      width: 0; height: 2px; background-color: var(--color-yellow);
+      transition: width var(--transition);
+    }
+    .nav-desktop a:hover::after, .nav-desktop a.active::after { width: 100%; }
+
+    .mobile-toggle {
+      display: flex; flex-direction: column; gap: 5px;
+      background: none; border: none; cursor: pointer; padding: 0.5rem;
+    }
+    .mobile-toggle span {
+      display: block; width: 28px; height: 2px; background-color: var(--color-white);
+      transition: transform var(--transition), opacity var(--transition);
+    }
+    .mobile-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .mobile-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .mobile-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .nav-mobile {
+      position: fixed; top: 0; right: -100%; width: 100%; height: 100vh;
+      background-color: var(--color-asphalt); z-index: 999;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2rem;
+      transition: right var(--transition);
+    }
+    .nav-mobile.open { right: 0; }
+    .nav-mobile a { color: var(--color-white); font-family: var(--font-display); font-size: 1.5rem; text-transform: uppercase; }
+
+    @media (min-width: 992px) {
+      .nav-desktop { display: flex; }
+      .mobile-toggle { display: none; }
+      .nav-mobile { display: none; }
+    }
+
+    /* Hero */
+    .hero { position: relative; min-height: 100vh; display: flex; align-items: center; background-color: var(--color-asphalt); overflow: hidden; }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background-image: url('https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/45530b195-bd5b-482f-925e-e8d62351aea95221.png');
+      background-size: cover; background-position: center; opacity: 0.55;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to right, rgba(21, 23, 25, 0.95) 0%, rgba(21, 23, 25, 0.65) 50%, rgba(21, 23, 25, 0.35) 100%);
+    }
+    .hero-content { position: relative; z-index: 2; max-width: 800px; padding-top: 4rem; }
+    .hero h1 { color: var(--color-white); margin-bottom: 1.5rem; }
+    .hero p { color: #d0d5d8; font-size: 1.125rem; margin-bottom: 2.5rem; max-width: 600px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .hero-tech-line {
+      position: absolute; bottom: 0; left: 0; width: 100%; height: 4px;
+      background: repeating-linear-gradient(90deg, var(--color-yellow) 0, var(--color-yellow) 40px, transparent 40px, transparent 80px);
+      opacity: 0.6;
+    }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: 1fr; gap: 3rem; align-items: center; }
+    @media (min-width: 992px) { .about-grid { grid-template-columns: 1fr 1fr; gap: 5rem; } }
+    .about-image { position: relative; aspect-ratio: 4/3; }
+    .about-image img { transition: transform 0.6s ease; }
+    .about-image:hover img { transform: scale(1.03); }
+    .about-image::before {
+      content: ''; position: absolute; top: -20px; left: -20px; width: 60px; height: 60px;
+      border-top: 4px solid var(--color-yellow); border-left: 4px solid var(--color-yellow);
+      z-index: 2; pointer-events: none;
+    }
+
+    /* Services */
+    .service-block { display: grid; grid-template-columns: 1fr; gap: 2rem; margin-bottom: 4rem; align-items: center; }
+    @media (min-width: 992px) {
+      .service-block { grid-template-columns: 1fr 1fr; gap: 4rem; }
+      .service-block:nth-child(even) { direction: rtl; }
+      .service-block:nth-child(even) > * { direction: ltr; }
+    }
+    .service-image { aspect-ratio: 16/10; }
+    .service-image img { transition: transform 0.5s ease; }
+    .service-block:hover .service-image img { transform: scale(1.05); }
+    .service-label {
+      display: inline-block; font-family: var(--font-display); font-size: 0.8rem;
+      letter-spacing: 0.2em; color: var(--color-yellow); text-transform: uppercase;
+      border: 1px solid var(--color-yellow); padding: 0.3rem 0.8rem; margin-bottom: 1rem;
+    }
+    .service-content h3 { color: var(--color-asphalt); margin-bottom: 1rem; font-size: 1.75rem; }
+    .service-content .btn { margin-top: 1rem; }
+
+    /* Industries */
+    .industries-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+    @media (min-width: 768px) { .industries-grid { grid-template-columns: repeat(3, 1fr); } }
+    .industry-card {
+      background-color: var(--color-graphite); overflow: hidden;
+      border-bottom: 4px solid var(--color-yellow);
+      transition: transform var(--transition);
+      display: flex; flex-direction: column;
+    }
+    .industry-card:hover { transform: translateY(-5px); }
+    .industry-card .img-frame { aspect-ratio: 16/9; }
+    .industry-card .img-frame img { transition: transform 0.5s ease; }
+    .industry-card:hover .img-frame img { transform: scale(1.05); }
+    .industry-card-body { padding: 2rem 2rem 2.5rem; display: flex; flex-direction: column; flex: 1; }
+    .industry-card h3 { color: var(--color-white); margin-bottom: 1rem; }
+    .industry-card p { color: #b0b5b8; margin-bottom: 1.5rem; flex: 1; }
+
+    /* Why Choose */
+    .why-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; margin-top: 3rem; }
+    @media (min-width: 768px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 992px) { .why-grid { grid-template-columns: repeat(4, 1fr); } }
+    .why-item { padding: 2rem; border-left: 3px solid var(--color-yellow); background-color: rgba(255,255,255,0.03); }
+    .why-item h4 { color: var(--color-white); margin-bottom: 0.75rem; font-size: 1.1rem; }
+    .why-item p { color: #b0b5b8; font-size: 0.95rem; margin: 0; }
+
+    /* Gallery */
+    .gallery-filters { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2rem; justify-content: center; }
+    .filter-btn {
+      background: transparent; border: 1px solid var(--color-concrete); color: var(--color-asphalt);
+      padding: 0.5rem 1.25rem; font-family: var(--font-body); font-size: 0.9rem; font-weight: 500;
+      cursor: pointer; transition: all var(--transition);
+    }
+    .filter-btn:hover, .filter-btn.active { background-color: var(--color-asphalt); color: var(--color-white); border-color: var(--color-asphalt); }
+    .gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; grid-auto-flow: dense; }
+    @media (min-width: 768px) { .gallery-grid { grid-template-columns: repeat(3, 1fr); gap: 1.25rem; } }
+    .gallery-item { position: relative; cursor: pointer; border: none; padding: 0; background: none; display: block; }
+    .gallery-item .img-frame { width: 100%; height: 100%; }
+    .gallery-item.tall { grid-row: span 2; aspect-ratio: auto; }
+    @media (min-width: 768px) { .gallery-item.tall { min-height: 100%; } }
+    .gallery-item.wide { grid-column: span 2; }
+    .gallery-item .img-frame { aspect-ratio: 4/3; }
+    .gallery-item.tall .img-frame { aspect-ratio: 3/4; }
+    .gallery-item.wide .img-frame { aspect-ratio: 16/9; }
+    .gallery-item.hidden { display: none; }
+    .gallery-item img { transition: transform 0.5s ease; }
+    .gallery-item:hover img { transform: scale(1.05); }
+    .gallery-overlay {
+      position: absolute; inset: 0; background: rgba(21, 23, 25, 0.7);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem;
+      opacity: 0; transition: opacity var(--transition);
+    }
+    .gallery-item:hover .gallery-overlay, .gallery-item:focus-visible .gallery-overlay { opacity: 1; }
+    .gallery-overlay span {
+      color: var(--color-white); font-family: var(--font-display); font-size: 1.1rem;
+      text-transform: uppercase; border: 2px solid var(--color-yellow); padding: 0.4rem 1.4rem;
+    }
+    .gallery-overlay small { color: var(--color-yellow); font-family: var(--font-display); letter-spacing: 0.15em; text-transform: uppercase; font-size: 0.7rem; }
+    .gallery-note { text-align: center; font-size: 0.85rem; color: var(--color-concrete); max-width: 720px; margin: 0 auto 2rem; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed; inset: 0; background-color: rgba(21, 23, 25, 0.96);
+      z-index: 2000; display: none; align-items: center; justify-content: center; padding: 2rem;
+    }
+    .lightbox.active { display: flex; }
+    .lightbox-img { max-width: 90vw; max-height: 80vh; object-fit: contain; box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
+    .lightbox-close {
+      position: absolute; top: 1.5rem; right: 2rem; background: none; border: none;
+      color: var(--color-white); font-size: 2.5rem; cursor: pointer; line-height: 1;
+    }
+    .lightbox-close:hover { color: var(--color-yellow); }
+    .lightbox-nav {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      background: rgba(255,255,255,0.1); border: none; color: var(--color-white);
+      font-size: 2rem; width: 50px; height: 50px; cursor: pointer;
+      display: flex; align-items: center; justify-content: center; transition: background var(--transition);
+    }
+    .lightbox-nav:hover { background: rgba(231, 197, 42, 0.3); }
+    .lightbox-prev { left: 1rem; }
+    .lightbox-next { right: 1rem; }
+    .lightbox-caption {
+      position: absolute; bottom: 1.5rem; left: 50%; transform: translateX(-50%);
+      color: var(--color-white); font-family: var(--font-display); text-transform: uppercase;
+      letter-spacing: 0.05em; text-align: center; font-size: 0.95rem;
+    }
+    .lightbox-caption small { display: block; color: var(--color-yellow); font-size: 0.7rem; letter-spacing: 0.15em; margin-top: 0.25rem; }
+
+    /* Equipment */
+    .equipment-section { position: relative; padding: 8rem 1.5rem; background-color: var(--color-asphalt); overflow: hidden; }
+    .equipment-bg {
+      position: absolute; inset: 0;
+      background-image: url('https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/75530b195-bd5b-482f-925e-e8d62351aea99249.png');
+      background-size: cover; background-position: center; opacity: 0.28;
+    }
+    @media (min-width: 992px) { .equipment-bg { background-attachment: fixed; } }
+    .equipment-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(21,23,25,0.4), rgba(21,23,25,0.9)); }
+    .equipment-content { position: relative; z-index: 2; max-width: var(--container-width); margin: 0 auto; }
+    .equipment-head { text-align: center; max-width: 700px; margin: 0 auto 3.5rem; }
+    .equipment-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+    @media (min-width: 768px) { .equipment-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1100px) { .equipment-grid { grid-template-columns: repeat(4, 1fr); } }
+    .equipment-tile { aspect-ratio: 3/4; }
+    @media (min-width: 768px) { .equipment-tile { aspect-ratio: 4/5; } }
+    .equipment-tile img { transition: transform 0.5s ease; }
+    .equipment-tile:hover img { transform: scale(1.05); }
+    .equipment-tile figcaption {
+      position: absolute; bottom: 0; left: 0; right: 0; padding: 1rem;
+      background: linear-gradient(to top, rgba(21,23,25,0.9), transparent);
+      color: var(--color-white); font-family: var(--font-display);
+      font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase;
+    }
+    .equipment-disclaimer { text-align: center; font-size: 0.8rem; color: var(--color-concrete); margin-top: 2rem; font-style: italic; }
+
+    /* Process */
+    .process-steps { display: grid; grid-template-columns: 1fr; gap: 2rem; margin-top: 3rem; position: relative; }
+    @media (min-width: 992px) {
+      .process-steps { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+      .process-steps::before {
+        content: ''; position: absolute; top: 2rem; left: 10%; right: 10%;
+        height: 2px; background-color: var(--color-concrete); z-index: 0;
+      }
+    }
+    .process-step { position: relative; z-index: 1; text-align: center; padding: 1.5rem; }
+    .step-number {
+      width: 4rem; height: 4rem; background-color: var(--color-offwhite);
+      color: var(--color-yellow); font-family: var(--font-display); font-size: 1.5rem; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 1.5rem; border: 2px solid var(--color-asphalt); border-radius: 50%;
+    }
+    .process-step h4 { margin-bottom: 0.75rem; color: var(--color-asphalt); }
+    .process-step p { font-size: 0.95rem; margin: 0; }
+
+    /* FAQ */
+    .faq-list { max-width: 800px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid #d0d5d8; margin-bottom: 1rem; }
+    .faq-question {
+      width: 100%; background: none; border: none; padding: 1.5rem 0; text-align: left;
+      font-family: var(--font-display); font-size: 1.1rem; font-weight: 600;
+      color: var(--color-asphalt); cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+      transition: color var(--transition);
+    }
+    .faq-question:hover { color: var(--color-graphite); }
+    .faq-question::after { content: '+'; font-size: 1.5rem; color: var(--color-yellow); transition: transform var(--transition); }
+    .faq-item.active .faq-question::after { transform: rotate(45deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; }
+    .faq-item.active .faq-answer { max-height: 300px; padding-bottom: 1.5rem; }
+    .faq-answer p { margin: 0; color: var(--color-concrete); }
+
+    /* Contact & Form */
+    .contact-grid { display: grid; grid-template-columns: 1fr; gap: 4rem; }
+    @media (min-width: 992px) { .contact-grid { grid-template-columns: 1.2fr 0.8fr; } }
+    .form-group { margin-bottom: 1.5rem; }
+    .form-row { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+    @media (min-width: 768px) { .form-row { grid-template-columns: 1fr 1fr; } }
+    label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--color-asphalt); }
+    .required::after { content: ' *'; color: var(--color-yellow); }
+    input, select, textarea {
+      width: 100%; padding: 0.875rem 1rem; border: 1px solid #d0d5d8;
+      background-color: var(--color-white); font-family: var(--font-body); font-size: 1rem;
+      color: var(--color-asphalt); transition: border-color var(--transition);
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none; border-color: var(--color-asphalt); box-shadow: 0 0 0 3px rgba(21, 23, 25, 0.1);
+    }
+    input.invalid, select.invalid, textarea.invalid { border-color: #d32f2f; }
+    .field-error { display: none; color: #d32f2f; font-size: 0.8rem; margin-top: 0.35rem; }
+    .field-error.show { display: block; }
+    textarea { resize: vertical; min-height: 120px; }
+    .form-note { font-size: 0.85rem; color: var(--color-concrete); margin-top: 1rem; font-style: italic; }
+    .contact-info-block { background-color: var(--color-asphalt); color: var(--color-white); padding: 3rem; align-self: start; }
+    .contact-info-block h3 { color: var(--color-white); margin-bottom: 2rem; }
+    .contact-detail { margin-bottom: 1.5rem; display: flex; flex-direction: column; gap: 0.25rem; }
+    .contact-detail strong { color: var(--color-yellow); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .contact-detail p { color: #d0d5d8; margin: 0; }
+    .contact-detail a { color: var(--color-white); text-decoration: underline; text-decoration-color: var(--color-yellow); }
+
+    /* Footer */
+    .footer { background-color: var(--color-asphalt); color: #d0d5d8; padding: 4rem 1.5rem 2rem; border-top: 4px solid var(--color-yellow); }
+    .footer-grid { display: grid; grid-template-columns: 1fr; gap: 3rem; max-width: var(--container-width); margin: 0 auto; }
+    @media (min-width: 768px) { .footer-grid { grid-template-columns: 2fr 1fr 1fr 1.5fr; } }
+    .footer h4 { color: var(--color-white); margin-bottom: 1.5rem; font-size: 1rem; }
+    .footer ul li { margin-bottom: 0.75rem; }
+    .footer ul li a:hover { color: var(--color-yellow); }
+    .footer-bottom {
+      max-width: var(--container-width); margin: 3rem auto 0; padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; font-size: 0.85rem;
+    }
+
+    /* Back to top */
+    .back-to-top {
+      position: fixed; bottom: 2rem; right: 2rem; width: 48px; height: 48px;
+      background-color: var(--color-yellow); color: var(--color-asphalt);
+      border: none; cursor: pointer; display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; opacity: 0; visibility: hidden; transition: all var(--transition); z-index: 900;
+    }
+    .back-to-top.visible { opacity: 1; visibility: visible; }
+    .back-to-top:hover { background-color: #d4b525; transform: translateY(-3px); }
+
+    /* Reveal Animation */
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">ASPHALT<span>FX</span></a>
+
+      <nav class="nav-desktop" aria-label="Main Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#industries">Industries</a>
+        <a href="#work">Our Work</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-primary" style="padding: 0.75rem 1.5rem; font-size: 0.85rem;">Request a Quote</a>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false" id="mobileToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <nav class="nav-mobile" id="mobileNav" aria-label="Mobile Navigation">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#services" class="mobile-link">Services</a>
+    <a href="#industries" class="mobile-link">Industries</a>
+    <a href="#work" class="mobile-link">Our Work</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="#contact" class="btn btn-primary mobile-link">Request a Quote</a>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg" role="img" aria-label="Asphalt paving crew laying fresh asphalt with a paver machine"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <h1>Precision Asphalt.<br>Built for Every Surface.</h1>
+        <p>From driveways and car parks to major roadways and industrial hardstand areas, ASPHALT FX delivers asphalt pavement construction for residential, commercial and industrial environments across Melbourne and surrounding areas.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Request a Quote</a>
+          <a href="#services" class="btn btn-outline">Explore Our Services</a>
+        </div>
+      </div>
+      <div class="hero-tech-line"></div>
+    </section>
+
+    <!-- About -->
+    <section class="section bg-offwhite" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image img-frame reveal">
+            <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/15530b195-bd5b-482f-925e-e8d62351aea97675.png" alt="Australian road works crew in hi-vis finishing fresh asphalt beside a paver" loading="lazy">
+          </div>
+          <div class="reveal">
+            <h2>Asphalt Surfacing for the Places We Use Every Day.</h2>
+            <p>ASPHALT FX specializes in various types of asphalt pavement construction across commercial, residential and industrial sectors. We deliver practical, durable paved surfaces designed for real-world use.</p>
+            <p>Our listed areas of work include car parks, major roadways, residential driveways, industrial hardstand areas and footpaths. We proudly serve Melbourne and surrounding areas across Victoria, Australia, bringing a focused approach to every asphalt surfacing requirement.</p>
+            <a href="#services" class="btn btn-dark" style="margin-top: 1rem;">View Our Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section bg-offwhite" id="services">
+      <div class="container">
+        <div class="reveal" style="text-align: center; max-width: 800px; margin: 0 auto 4rem;">
+          <h2>Surfacing Solutions for Every Environment.</h2>
+          <p>Professional asphalt pavement construction tailored to the specific demands of your project.</p>
+        </div>
+
+        <!-- Service 1 -->
+        <div class="service-block reveal">
+          <div class="service-image img-frame">
+            <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/75530b195-bd5b-482f-925e-e8d62351aea94102.png" alt="Roller compacting fresh asphalt during commercial car park construction" loading="lazy">
+          </div>
+          <div class="service-content">
+            <span class="service-label">Service 01</span>
+            <h3>Car Park Construction</h3>
+            <p>We provide asphalt surfacing for car park environments, focusing on practical, durable paved surfaces suitable for vehicle movement, parking bay delineation and everyday commercial use.</p>
+            <a href="#contact" class="btn btn-dark" onclick="preselectForm('Commercial')">Discuss Your Project</a>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-block reveal">
+          <div class="service-image img-frame">
+            <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/65530b195-bd5b-482f-925e-e8d62351aea95106.png" alt="Asphalt paver and roller constructing a new roadway surface" loading="lazy">
+          </div>
+          <div class="service-content">
+            <span class="service-label">Service 02</span>
+            <h3>Major Roadways</h3>
+            <p>Our capabilities include major roadway asphalt pavement construction. We deliver structured, reliable surfacing solutions for infrastructure projects requiring consistent, high-quality asphalt application.</p>
+            <a href="#contact" class="btn btn-dark" onclick="preselectForm('Commercial')">Discuss Your Project</a>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-block reveal">
+          <div class="service-image img-frame">
+            <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/45530b195-bd5b-482f-925e-e8d62351aea92248.png" alt="Finished asphalt driveway at a residential property" loading="lazy">
+          </div>
+          <div class="service-content">
+            <span class="service-label">Service 03</span>
+            <h3>Residential Driveways</h3>
+            <p>Functional access and practical usability define our residential driveway construction. We provide clean, finished asphalt surfaces that enhance property access and withstand daily vehicle use.</p>
+            <a href="#contact" class="btn btn-dark" onclick="preselectForm('Residential')">Discuss Your Project</a>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-block reveal">
+          <div class="service-image img-frame">
+            <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/45530b195-bd5b-482f-925e-e8d62351aea93360.png" alt="Aerial view of fresh asphalt hardstand surfacing at an industrial site" loading="lazy">
+          </div>
+          <div class="service-content">
+            <span class="service-label">Service 04</span>
+            <h3>Industrial Hardstand Areas</h3>
+            <p>We construct asphalt hardstand surfacing for industrial and commercial environments where usable, stable paved areas are required for storage, logistics and heavy operational use.</p>
+            <a href="#contact" class="btn btn-dark" onclick="preselectForm('Industrial')">Discuss Your Project</a>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-block reveal" style="margin-bottom: 0;">
+          <div class="service-image img-frame">
+            <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/05530b195-bd5b-482f-925e-e8d62351aea95588.png" alt="Freshly laid narrow asphalt surface with paving crew working in the background" loading="lazy">
+          </div>
+          <div class="service-content">
+            <span class="service-label">Service 05</span>
+            <h3>Footpaths</h3>
+            <p>Reliable asphalt surfacing for footpaths and pedestrian access areas, delivering practical, consistent and safe paved surfaces for public and private walkways.</p>
+            <a href="#contact" class="btn btn-dark" onclick="preselectForm('Commercial')">Discuss Your Project</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Industries -->
+    <section class="section bg-graphite text-white" id="industries">
+      <div class="container">
+        <div class="reveal" style="text-align: center; max-width: 800px; margin: 0 auto 4rem;">
+          <h2>One Surfacing Specialist. Multiple Applications.</h2>
+          <p>Tailored asphalt pavement construction solutions depending on your sector.</p>
+        </div>
+        <div class="industries-grid">
+          <div class="industry-card reveal">
+            <div class="img-frame">
+              <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/55530b195-bd5b-482f-925e-e8d62351aea95969.png" alt="Asphalt driveway surfacing at a residential home" loading="lazy">
+            </div>
+            <div class="industry-card-body">
+              <h3>Residential</h3>
+              <p>For residential driveway and property surfacing requirements, delivering clean, functional access for everyday use.</p>
+              <a href="#contact" class="btn btn-primary" onclick="preselectForm('Residential')">Enquire Now</a>
+            </div>
+          </div>
+          <div class="industry-card reveal">
+            <div class="img-frame">
+              <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/35530b195-bd5b-482f-925e-e8d62351aea94760.png" alt="Newly paved commercial car park surface" loading="lazy">
+            </div>
+            <div class="industry-card-body">
+              <h3>Commercial</h3>
+              <p>For commercial properties and car park surfacing requirements, focusing on durability and professional finished surfaces.</p>
+              <a href="#contact" class="btn btn-primary" onclick="preselectForm('Commercial')">Enquire Now</a>
+            </div>
+          </div>
+          <div class="industry-card reveal">
+            <div class="img-frame">
+              <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/65530b195-bd5b-482f-925e-e8d62351aea93391.png" alt="Large industrial hardstand and logistics apron paved in asphalt" loading="lazy">
+            </div>
+            <div class="industry-card-body">
+              <h3>Industrial</h3>
+              <p>For industrial hardstand and other listed asphalt pavement construction requirements where stable, usable paved areas are critical.</p>
+              <a href="#contact" class="btn btn-primary" onclick="preselectForm('Industrial')">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose -->
+    <section class="section bg-asphalt text-white" id="why-choose">
+      <div class="container">
+        <div class="reveal" style="text-align: center; max-width: 800px; margin: 0 auto;">
+          <h2>Built Around the Surface. Focused on the Result.</h2>
+          <p>Choosing a dedicated asphalt pavement construction contractor means working with a team focused entirely on delivering quality surfacing outcomes.</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-item reveal">
+            <h4>Specialised Focus</h4>
+            <p>We concentrate strictly on asphalt pavement construction, ensuring dedicated expertise across all project types.</p>
+          </div>
+          <div class="why-item reveal">
+            <h4>Multi-Sector Capability</h4>
+            <p>Application across residential, commercial and industrial project requirements throughout Victoria.</p>
+          </div>
+          <div class="why-item reveal">
+            <h4>Comprehensive Surfacing</h4>
+            <p>From car parks and major roadways to driveways, hardstand areas and footpaths, we handle diverse surfacing needs.</p>
+          </div>
+          <div class="why-item reveal">
+            <h4>Local Service Area</h4>
+            <p>Proudly servicing Melbourne and surrounding areas, bringing reliable construction capability to your local site.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Work / Gallery -->
+    <section class="section bg-offwhite" id="work">
+      <div class="container">
+        <div class="reveal" style="text-align: center; max-width: 800px; margin: 0 auto 1.5rem;">
+          <h2>Surfaces That Speak for Themselves.</h2>
+        </div>
+        <p class="gallery-note reveal">The images below are clearly labelled illustrative reference imagery of asphalt construction applications — not completed ASPHALT FX projects. Replace them with authentic company project photographs, names, locations and descriptions when supplied.</p>
+
+        <div class="gallery-filters reveal" role="group" aria-label="Gallery category filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="carpark">Car Parks</button>
+          <button class="filter-btn" data-filter="roadway">Roadways</button>
+          <button class="filter-btn" data-filter="driveway">Driveways</button>
+          <button class="filter-btn" data-filter="hardstand">Hardstand Areas</button>
+          <button class="filter-btn" data-filter="footpath">Footpaths</button>
+        </div>
+
+        <div class="gallery-grid reveal" id="galleryGrid">
+          <div class="gallery-item tall" data-category="carpark" data-caption="Illustrative reference — commercial car park paving crew" tabindex="0" role="button" aria-label="Open image: commercial car park paving crew">
+            <div class="img-frame"><img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/15530b195-bd5b-482f-925e-e8d62351aea94432.png" alt="Australian crew raking and rolling fresh asphalt in a commercial car park" loading="lazy"></div>
+            <div class="gallery-overlay"><span>View</span><small>Car Parks</small></div>
+          </div>
+          <div class="gallery-item wide" data-category="roadway" data-caption="Illustrative reference — roadway paving train with paver, truck and skid steer" tabindex="0" role="button" aria-label="Open image: roadway paving train">
+            <div class="img-frame"><img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/15530b195-bd5b-482f-925e-e8d62351aea96401.png" alt="Asphalt paver fed by a dump truck laying a new roadway surface" loading="lazy"></div>
+            <div class="gallery-overlay"><span>View</span><small>Roadways</small></div>
+          </div>
+          <div class="gallery-item" data-category="driveway" data-caption="Illustrative reference — finished residential asphalt driveway" tabindex="0" role="button" aria-label="Open image: finished residential asphalt driveway">
+            <div class="img-frame"><img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/25530b195-bd5b-482f-925e-e8d62351aea96865.png" alt="Long black asphalt driveway leading to a suburban home" loading="lazy"></div>
+            <div class="gallery-overlay"><span>View</span><small>Driveways</small></div>
+          </div>
+          <div class="gallery-item" data-category="carpark" data-caption="Illustrative reference — roller compacting fresh car park asphalt" tabindex="0" role="button" aria-label="Open image: roller compacting car park asphalt">
+            <div class="img-frame"><img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/75530b195-bd5b-482f-925e-e8d62351aea94102.png" alt="Vibratory roller compacting fresh asphalt on a commercial car park project" loading="lazy"></div>
+            <div class="gallery-overlay"><span>View</span><small>Car Parks</small></div>
+          </div>
+          <div class="gallery-item" data-category="hardstand" data-caption="Illustrative reference — industrial hardstand area under construction" tabindex="0" role="button" aria-label="Open image: industrial hardstand area">
+            <div class="img-frame"><img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/05530b195-bd5b-482f-925e-e8d62351aea95642.png" alt="Australian industrial hardstand area with grading equipment on a paved yard" loading="lazy"></div>
+            <div class="gallery-overlay"><span>View</span><small>Hardstand Areas</small></div>
+          </div>
+          <div class="gallery-item tall" data-category="footpath" data-caption="Illustrative reference — narrow asphalt path surfacing" tabindex="0" role="button" aria-label="Open image: narrow asphalt path surfacing">
+            <div class="img-frame"><img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/35530b195-bd5b-482f-925e-e8d62351aea96878.png" alt="Crew laying a fresh black asphalt strip along a narrow path with a paver" loading="lazy"></div>
+            <div class="gallery-overlay"><span>View</span><small>Footpaths</small></div>
+          </div>
+          <div class="gallery-item" data-category="roadway" data-caption="Illustrative reference — country road resurfacing with paver and crew" tabindex="0" role="button" aria-label="Open image: country road resurfacing">
+            <div class="img-frame"><img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/05530b195-bd5b-482f-925e-e8d62351aea91395.png" alt="Paver and hi-vis crew laying fresh asphalt on a rural road" loading="lazy"></div>
+            <div class="gallery-overlay"><span>View</span><small>Roadways</small></div>
+          </div>
+          <div class="gallery-item" data-category="driveway" data-caption="Illustrative reference — roller compacting a new asphalt surface" tabindex="0" role="button" aria-label="Open image: roller compacting new asphalt">
+            <div class="img-frame"><img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/75530b195-bd5b-482f-925e-e8d62351aea99249.png" alt="Close-up of a roller drum compacting steaming fresh asphalt" loading="lazy"></div>
+            <div class="gallery-overlay"><span>View</span><small>Driveways</small></div>
+          </div>
+          <div class="gallery-item wide" data-category="hardstand" data-caption="Illustrative reference — large-scale paved hardstand and logistics apron" tabindex="0" role="button" aria-label="Open image: large paved hardstand apron">
+            <div class="img-frame"><img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/65530b195-bd5b-482f-925e-e8d62351aea93391.png" alt="Aerial view of a vast asphalt-paved industrial hardstand with trucks" loading="lazy"></div>
+            <div class="gallery-overlay"><span>View</span><small>Hardstand Areas</small></div>
+          </div>
+          <div class="gallery-item" data-category="footpath" data-caption="Illustrative reference — fresh asphalt edge beside a concrete kerb" tabindex="0" role="button" aria-label="Open image: asphalt edge beside kerb">
+            <div class="img-frame"><img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/35530b195-bd5b-482f-925e-e8d62351aea94371.png" alt="Close-up of fresh black asphalt surface meeting a concrete kerb" loading="lazy"></div>
+            <div class="gallery-overlay"><span>View</span><small>Footpaths</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+      <img src="" alt="" class="lightbox-img" id="lightboxImg">
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <!-- Equipment Showcase -->
+    <section class="equipment-section" id="equipment">
+      <div class="equipment-bg" role="img" aria-label="Road roller compacting fresh asphalt"></div>
+      <div class="equipment-overlay"></div>
+      <div class="equipment-content">
+        <div class="equipment-head reveal">
+          <h2 class="text-white">The Work Behind the Surface.</h2>
+          <p class="text-white">Quality asphalt pavement construction is about the process — pavers laying consistent material, rollers achieving proper compaction, and crews finishing edges with care. These images illustrate the nature of asphalt construction work.</p>
+        </div>
+        <div class="equipment-grid">
+          <figure class="equipment-tile img-frame reveal">
+            <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/25530b195-bd5b-482f-925e-e8d62351aea94984.png" alt="Operator standing on the screed of an asphalt paver laying hot mix" loading="lazy">
+            <figcaption>Paver Screed Operation</figcaption>
+          </figure>
+          <figure class="equipment-tile img-frame reveal">
+            <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/45530b195-bd5b-482f-925e-e8d62351aea99732.png" alt="Overhead view of a yellow road roller compacting fresh black asphalt" loading="lazy">
+            <figcaption>Roller Compaction</figcaption>
+          </figure>
+          <figure class="equipment-tile img-frame reveal">
+            <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/05530b195-bd5b-482f-925e-e8d62351aea91395.png" alt="Asphalt paving crew and machine working along a road edge" loading="lazy">
+            <figcaption>Crew &amp; Machine</figcaption>
+          </figure>
+          <figure class="equipment-tile img-frame reveal">
+            <img src="https://image.qwenlm.ai/public_source/9edee761-c4de-40a6-891c-f2628dcd71f8/15530b195-bd5b-482f-925e-e8d62351aea97675.png" alt="Australian surfacing crew in orange hi-vis raking fresh asphalt edge lines" loading="lazy">
+            <figcaption>Edge Finishing</figcaption>
+          </figure>
+        </div>
+        <p class="equipment-disclaimer reveal">Reference imagery of general asphalt construction activity. Machinery shown is not represented as ASPHALT FX-owned equipment.</p>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section bg-offwhite" id="process">
+      <div class="container">
+        <div class="reveal" style="text-align: center; max-width: 800px; margin: 0 auto;">
+          <h2>From First Discussion to Finished Surface.</h2>
+          <p>A clear, professional approach to understanding and delivering your asphalt project.</p>
+        </div>
+        <div class="process-steps">
+          <div class="process-step reveal">
+            <div class="step-number">01</div>
+            <h4>Tell Us About Your Project</h4>
+            <p>Share the project type, location and basic requirements through our enquiry form or via email.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="step-number">02</div>
+            <h4>Understand the Site Requirements</h4>
+            <p>We gather the necessary information to understand the proposed work and site conditions.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="step-number">03</div>
+            <h4>Discuss the Scope</h4>
+            <p>Review the project requirements together and discuss the practical next steps for your site.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="step-number">04</div>
+            <h4>Move Towards Delivery</h4>
+            <p>Proceed according to the agreed project scope and arrangements to deliver the finished surface.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section bg-offwhite" id="faq">
+      <div class="container">
+        <div class="reveal" style="text-align: center; margin-bottom: 3rem;">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">What types of asphalt projects does ASPHALT FX undertake?</button>
+            <div class="faq-answer"><p>ASPHALT FX specializes in asphalt pavement construction for car parks, major roadways, residential driveways, industrial hardstand areas and footpaths.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Does ASPHALT FX work on residential projects?</button>
+            <div class="faq-answer"><p>Yes. We undertake residential asphalt surfacing requirements, including driveway construction and property access solutions.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Does ASPHALT FX undertake commercial and industrial surfacing?</button>
+            <div class="faq-answer"><p>Yes. We provide asphalt pavement construction for commercial properties, car parks, and industrial hardstand areas requiring durable, usable paved surfaces.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">What areas does ASPHALT FX service?</button>
+            <div class="faq-answer"><p>We service Melbourne and surrounding areas across Victoria, Australia.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Can I enquire about a car park or driveway project?</button>
+            <div class="faq-answer"><p>Absolutely. Please use our quote enquiry form below or email us directly at asphaltfx@ewebzeal.com to discuss your specific car park or driveway requirements.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">How can I request a quote?</button>
+            <div class="faq-answer"><p>You can request a quote by filling out the enquiry form in our Contact section, or by emailing us directly at asphaltfx@ewebzeal.com with your project details.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">What information should I provide when making an enquiry?</button>
+            <div class="faq-answer"><p>Please provide your name, contact email, project type, project sector, location/suburb, and a brief description of your requirements. This helps us understand your needs efficiently.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Do you provide pricing, lead times, material specifications or site inspections directly through the website?</button>
+            <div class="faq-answer"><p>Pricing, lead times, material specifications and site inspection arrangements depend on the specific requirements of each project. Please contact us directly to discuss your requirements and receive tailored information.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Quote Form -->
+    <section class="section bg-offwhite" id="contact" style="padding-top: 2rem;">
+      <div class="container">
+        <div class="reveal" style="text-align: center; max-width: 800px; margin: 0 auto 4rem;">
+          <h2>Have a Surfacing Project in Mind?</h2>
+          <p>Tell us a little about your project. Whether it involves a driveway, car park, roadway, hardstand area or footpath, get in touch with ASPHALT FX to discuss your requirements.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="reveal">
+            <form id="quoteForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" class="required">Full Name</label>
+                  <input type="text" id="name" name="name" required aria-required="true" autocomplete="name">
+                  <p class="field-error" id="nameError">Please enter your full name.</p>
+                </div>
+                <div class="form-group">
+                  <label for="company">Company / Organisation</label>
+                  <input type="text" id="company" name="company" autocomplete="organization">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email" class="required">Email Address</label>
+                  <input type="email" id="email" name="email" required aria-required="true" autocomplete="email">
+                  <p class="field-error" id="emailError">Please enter a valid email address.</p>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" autocomplete="tel">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="projectType" class="required">Project Type</label>
+                  <select id="projectType" name="projectType" required aria-required="true">
+                    <option value="">Select a project type...</option>
+                    <option value="Car park">Car park</option>
+                    <option value="Major roadway">Major roadway</option>
+                    <option value="Residential driveway">Residential driveway</option>
+                    <option value="Industrial hardstand">Industrial hardstand</option>
+                    <option value="Footpath">Footpath</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <p class="field-error" id="projectTypeError">Please select a project type.</p>
+                </div>
+                <div class="form-group">
+                  <label for="sector" class="required">Project Sector</label>
+                  <select id="sector" name="sector" required aria-required="true">
+                    <option value="">Select a sector...</option>
+                    <option value="Residential">Residential</option>
+                    <option value="Commercial">Commercial</option>
+                    <option value="Industrial">Industrial</option>
+                  </select>
+                  <p class="field-error" id="sectorError">Please select a project sector.</p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="location" class="required">Project Location / Suburb</label>
+                  <input type="text" id="location" name="location" required aria-required="true">
+                  <p class="field-error" id="locationError">Please enter the project location or suburb.</p>
+                </div>
+                <div class="form-group">
+                  <label for="area">Approximate Project Area (Optional)</label>
+                  <input type="text" id="area" name="area" placeholder="e.g., 200 sqm">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="timeframe">Expected Project Timeframe (Optional)</label>
+                <input type="text" id="timeframe" name="timeframe" placeholder="e.g., Next quarter">
+              </div>
+
+              <div class="form-group">
+                <label for="description" class="required">Project Description</label>
+                <textarea id="description" name="description" required aria-required="true" placeholder="Please describe your project requirements..."></textarea>
+                <p class="field-error" id="descriptionError">Please describe your project.</p>
+              </div>
+
+              <div class="form-group">
+                <label for="photo">Project Photo Attachment (Optional)</label>
+                <input type="file" id="photo" name="photo" accept="image/*">
+                <p class="form-note">Note: A standalone HTML form cannot upload or retain files. Attachments must be emailed separately to asphaltfx@ewebzeal.com.</p>
+              </div>
+
+              <div class="form-group">
+                <label style="display: flex; align-items: flex-start; gap: 0.5rem; font-weight: 400; font-size: 0.85rem; color: var(--color-concrete);">
+                  <input type="checkbox" id="privacyConsent" required aria-required="true" style="width: auto; margin-top: 0.25rem;">
+                  I agree to the handling of my personal information in accordance with the privacy policy.
+                </label>
+                <p class="field-error" id="consentError">Please accept the privacy consent to continue.</p>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="submitBtn" style="width: 100%;">Submit Enquiry</button>
+              <p id="formMessage" class="form-note" style="margin-top: 1rem; font-weight: 600; color: var(--color-asphalt); display: none;" role="status" aria-live="polite"></p>
+              <p class="form-note">Privacy notice placeholder — update this text with the company's privacy policy before publication.</p>
+            </form>
+          </div>
+
+          <div class="contact-info-block reveal">
+            <h3>Let's Discuss Your Next Asphalt Project.</h3>
+
+            <div class="contact-detail">
+              <strong>Business Name</strong>
+              <p>ASPHALT FX</p>
+            </div>
+
+            <div class="contact-detail">
+              <strong>Email</strong>
+              <p><a href="mailto:asphaltfx@ewebzeal.com">asphaltfx@ewebzeal.com</a></p>
+            </div>
+
+            <div class="contact-detail">
+              <strong>Location</strong>
+              <p>3 Apoinga Street,<br>Dandenong South VIC 3175,<br>Victoria, Australia.</p>
+              <p style="font-size: 0.85rem; margin-top: 0.5rem; font-style: italic;">*Address provided for reference — subject to owner confirmation before publication.</p>
+            </div>
+
+            <div class="contact-detail">
+              <strong>Service Area</strong>
+              <p>Melbourne and surrounding areas,<br>Victoria, Australia.</p>
+            </div>
+
+            <a href="mailto:asphaltfx@ewebzeal.com" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Email Us Directly</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="logo" style="margin-bottom: 1.5rem; display: inline-flex;">ASPHALT<span>FX</span></a>
+        <p style="color: #b0b5b8; font-size: 0.95rem;">Professional asphalt pavement construction for residential, commercial and industrial environments across Melbourne and surrounding areas.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Our Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Car Parks</a></li>
+          <li><a href="#services">Major Roadways</a></li>
+          <li><a href="#services">Residential Driveways</a></li>
+          <li><a href="#services">Industrial Hardstand</a></li>
+          <li><a href="#services">Footpaths</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:asphaltfx@ewebzeal.com">asphaltfx@ewebzeal.com</a></li>
+          <li style="color: #b0b5b8; font-size: 0.9rem; margin-top: 1rem;">3 Apoinga Street,<br>Dandenong South VIC 3175<br>Victoria, Australia</li>
+          <li style="color: #b0b5b8; font-size: 0.9rem; margin-top: 1rem;">Servicing Melbourne &amp; surrounding areas</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="copyrightYear"></span> ASPHALT FX. All rights reserved.</p>
+      <p><a href="#" style="color: #b0b5b8;">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
+
+  <script>
+    // ===== Image fallback: if any external image fails to load, show a labelled hazard-stripe panel =====
+    document.querySelectorAll('.img-frame > img').forEach(function (img) {
+      img.addEventListener('error', function () {
+        var frame = img.closest('.img-frame');
+        if (frame) frame.classList.add('fallback');
+      });
+      // Catch images that already errored before the listener attached
+      if (img.complete && img.naturalWidth === 0) {
+        var frame = img.closest('.img-frame');
+        if (frame) frame.classList.add('fallback');
+      }
+    });
+
+    // ===== Dynamic Copyright Year =====
+    document.getElementById('copyrightYear').textContent = new Date().getFullYear();
+
+    // ===== Mobile Navigation =====
+    var mobileToggle = document.getElementById('mobileToggle');
+    var mobileNav = document.getElementById('mobileNav');
+    var mobileLinks = document.querySelectorAll('.mobile-link');
+
+    mobileToggle.addEventListener('click', function () {
+      var isExpanded = mobileToggle.getAttribute('aria-expanded') === 'true';
+      mobileToggle.setAttribute('aria-expanded', String(!isExpanded));
+      mobileNav.classList.toggle('open');
+      document.body.style.overflow = isExpanded ? '' : 'hidden';
+    });
+
+    mobileLinks.forEach(function (link) {
+      link.addEventListener('click', function () {
+        mobileToggle.setAttribute('aria-expanded', 'false');
+        mobileNav.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // ===== Sticky Header & Back to Top =====
+    var header = document.getElementById('header');
+    var backToTop = document.getElementById('backToTop');
+
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 100) {
+        header.classList.add('scrolled');
+        backToTop.classList.add('visible');
+      } else {
+        header.classList.remove('scrolled');
+        backToTop.classList.remove('visible');
+      }
+    }, { passive: true });
+
+    backToTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ===== Active Nav State on Scroll =====
+    var sections = document.querySelectorAll('main section[id]');
+    var navLinks = document.querySelectorAll('.nav-desktop a[href^="#"]');
+
+    window.addEventListener('scroll', function () {
+      var current = '';
+      sections.forEach(function (section) {
+        var sectionTop = section.offsetTop - 150;
+        if (window.scrollY >= sectionTop) current = section.getAttribute('id');
+      });
+      navLinks.forEach(function (link) {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+      });
+    }, { passive: true });
+
+    // ===== Scroll Reveal =====
+    var revealElements = document.querySelectorAll('.reveal');
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    revealElements.forEach(function (el) { revealObserver.observe(el); });
+
+    // ===== Gallery Filtering =====
+    var filterBtns = document.querySelectorAll('.filter-btn');
+    var galleryItems = document.querySelectorAll('.gallery-item');
+
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        filterBtns.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        var filter = btn.getAttribute('data-filter');
+        galleryItems.forEach(function (item) {
+          if (filter === 'all' || item.getAttribute('data-category') === filter) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // ===== Lightbox =====
+    var lightbox = document.getElementById('lightbox');
+    var lightboxImg = document.getElementById('lightboxImg');
+    var lightboxCaption = document.getElementById('lightboxCaption');
+    var lightboxClose = document.getElementById('lightboxClose');
+    var lightboxPrev = document.getElementById('lightboxPrev');
+    var lightboxNext = document.getElementById('lightboxNext');
+    var currentImageIndex = 0;
+    var visibleImages = [];
+    var lastFocusedElement = null;
+
+    function updateVisibleImages() {
+      visibleImages = Array.from(galleryItems).filter(function (item) {
+        return !item.classList.contains('hidden') && !item.querySelector('.img-frame.fallback');
+      });
+    }
+
+    function renderLightbox() {
+      var item = visibleImages[currentImageIndex];
+      if (!item) return;
+      var img = item.querySelector('img');
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightboxCaption.innerHTML = item.getAttribute('data-caption') + '<small>Illustrative reference image — ' +
+        (item.getAttribute('data-category') || '').toUpperCase() + '</small>';
+    }
+
+    function openLightbox(index) {
+      updateVisibleImages();
+      if (!visibleImages.length) return;
+      currentImageIndex = index;
+      lastFocusedElement = document.activeElement;
+      renderLightbox();
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      lightboxClose.focus();
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+      if (lastFocusedElement) lastFocusedElement.focus();
+    }
+
+    function showNext() {
+      currentImageIndex = (currentImageIndex + 1) % visibleImages.length;
+      renderLightbox();
+    }
+
+    function showPrev() {
+      currentImageIndex = (currentImageIndex - 1 + visibleImages.length) % visibleImages.length;
+      renderLightbox();
+    }
+
+    galleryItems.forEach(function (item) {
+      item.addEventListener('click', function () {
+        updateVisibleImages();
+        var idx = visibleImages.indexOf(item);
+        if (idx > -1) openLightbox(idx);
+      });
+      item.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          item.click();
+        }
+      });
+    });
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightboxNext.addEventListener('click', function (e) { e.stopPropagation(); showNext(); });
+    lightboxPrev.addEventListener('click', function (e) { e.stopPropagation(); showPrev(); });
+    lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeLightbox(); });
+
+    document.addEventListener('keydown', function (e) {
+      if (!lightbox.classList.contains('active')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowRight') showNext();
+      if (e.key === 'ArrowLeft') showPrev();
+    });
+
+    // ===== FAQ Accordion =====
+    var faqQuestions = document.querySelectorAll('.faq-question');
+    faqQuestions.forEach(function (q) {
+      q.addEventListener('click', function () {
+        var item = q.parentElement;
+        var isActive = item.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach(function (i) {
+          i.classList.remove('active');
+          i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+        if (!isActive) {
+          item.classList.add('active');
+          q.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // ===== Preselect Sector in Quote Form =====
+    function preselectForm(sector) {
+      var sectorSelect = document.getElementById('sector');
+      if (sectorSelect) sectorSelect.value = sector;
+    }
+
+    // ===== Quote Form Validation + mailto Fallback =====
+    // INTEGRATION POINT: Replace the mailto fallback below with a fetch() call
+    // to a backend endpoint or approved form service (e.g. POST /api/enquiries).
+    // Only show a success message when the server confirms receipt.
+    var quoteForm = document.getElementById('quoteForm');
+    var formMessage = document.getElementById('formMessage');
+
+    function setFieldError(id, errorId, hasError) {
+      var field = document.getElementById(id);
+      var error = document.getElementById(errorId);
+      if (hasError) {
+        field.classList.add('invalid');
+        field.setAttribute('aria-invalid', 'true');
+        error.classList.add('show');
+      } else {
+        field.classList.remove('invalid');
+        field.removeAttribute('aria-invalid');
+        error.classList.remove('show');
+      }
+    }
+
+    quoteForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      var name = document.getElementById('name').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var projectType = document.getElementById('projectType').value;
+      var sector = document.getElementById('sector').value;
+      var location = document.getElementById('location').value.trim();
+      var description = document.getElementById('description').value.trim();
+      var consent = document.getElementById('privacyConsent').checked;
+      var company = document.getElementById('company').value.trim();
+      var phone = document.getElementById('phone').value.trim();
+      var area = document.getElementById('area').value.trim();
+      var timeframe = document.getElementById('timeframe').value.trim();
+
+      var emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+      setFieldError('name', 'nameError', !name);
+      setFieldError('email', 'emailError', !emailValid);
+      setFieldError('projectType', 'projectTypeError', !projectType);
+      setFieldError('sector', 'sectorError', !sector);
+      setFieldError('location', 'locationError', !location);
+      setFieldError('description', 'descriptionError', !description);
+      setFieldError('privacyConsent', 'consentError', !consent);
+
+      var firstInvalid = quoteForm.querySelector('.invalid');
+      if (firstInvalid) {
+        formMessage.textContent = 'Please correct the highlighted fields and try again.';
+        formMessage.style.color = '#d32f2f';
+        formMessage.style.display = 'block';
+        firstInvalid.focus();
+        return;
+      }
+
+      var subject = 'Quote Enquiry: ' + projectType + ' (' + sector + ') - ' + name;
+      var body =
+        'Name: ' + name + '\n' +
+        'Company: ' + (company || 'N/A') + '\n' +
+        'Email: ' + email + '\n' +
+        'Phone: ' + (phone || 'N/A') + '\n' +
+        'Project Type: ' + projectType + '\n' +
+        'Sector: ' + sector + '\n' +
+        'Location: ' + location + '\n' +
+        'Approximate Area: ' + (area || 'N/A') + '\n' +
+        'Timeframe: ' + (timeframe || 'N/A') + '\n\n' +
+        'Project Description:\n' + description + '\n\n' +
+        '---\n' +
+        'This enquiry was initiated via the ASPHALT FX website form. ' +
+        'Any requested file attachments must be sent separately to this email address.';
+
+      window.location.href = 'mailto:asphaltfx@ewebzeal.com?subject=' +
+        encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+
+      formMessage.textContent = 'Thank you — your email client should now open with your enquiry prepared. If it does not open, please email us directly at asphaltfx@ewebzeal.com with your project details. (No backend is connected yet, so this enquiry has not been automatically stored or sent.)';
+      formMessage.style.color = '#2e7d32';
+      formMessage.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
