@@ -1,0 +1,2061 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bygglaget Örebro AB | Renovering och bygg i Örebro</title>
+    <meta name="description" content="Bygglaget Örebro AB hjälper dig med renoveringar, kök, badrum, trägolv, tak, dörrar, fönster och altaner i Örebro. Personligt engagemang sedan 2009.">
+    <meta name="keywords" content="bygglaget, örebro, renovering, bygg, kök, badrum, snickare, försäkringsarbeten">
+    <meta name="author" content="Bygglaget Örebro AB">
+    <link rel="canonical" href="https://www.bygglagetorebro.se/">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Bygglaget Örebro AB | Renovering och bygg i Örebro">
+    <meta property="og:description" content="Vi hjälper dig med renoveringar och byggprojekt i Örebro – med personligt engagemang, yrkesskicklighet och omsorg om detaljerna.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.bygglagetorebro.se/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:locale" content="sv_SE">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- CSS Variables & Reset --- */
+        :root {
+            --color-charcoal: #252B28;
+            --color-off-white: #F6F5F0;
+            --color-sage: #7C8979;
+            --color-timber: #9A795C;
+            --color-soft-grey: #E6E6DF;
+            --color-white: #FFFFFF;
+            --color-error: #B94A48;
+            --color-success: #4A7C59;
+            
+            --font-heading: 'DM Serif Display', serif;
+            --font-body: 'Manrope', sans-serif;
+            
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 4rem;
+            --spacing-xl: 8rem;
+            
+            --transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --shadow-sm: 0 2px 8px rgba(37, 43, 40, 0.06);
+            --shadow-md: 0 8px 24px rgba(37, 43, 40, 0.1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-off-white);
+            color: var(--color-charcoal);
+            line-height: 1.6;
+            font-weight: 400;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 400;
+            line-height: 1.2;
+            color: var(--color-charcoal);
+        }
+
+        h1 { font-size: clamp(2.5rem, 5vw, 4.5rem); }
+        h2 { font-size: clamp(2rem, 4vw, 3rem); }
+        h3 { font-size: clamp(1.25rem, 2vw, 1.5rem); }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-sm);
+        }
+
+        .section-padding {
+            padding: var(--spacing-xl) 0;
+        }
+
+        /* --- Buttons --- */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem 2rem;
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 0.95rem;
+            letter-spacing: 0.02em;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: var(--transition);
+            text-transform: uppercase;
+        }
+
+        .btn-primary {
+            background-color: var(--color-timber);
+            color: var(--color-white);
+            border-color: var(--color-timber);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-charcoal);
+            border-color: var(--color-charcoal);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--color-white);
+            border-color: var(--color-white);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--color-white);
+            color: var(--color-charcoal);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--color-charcoal);
+            border-color: var(--color-charcoal);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--color-charcoal);
+            color: var(--color-white);
+        }
+
+        /* --- Header & Navigation --- */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: var(--spacing-md) 0;
+            transition: var(--transition);
+        }
+
+        .header.scrolled {
+            background-color: var(--color-off-white);
+            box-shadow: var(--shadow-sm);
+            padding: var(--spacing-sm) 0;
+        }
+
+        .header.scrolled .nav-link {
+            color: var(--color-charcoal);
+        }
+
+        .header.scrolled .logo-text {
+            color: var(--color-charcoal);
+        }
+
+        .header.scrolled .logo-sub {
+            color: var(--color-sage);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+
+        .logo-text {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            color: var(--color-white);
+            letter-spacing: 0.05em;
+            transition: var(--transition);
+        }
+
+        .logo-sub {
+            font-family: var(--font-body);
+            font-size: 0.7rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--color-soft-grey);
+            transition: var(--transition);
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+            list-style: none;
+        }
+
+        .nav-link {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--color-white);
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: currentColor;
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            padding: 0.75rem 1.5rem;
+            font-size: 0.85rem;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            z-index: 1001;
+            background: none;
+            border: none;
+            padding: 0.5rem;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 28px;
+            height: 2px;
+            background-color: var(--color-white);
+            transition: var(--transition);
+        }
+
+        .header.scrolled .hamburger span {
+            background-color: var(--color-charcoal);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background-image: linear-gradient(rgba(37, 43, 40, 0.5), rgba(37, 43, 40, 0.6)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--color-white);
+        }
+
+        .hero-content {
+            max-width: 700px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-eyebrow {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: var(--spacing-sm);
+            color: var(--color-soft-grey);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+
+        .hero-eyebrow::before {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 1px;
+            background-color: var(--color-sage);
+        }
+
+        .hero h1 {
+            color: var(--color-white);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            line-height: 1.7;
+            margin-bottom: var(--spacing-md);
+            color: var(--color-soft-grey);
+            max-width: 550px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: var(--spacing-sm);
+            flex-wrap: wrap;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: var(--spacing-md);
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--color-soft-grey);
+            font-size: 0.75rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-10px); }
+            60% { transform: translateX(-50%) translateY(-5px); }
+        }
+
+        /* --- Company Intro --- */
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        .intro-image {
+            position: relative;
+        }
+
+        .intro-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 2px;
+        }
+
+        .intro-image::after {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            right: -20px;
+            bottom: -20px;
+            border: 2px solid var(--color-sage);
+            z-index: -1;
+            border-radius: 2px;
+        }
+
+        .intro-content h2 {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .intro-content p {
+            margin-bottom: var(--spacing-sm);
+            color: #4a4a4a;
+        }
+
+        .intro-highlights {
+            list-style: none;
+            margin: var(--spacing-md) 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-sm);
+        }
+
+        .intro-highlights li {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 500;
+        }
+
+        .intro-highlights li::before {
+            content: '—';
+            color: var(--color-timber);
+            font-weight: 700;
+        }
+
+        .link-arrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--color-timber);
+            font-weight: 600;
+            margin-top: var(--spacing-sm);
+        }
+
+        .link-arrow:hover {
+            gap: 1rem;
+        }
+
+        /* --- Services --- */
+        .services {
+            background-color: var(--color-white);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto var(--spacing-lg);
+        }
+
+        .section-header h2 {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-md);
+        }
+
+        .service-card {
+            background-color: var(--color-off-white);
+            border-radius: 2px;
+            overflow: hidden;
+            transition: var(--transition);
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .service-card:nth-child(1),
+        .service-card:nth-child(6) {
+            grid-column: span 1;
+        }
+
+        @media (min-width: 768px) {
+            .service-card:nth-child(1) { grid-column: span 2; }
+            .service-card:nth-child(6) { grid-column: span 2; }
+        }
+
+        .service-image {
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .service-card:hover .service-image img {
+            transform: scale(1.05);
+        }
+
+        .service-content {
+            padding: var(--spacing-md);
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-content h3 {
+            margin-bottom: var(--spacing-xs);
+            font-size: 1.35rem;
+        }
+
+        .service-content p {
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: var(--spacing-sm);
+            flex-grow: 1;
+        }
+
+        .service-link {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--color-timber);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* --- Projects / References --- */
+        .projects {
+            background-color: var(--color-off-white);
+        }
+
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: var(--spacing-xs);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .filter-btn {
+            background: none;
+            border: 1px solid var(--color-soft-grey);
+            padding: 0.6rem 1.2rem;
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: var(--transition);
+            color: var(--color-charcoal);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background-color: var(--color-charcoal);
+            color: var(--color-white);
+            border-color: var(--color-charcoal);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: var(--spacing-sm);
+        }
+
+        .gallery-item {
+            position: relative;
+            aspect-ratio: 4/3;
+            overflow: hidden;
+            cursor: pointer;
+            background-color: var(--color-soft-grey);
+        }
+
+        .gallery-item.hidden {
+            display: none;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(37, 43, 40, 0.8), transparent);
+            opacity: 0;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: var(--spacing-md);
+            color: var(--color-white);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay h4 {
+            color: var(--color-white);
+            font-size: 1.2rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .gallery-overlay span {
+            font-size: 0.85rem;
+            color: var(--color-soft-grey);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* --- Insurance --- */
+        .insurance {
+            background-color: var(--color-charcoal);
+            color: var(--color-white);
+            text-align: center;
+        }
+
+        .insurance h2 {
+            color: var(--color-white);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .insurance p {
+            max-width: 700px;
+            margin: 0 auto var(--spacing-md);
+            color: var(--color-soft-grey);
+            font-size: 1.1rem;
+        }
+
+        .insurance-features {
+            display: flex;
+            justify-content: center;
+            gap: var(--spacing-lg);
+            margin: var(--spacing-lg) 0;
+            flex-wrap: wrap;
+        }
+
+        .insurance-feature {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--spacing-xs);
+            max-width: 250px;
+        }
+
+        .insurance-feature-icon {
+            width: 48px;
+            height: 48px;
+            border: 1px solid var(--color-sage);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-sage);
+            font-size: 1.2rem;
+        }
+
+        .insurance-feature h4 {
+            color: var(--color-white);
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        .insurance-feature p {
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        /* --- Team --- */
+        .team {
+            background-color: var(--color-white);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-lg);
+        }
+
+        .team-member {
+            text-align: center;
+        }
+
+        .team-photo {
+            width: 100%;
+            aspect-ratio: 1;
+            background-color: var(--color-soft-grey);
+            margin-bottom: var(--spacing-sm);
+            overflow: hidden;
+            border-radius: 2px;
+        }
+
+        .team-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(20%);
+            transition: var(--transition);
+        }
+
+        .team-member:hover .team-photo img {
+            filter: grayscale(0%);
+        }
+
+        .team-member h4 {
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .team-member p {
+            font-size: 0.9rem;
+            color: var(--color-timber);
+            font-weight: 500;
+        }
+
+        /* --- Process --- */
+        .process {
+            background-color: var(--color-off-white);
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-lg);
+        }
+
+        .process-step {
+            position: relative;
+            padding: var(--spacing-md);
+            background-color: var(--color-white);
+            border-left: 3px solid var(--color-sage);
+        }
+
+        .step-number {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            color: var(--color-soft-grey);
+            line-height: 1;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .process-step h4 {
+            font-family: var(--font-body);
+            font-weight: 600;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .process-step p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        /* --- Contact --- */
+        .contact {
+            background-color: var(--color-white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: var(--spacing-lg);
+        }
+
+        .contact-info h3 {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .contact-detail {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .contact-detail h4 {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--color-timber);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-detail p, .contact-detail a {
+            font-size: 1.1rem;
+            color: var(--color-charcoal);
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-detail a:hover {
+            color: var(--color-timber);
+        }
+
+        .contact-note {
+            margin-top: var(--spacing-md);
+            padding: var(--spacing-sm);
+            background-color: var(--color-off-white);
+            border-left: 3px solid var(--color-timber);
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .contact-form {
+            background-color: var(--color-off-white);
+            padding: var(--spacing-md);
+            border-radius: 2px;
+        }
+
+        .form-group {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: var(--color-charcoal);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid var(--color-soft-grey);
+            background-color: var(--color-white);
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--color-sage);
+            box-shadow: 0 0 0 3px rgba(124, 137, 121, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-sm);
+        }
+
+        .error-message {
+            color: var(--color-error);
+            font-size: 0.8rem;
+            margin-top: 0.25rem;
+            display: none;
+        }
+
+        .form-group.error input,
+        .form-group.error select,
+        .form-group.error textarea {
+            border-color: var(--color-error);
+        }
+
+        .form-group.error .error-message {
+            display: block;
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            margin: var(--spacing-sm) 0;
+        }
+
+        .checkbox-group input {
+            width: auto;
+            margin-top: 0.25rem;
+        }
+
+        .checkbox-group label {
+            font-size: 0.85rem;
+            font-weight: 400;
+            color: #555;
+            margin: 0;
+        }
+
+        .form-status {
+            margin-top: var(--spacing-sm);
+            padding: var(--spacing-sm);
+            border-radius: 2px;
+            font-size: 0.9rem;
+            display: none;
+        }
+
+        .form-status.success {
+            display: block;
+            background-color: rgba(74, 124, 89, 0.1);
+            color: var(--color-success);
+            border: 1px solid var(--color-success);
+        }
+
+        .form-status.info {
+            display: block;
+            background-color: rgba(154, 121, 92, 0.1);
+            color: var(--color-timber);
+            border: 1px solid var(--color-timber);
+        }
+
+        /* --- Footer --- */
+        .footer {
+            background-color: var(--color-charcoal);
+            color: var(--color-soft-grey);
+            padding: var(--spacing-lg) 0 var(--spacing-md);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .footer-brand .logo-text {
+            color: var(--color-white);
+            margin-bottom: var(--spacing-sm);
+            display: block;
+        }
+
+        .footer-brand p {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            max-width: 300px;
+        }
+
+        .footer h4 {
+            color: var(--color-white);
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            font-size: 0.9rem;
+            color: var(--color-soft-grey);
+        }
+
+        .footer-links a:hover {
+            color: var(--color-white);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: var(--spacing-md);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: var(--spacing-sm);
+            font-size: 0.85rem;
+        }
+
+        .back-to-top {
+            background: none;
+            border: 1px solid var(--color-sage);
+            color: var(--color-sage);
+            padding: 0.5rem 1rem;
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--color-sage);
+            color: var(--color-white);
+        }
+
+        /* --- Modals --- */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(37, 43, 40, 0.9);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            padding: var(--spacing-md);
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            background-color: var(--color-white);
+            max-width: 600px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            border-radius: 2px;
+            position: relative;
+            transform: translateY(20px);
+            transition: var(--transition);
+        }
+
+        .modal-overlay.active .modal-content {
+            transform: translateY(0);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--color-charcoal);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .modal-close:hover {
+            background-color: var(--color-soft-grey);
+            border-radius: 50%;
+        }
+
+        .modal-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .modal-body {
+            padding: var(--spacing-md);
+        }
+
+        .modal-body h3 {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .modal-body p {
+            color: #555;
+            margin-bottom: var(--spacing-md);
+            line-height: 1.7;
+        }
+
+        /* Lightbox specific */
+        .lightbox-img {
+            max-width: 90vw;
+            max-height: 85vh;
+            object-fit: contain;
+            background-color: var(--color-charcoal);
+        }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            color: white;
+            font-size: 2rem;
+            width: 50px;
+            height: 50px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .lightbox-nav:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .lightbox-prev { left: 20px; }
+        .lightbox-next { right: 20px; }
+
+        .lightbox-caption {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            text-align: center;
+            background: rgba(0,0,0,0.5);
+            padding: 0.5rem 1rem;
+            border-radius: 2px;
+        }
+
+        /* --- Reveal Animation --- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 992px) {
+            .intro-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .intro-image::after {
+                display: none;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: flex;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 100%;
+                height: 100vh;
+                background-color: var(--color-charcoal);
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: var(--spacing-md);
+                transition: var(--transition);
+            }
+
+            .nav-menu.active {
+                right: 0;
+            }
+
+            .nav-link {
+                color: var(--color-white);
+                font-size: 1.2rem;
+            }
+
+            .header.scrolled .nav-link {
+                color: var(--color-white);
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-md);
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .intro-highlights {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">BYGGLAGET</span>
+                <span class="logo-sub">ÖREBRO</span>
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#hero" class="nav-link active">Hem</a></li>
+                    <li><a href="#tjanster" class="nav-link">Tjänster</a></li>
+                    <li><a href="#om-oss" class="nav-link">Om oss</a></li>
+                    <li><a href="#referenser" class="nav-link">Referenser</a></li>
+                    <li><a href="#forsakring" class="nav-link">Försäkringsarbeten</a></li>
+                    <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+                    <li><a href="#kontakt" class="btn btn-primary nav-cta">Begär offert</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Öppna meny" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-content reveal">
+                    <div class="hero-eyebrow">Bygg och renovering i Örebro · Sedan 2009</div>
+                    <h1>Ditt byggprojekt.<br>Vårt engagemang.</h1>
+                    <p>Från genomtänkta renoveringar till nya uteplatser – vi hjälper dig att förverkliga dina byggidéer med personligt engagemang och omsorg om detaljerna.</p>
+                    <div class="hero-buttons">
+                        <a href="#kontakt" class="btn btn-primary">Berätta om ditt projekt</a>
+                        <a href="#tjanster" class="btn btn-secondary">Utforska våra tjänster</a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scrolla</span>
+                <span>↓</span>
+            </div>
+        </section>
+
+        <!-- Company Introduction -->
+        <section class="section-padding" id="om-oss">
+            <div class="container">
+                <div class="intro-grid">
+                    <div class="intro-image reveal">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Detaljbild av renoverat trägolv och ljus interiör" loading="lazy">
+                    </div>
+                    <div class="intro-content reveal">
+                        <h2>Ett bygglag som bryr sig om helheten.</h2>
+                        <p>Sedan starten 2009 har Bygglaget Örebro AB arbetat med renoveringar, mindre byggprojekt och försäkringsrelaterade arbeten i Örebro med omnejd. Vi är ett serviceinriktat team som sätter personlig kontakt och hantverksmässig kvalitet i första rummet.</p>
+                        <p>Vi tror på att ett lyckat projekt byggs på tydlighet, flexibilitet och en genuin omsorg om detaljerna. Oavsett om det gäller ett nytt kök, ett badrum i behov av lyft eller en skadad fasad, tar vi ansvar för hela processen.</p>
+                        
+                        <ul class="intro-highlights">
+                            <li>Personlig kundkontakt</li>
+                            <li>Bred renoveringserfarenhet</li>
+                            <li>Omsorg om detaljer</li>
+                            <li>Flexibilitet och lyhördhet</li>
+                        </ul>
+
+                        <a href="#team" class="link-arrow">Läs mer om oss →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section-padding services" id="tjanster">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Det här hjälper vi dig med.</h2>
+                    <p>Vi erbjuder ett brett spektrum av bygg- och renoveringstjänster anpassade efter ditt hem och dina förutsättningar.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card reveal" data-service="renovering">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80" alt="Renoveringsarbete i hemmiljö" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Renoveringar</h3>
+                            <p>Vi hjälper dig att utveckla och förnya dina befintliga utrymmen med genomtänkta renoveringslösningar.</p>
+                            <span class="service-link">Läs mer →</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal" data-service="kok">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80" alt="Modernt renoverat kök" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Kök</h3>
+                            <p>Skapa ett kök som fungerar i vardagen och känns rätt i ditt hem. Vi hjälper till med köksrelaterade bygg- och renoveringsarbeten.</p>
+                            <span class="service-link">Läs mer →</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal" data-service="badrum">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=600&q=80" alt="Renoverat badrum med moderna detaljer" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Badrum</h3>
+                            <p>Vi hjälper dig med badrumsrenoveringar där funktion, material och detaljer får samspela.</p>
+                            <span class="service-link">Läs mer →</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal" data-service="golv">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=600&q=80" alt="Nylagt trägolv i ljus miljö" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Trägolv</h3>
+                            <p>Ge rummet en ny känsla med trägolv och genomarbetade golvlösningar som håller över tid.</p>
+                            <span class="service-link">Läs mer →</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal" data-service="tak">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=600&q=80" alt="Takarbete och takrenovering" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Ytter- och innertak</h3>
+                            <p>Vi utför arbeten med yttertak och innertak som en del av företagets bygg- och renoveringsuppdrag.</p>
+                            <span class="service-link">Läs mer →</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal" data-service="fönster">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1503708928676-1cb796a0891e?auto=format&fit=crop&w=600&q=80" alt="Nya fönster och dörrar i fasad" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Dörrar och fönster</h3>
+                            <p>Förnya hemmets uttryck och funktion med arbeten kring dörrar och fönster för bättre isolering och ljusinsläpp.</p>
+                            <span class="service-link">Läs mer →</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal" data-service="altan">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1591825729269-caeb344f6df2?auto=format&fit=crop&w=600&q=80" alt="Träaltan och utemiljö" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Altaner och uteplatser</h3>
+                            <p>Skapa en mer användbar utemiljö med altaner och uteplatser anpassade efter fastigheten och ditt behov.</p>
+                            <span class="service-link">Läs mer →</span>
+                        </div>
+                    </div>
+
+                    <div class="service-card reveal" data-service="forsakring">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1504307651254-35680f356ede?auto=format&fit=crop&w=600&q=80" alt="Professionellt bygg- och reparationsarbete" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Försäkringsarbeten</h3>
+                            <p>Vi arbetar även med försäkringsrelaterade bygg- och reparationsarbeten med fokus på trygghet och tydlighet.</p>
+                            <span class="service-link">Läs mer →</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects -->
+        <section class="section-padding projects" id="referenser">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Arbeten som talar för sig själva.</h2>
+                    <p>En samling av våra genomförda projekt. Bilderna är representativa för den kvalitet och de typer av uppdrag vi utför.</p>
+                </div>
+
+                <div class="filter-buttons reveal">
+                    <button class="filter-btn active" data-filter="all">Alla</button>
+                    <button class="filter-btn" data-filter="kok">Kök</button>
+                    <button class="filter-btn" data-filter="badrum">Badrum</button>
+                    <button class="filter-btn" data-filter="renovering">Renovering</button>
+                    <button class="filter-btn" data-filter="altan">Altaner</button>
+                    <button class="filter-btn" data-filter="golv">Golv och interiör</button>
+                    <button class="filter-btn" data-filter="exterior">Exteriöra arbeten</button>
+                </div>
+
+                <div class="gallery-grid reveal" id="galleryGrid">
+                    <!-- Gallery items populated/managed by JS, but hardcoded for SEO/no-js fallback -->
+                    <div class="gallery-item" data-category="kok" data-title="Modernt kök i Örebro" data-src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80" alt="Modernt kök" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Modernt kök</h4>
+                            <span>Kök</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="badrum" data-title="Badrumsrenovering" data-src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=600&q=80" alt="Badrumsrenovering" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Badrumsrenovering</h4>
+                            <span>Badrum</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="renovering" data-title="Invändig renovering" data-src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80" alt="Invändig renovering" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Invändig renovering</h4>
+                            <span>Renovering</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="altan" data-title="Nybyggd altan" data-src="https://images.unsplash.com/photo-1591825729269-caeb344f6df2?auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1591825729269-caeb344f6df2?auto=format&fit=crop&w=600&q=80" alt="Nybyggd altan" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Nybyggd altan</h4>
+                            <span>Altaner</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="golv" data-title="Trägolv och interiör" data-src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=600&q=80" alt="Trägolv" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Trägolv och interiör</h4>
+                            <span>Golv och interiör</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="exterior" data-title="Fasad och takarbete" data-src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=1200&q=80">
+                        <img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=600&q=80" alt="Fasad och tak" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Fasad och takarbete</h4>
+                            <span>Exteriöra arbeten</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Insurance Work -->
+        <section class="section-padding insurance" id="forsakring">
+            <div class="container reveal">
+                <h2>Trygg hjälp när något oväntat händer.</h2>
+                <p>Vi har sedan våra tidiga år arbetat med försäkringsrelaterade bygg- och reparationsarbeten. Vi vet att en skada i hemmet är påfrestande, och vi strävar efter att göra processen så smidig och tydlig som möjligt.</p>
+                
+                <div class="insurance-features">
+                    <div class="insurance-feature">
+                        <div class="insurance-feature-icon">✓</div>
+                        <h4>Personlig kommunikation</h4>
+                        <p>Vi håller dig uppdaterad genom hela ärendet.</p>
+                    </div>
+                    <div class="insurance-feature">
+                        <div class="insurance-feature-icon">✓</div>
+                        <h4>Tydlig behovsanalys</h4>
+                        <p>Vi kartlägger skadan och repareringsbehovet noggrant.</p>
+                    </div>
+                    <div class="insurance-feature">
+                        <div class="insurance-feature-icon">✓</div>
+                        <h4>Kvalitetsutförande</h4>
+                        <p>Vi återställer ditt hem till samma eller bättre skick.</p>
+                    </div>
+                </div>
+
+                <a href="#kontakt" class="btn btn-primary">Kontakta oss om ditt ärende</a>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="section-padding team" id="team">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Personerna bakom Bygglaget.</h2>
+                    <p>Vi värdesätter personlig kundkontakt och ett serviceinriktat arbetssätt. Här är teamet som står redo att hjälpa dig.</p>
+                </div>
+
+                <div class="team-grid reveal">
+                    <div class="team-member">
+                        <div class="team-photo">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Patrik" loading="lazy">
+                        </div>
+                        <h4>Patrik</h4>
+                        <p>Arbetsledare / Ägare</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80" alt="Håkan" loading="lazy">
+                        </div>
+                        <h4>Håkan</h4>
+                        <p>Arbetsledare / Ägare</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Kristoffer" loading="lazy">
+                        </div>
+                        <h4>Kristoffer</h4>
+                        <p>Snickare</p>
+                    </div>
+                    <div class="team-member">
+                        <div class="team-photo">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80" alt="Leif" loading="lazy">
+                        </div>
+                        <h4>Leif</h4>
+                        <p>Snickare</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="section-padding process" id="process">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Från första samtalet till färdigt resultat.</h2>
+                </div>
+
+                <div class="process-steps reveal">
+                    <div class="process-step">
+                        <div class="step-number">01</div>
+                        <h4>Berätta om ditt projekt</h4>
+                        <p>Kontakta oss och beskriv vad du vill bygga, renovera eller förändra.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">02</div>
+                        <h4>Vi går igenom behoven</h4>
+                        <p>Vi pratar igenom projektets omfattning och vad som behöver göras på plats.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">03</div>
+                        <h4>Planering och genomförande</h4>
+                        <p>Arbetet planeras utifrån projektets förutsättningar och genomförs med omsorg.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">04</div>
+                        <h4>Uppföljning och avslut</h4>
+                        <p>Vi går igenom arbetet tillsammans och säkerställer att nästa steg är tydligt.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section-padding contact" id="kontakt">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <h2>Har du ett projekt på gång?</h2>
+                        <p style="margin-bottom: 2rem; color: #555;">Berätta vad du behöver hjälp med så tar vi nästa steg tillsammans.</p>
+
+                        <div class="contact-detail">
+                            <h4>E-post</h4>
+                            <a href="mailto:kontoret@bygglagetorebro.se">kontoret@bygglagetorebro.se</a>
+                        </div>
+
+                        <div class="contact-detail">
+                            <h4>Telefon</h4>
+                            <a href="tel:0703160780">Patrik: 070-316 07 80</a>
+                            <a href="tel:0703160782">Håkan: 070-316 07 82</a>
+                            <a href="tel:0703160784">Kristoffer: 070-316 07 84</a>
+                            <a href="tel:0703160783">Leif: 070-316 07 83</a>
+                        </div>
+
+                        <div class="contact-detail">
+                            <h4>Adress</h4>
+                            <p>Johandalsvägen 8, 702 31 Örebro, Sverige</p>
+                        </div>
+
+                        <div class="contact-note">
+                            <strong>Observera:</strong> Vänligen bekräfta adress och e-post med företaget innan lansering, då tredje parts kataloger ibland listar avvikande uppgifter.
+                        </div>
+                    </div>
+
+                    <div class="contact-form reveal">
+                        <h3 style="margin-bottom: 1.5rem;">Begär offert</h3>
+                        <form id="quoteForm" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Namn *</label>
+                                    <input type="text" id="name" name="name" required>
+                                    <span class="error-message">Vänligen ange ditt namn.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Telefonnummer *</label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="070-123 45 67">
+                                    <span class="error-message">Vänligen ange ett giltigt telefonnummer.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">E-post *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message">Vänligen ange en giltig e-postadress.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="projectType">Typ av projekt *</label>
+                                <select id="projectType" name="projectType" required>
+                                    <option value="">Välj en kategori...</option>
+                                    <option value="Renovering">Renovering</option>
+                                    <option value="Kök">Kök</option>
+                                    <option value="Badrum">Badrum</option>
+                                    <option value="Trägolv">Trägolv</option>
+                                    <option value="Tak">Ytter- och innertak</option>
+                                    <option value="Dörrar och fönster">Dörrar och fönster</option>
+                                    <option value="Altan och uteplats">Altan och uteplats</option>
+                                    <option value="Försäkringsarbete">Försäkringsarbete</option>
+                                    <option value="Annat">Annat</option>
+                                </select>
+                                <span class="error-message">Vänligen välj en typ av projekt.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Beskriv ditt projekt *</label>
+                                <textarea id="message" name="message" required placeholder="Beskriv kort vad du vill ha hjälp med..."></textarea>
+                                <span class="error-message">Vänligen beskriv ditt projekt.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactMethod">Föredragen kontaktmetod</label>
+                                <select id="contactMethod" name="contactMethod">
+                                    <option value="Telefon">Telefon</option>
+                                    <option value="E-post">E-post</option>
+                                </select>
+                            </div>
+
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="consent" name="consent" required>
+                                <label for="consent">Jag godkänner att Bygglaget Örebro AB behandlar mina uppgifter för att besvara denna förfrågan. *</label>
+                            </div>
+                            <span class="error-message" id="consentError" style="display: none; margin-bottom: 1rem;">Du måste godkänna behandlingen av dina uppgifter.</span>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Skicka förfrågan</button>
+
+                            <div id="formStatus" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-text">BYGGLAGET ÖREBRO AB</span>
+                    <p>Ditt byggprojekt. Vårt engagemang. Vi hjälper dig med renovering och byggprojekt i Örebro med personligt engagemang och omsorg om detaljerna sedan 2009.</p>
+                </div>
+                
+                <div>
+                    <h4>Navigering</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Hem</a></li>
+                        <li><a href="#tjanster">Tjänster</a></li>
+                        <li><a href="#om-oss">Om oss</a></li>
+                        <li><a href="#referenser">Referenser</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Tjänster</h4>
+                    <ul class="footer-links">
+                        <li><a href="#tjanster">Renoveringar</a></li>
+                        <li><a href="#tjanster">Kök & Badrum</a></li>
+                        <li><a href="#tjanster">Trägolv & Tak</a></li>
+                        <li><a href="#forsakring">Försäkringsarbeten</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Kontakt</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:kontoret@bygglagetorebro.se">kontoret@bygglagetorebro.se</a></li>
+                        <li><a href="tel:0703160780">070-316 07 80 (Patrik)</a></li>
+                        <li>Johandalsvägen 8<br>702 31 Örebro</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="copyrightYear"></span> Bygglaget Örebro AB. Alla rättigheter förbehållna.</p>
+                <button class="back-to-top" id="backToTop" aria-label="Tillbaka till toppen">
+                    Till toppen ↑
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Service Modal -->
+    <div class="modal-overlay" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <button class="modal-close" id="closeServiceModal" aria-label="Stäng">&times;</button>
+            <img src="" alt="" class="modal-image" id="modalImage">
+            <div class="modal-body">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+                <a href="#kontakt" class="btn btn-primary" onclick="closeModal('serviceModal')">Kontakta oss om detta</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="modal-overlay" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Bildgalleri">
+        <button class="modal-close" id="closeLightbox" aria-label="Stäng galleri" style="color: white; z-index: 2001;">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Föregående bild">‹</button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Nästa bild">›</button>
+        <img src="" alt="" class="lightbox-img" id="lightboxImage">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <script>
+        // --- Data & Configuration ---
+        const serviceData = {
+            renovering: {
+                title: "Renoveringar",
+                description: "Vi hjälper dig att utveckla och förnya dina befintliga utrymmen med genomtänkta renoveringslösningar. Oavsett om det gäller enstaka rum eller hela bostaden tar vi ansvar för planering, materialval och genomförande med fokus på hållbarhet och kvalitet.",
+                image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80"
+            },
+            kok: {
+                title: "Kök",
+                description: "Skapa ett kök som fungerar i vardagen och känns rätt i ditt hem. Vi hjälper till med köksrelaterade bygg- och renoveringsarbeten, från rivning och el/dragningar till montering och färdigställande.",
+                image: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80"
+            },
+            badrum: {
+                title: "Badrum",
+                description: "Vi hjälper dig med badrumsrenoveringar där funktion, material och detaljer får samspela. Vi arbetar enligt branschregler och säkerställer att tätskikt och installationer utförs korrekt.",
+                image: "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=80"
+            },
+            golv: {
+                title: "Trägolv",
+                description: "Ge rummet en ny känsla med trägolv och genomarbetade golvlösningar. Vi lägger, slipar och behandlar golv för att skapa en varm och hållbar grund i ditt hem.",
+                image: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=800&q=80"
+            },
+            tak: {
+                title: "Ytter- och innertak",
+                description: "Vi utför arbeten med yttertak och innertak som en del av företagets bygg- och renoveringsuppdrag. Detta inkluderar lagningar, byten och isolering för bättre inomhusklimat.",
+                image: "https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=800&q=80"
+            },
+            fönster: {
+                title: "Dörrar och fönster",
+                description: "Förnya hemmets uttryck och funktion med arbeten kring dörrar och fönster. Vi hjälper till med byte och installation för att förbättra isolering, säkerhet och ljusinsläpp.",
+                image: "https://images.unsplash.com/photo-1503708928676-1cb796a0891e?auto=format&fit=crop&w=800&q=80"
+            },
+            altan: {
+                title: "Altaner och uteplatser",
+                description: "Skapa en mer användbar utemiljö med altaner och uteplatser anpassade efter fastigheten. Vi bygger hållbara utomhuslösningar som tål det svenska klimatet.",
+                image: "https://images.unsplash.com/photo-1591825729269-caeb344f6df2?auto=format&fit=crop&w=800&q=80"
+            },
+            forsakring: {
+                title: "Försäkringsarbeten",
+                description: "Vi arbetar med försäkringsrelaterade bygg- och reparationsarbeten. Vi dokumenterar skador, kommunicerar tydligt och återställer ditt hem med samma kvalitet som vid en vanlig renovering.",
+                image: "https://images.unsplash.com/photo-1504307651254-35680f356ede?auto=format&fit=crop&w=800&q=80"
+            }
+        };
+
+        // --- DOM Elements ---
+        const header = document.getElementById('header');
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const sections = document.querySelectorAll('section[id]');
+        const serviceCards = document.querySelectorAll('.service-card');
+        const serviceModal = document.getElementById('serviceModal');
+        const closeServiceModal = document.getElementById('closeServiceModal');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const lightboxModal = document.getElementById('lightboxModal');
+        const closeLightbox = document.getElementById('closeLightbox');
+        const lightboxPrev = document.getElementById('lightboxPrev');
+        const lightboxNext = document.getElementById('lightboxNext');
+        const lightboxImage = document.getElementById('lightboxImage');
+        const lightboxCaption = document.getElementById('lightboxCaption');
+        const quoteForm = document.getElementById('quoteForm');
+        const formStatus = document.getElementById('formStatus');
+        const backToTop = document.getElementById('backToTop');
+
+        // --- Header Scroll Effect ---
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+
+            // Back to top button visibility
+            if (window.scrollY > 500) {
+                backToTop.style.opacity = '1';
+                backToTop.style.pointerEvents = 'auto';
+            } else {
+                backToTop.style.opacity = '0';
+                backToTop.style.pointerEvents = 'none';
+            }
+        });
+
+        // Initialize back to top state
+        backToTop.style.opacity = '0';
+        backToTop.style.pointerEvents = 'none';
+        backToTop.style.transition = 'opacity 0.3s ease';
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // --- Mobile Menu ---
+        hamburger.addEventListener('click', () => {
+            const isExpanded = hamburger.getAttribute('aria-expanded') === 'true';
+            hamburger.setAttribute('aria-expanded', !isExpanded);
+            navMenu.classList.toggle('active');
+            document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.setAttribute('aria-expanded', 'false');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // --- Active Navigation on Scroll ---
+        const observerOptions = {
+            root: null,
+            rootMargin: '-20% 0px -80% 0px',
+            threshold: 0
+        };
+
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${id}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(section => sectionObserver.observe(section));
+
+        // --- Reveal Animations ---
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // --- Service Modals ---
+        serviceCards.forEach(card => {
+            card.addEventListener('click', () => {
+                const serviceKey = card.getAttribute('data-service');
+                const data = serviceData[serviceKey];
+                if (data) {
+                    document.getElementById('modalTitle').textContent = data.title;
+                    document.getElementById('modalDescription').textContent = data.description;
+                    document.getElementById('modalImage').src = data.image;
+                    document.getElementById('modalImage').alt = data.title;
+                    serviceModal.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                    closeServiceModal.focus();
+                }
+            });
+        });
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        closeServiceModal.addEventListener('click', () => closeModal('serviceModal'));
+        serviceModal.addEventListener('click', (e) => {
+            if (e.target === serviceModal) closeModal('serviceModal');
+        });
+
+        // --- Gallery Filtering ---
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                const filter = btn.getAttribute('data-filter');
+                
+                galleryItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // --- Lightbox ---
+        let currentImageIndex = 0;
+        let visibleImages = [];
+
+        function updateVisibleImages() {
+            visibleImages = Array.from(galleryItems).filter(item => !item.classList.contains('hidden'));
+        }
+
+        function openLightbox(index) {
+            updateVisibleImages();
+            currentImageIndex = index;
+            const item = visibleImages[currentImageIndex];
+            lightboxImage.src = item.getAttribute('data-src');
+            lightboxImage.alt = item.getAttribute('data-title');
+            lightboxCaption.textContent = item.getAttribute('data-title');
+            lightboxModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            closeLightbox.focus();
+        }
+
+        function closeLightboxFunc() {
+            lightboxModal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function showNextImage() {
+            currentImageIndex = (currentImageIndex + 1) % visibleImages.length;
+            openLightbox(currentImageIndex);
+        }
+
+        function showPrevImage() {
+            currentImageIndex = (currentImageIndex - 1 + visibleImages.length) % visibleImages.length;
+            openLightbox(currentImageIndex);
+        }
+
+        galleryItems.forEach((item, index) => {
+            item.addEventListener('click', () => {
+                updateVisibleImages();
+                const visibleIndex = visibleImages.indexOf(item);
+                openLightbox(visibleIndex);
+            });
+        });
+
+        closeLightbox.addEventListener('click', closeLightboxFunc);
+        lightboxModal.addEventListener('click', (e) => {
+            if (e.target === lightboxModal) closeLightboxFunc();
+        });
+        lightboxNext.addEventListener('click', (e) => { e.stopPropagation(); showNextImage(); });
+        lightboxPrev.addEventListener('click', (e) => { e.stopPropagation(); showPrevImage(); });
+
+        // Keyboard navigation for lightbox
+        document.addEventListener('keydown', (e) => {
+            if (!lightboxModal.classList.contains('active')) return;
+            if (e.key === 'Escape') closeLightboxFunc();
+            if (e.key === 'ArrowRight') showNextImage();
+            if (e.key === 'ArrowLeft') showPrevImage();
+        });
+
+        // --- Form Validation ---
+        quoteForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            let isValid = true;
+
+            // Reset errors
+            document.querySelectorAll('.form-group').forEach(group => group.classList.remove('error'));
+            document.getElementById('consentError').style.display = 'none';
+            formStatus.className = 'form-status';
+            formStatus.style.display = 'none';
+
+            // Name
+            const name = document.getElementById('name');
+            if (name.value.trim() === '') {
+                name.parentElement.classList.add('error');
+                isValid = false;
+            }
+
+            // Email
+            const email = document.getElementById('email');
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email.value.trim())) {
+                email.parentElement.classList.add('error');
+                isValid = false;
+            }
+
+            // Phone (Swedish/International basic check)
+            const phone = document.getElementById('phone');
+            const phoneRegex = /^[\+]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}$/;
+            if (!phoneRegex.test(phone.value.trim())) {
+                phone.parentElement.classList.add('error');
+                isValid = false;
+            }
+
+            // Project Type
+            const projectType = document.getElementById('projectType');
+            if (projectType.value === '') {
+                projectType.parentElement.classList.add('error');
+                isValid = false;
+            }
+
+            // Message
+            const message = document.getElementById('message');
+            if (message.value.trim() === '') {
+                message.parentElement.classList.add('error');
+                isValid = false;
+            }
+
+            // Consent
+            const consent = document.getElementById('consent');
+            if (!consent.checked) {
+                document.getElementById('consentError').style.display = 'block';
+                isValid = false;
+            }
+
+            if (isValid) {
+                // Honest submission handling for static HTML
+                formStatus.textContent = 'Tack för din förfrågan. Detta är en statisk demoversion av webbplatsen. För att skicka ditt meddelande, vänligen använd e-post eller telefon nedan, eller koppla formuläret till en backend-tjänst (t.ex. Formspree eller eget API).';
+                formStatus.className = 'form-status info';
+                formStatus.style.display = 'block';
+                
+                // Optional: Create a mailto link as fallback
+                const subject = encodeURIComponent(`Förfrågan: ${projectType.value} - ${name.value}`);
+                const body = encodeURIComponent(`Namn: ${name.value}\nTelefon: ${phone.value}\nE-post: ${email.value}\nProjekttyp: ${projectType.value}\nKontaktmetod: ${document.getElementById('contactMethod').value}\n\nMeddelande:\n${message.value}`);
+                
+                const mailtoBtn = document.createElement('a');
+                mailtoBtn.href = `mailto:kontoret@bygglagetorebro.se?subject=${subject}&body=${body}`;
+                mailtoBtn.className = 'btn btn-outline';
+                mailtoBtn.style.marginTop = '1rem';
+                mailtoBtn.style.width = '100%';
+                mailtoBtn.textContent = 'Öppna e-postklient med dessa uppgifter';
+                
+                if (!formStatus.querySelector('a')) {
+                    formStatus.appendChild(mailtoBtn);
+                }
+                
+                quoteForm.reset();
+            }
+        });
+
+        // --- Dynamic Copyright Year ---
+        document.getElementById('copyrightYear').textContent = new Date().getFullYear();
+
+        // --- Escape key for service modal ---
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && serviceModal.classList.contains('active')) {
+                closeModal('serviceModal');
+            }
+        });
+    </script>
+</body>
+</html>
