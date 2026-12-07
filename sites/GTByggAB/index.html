@@ -1,0 +1,2129 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GT Bygg AB | Byggföretag i Degerfors och Karlskoga</title>
+    <meta name="description" content="GT Bygg AB har erbjudit byggkompetens sedan 1977. Vi arbetar med nybyggnation, renovering, tak, markarbeten, badrum och byggentreprenad i Degerfors och Karlskogaområdet.">
+    <link rel="canonical" href="https://gtbygg.se/">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="GT Bygg AB | Byggföretag i Degerfors och Karlskoga">
+    <meta property="og:description" content="Byggkompetens sedan 1977. Från mark till tak. Vi bygger för framtiden.">
+    <meta property="og:url" content="https://gtbygg.se/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1504307651254-35680f356f0e?auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "GeneralContractor",
+      "name": "GT Bygg AB",
+      "image": "https://images.unsplash.com/photo-1504307651254-35680f356f0e?auto=format&fit=crop&w=800",
+      "url": "https://gtbygg.se/",
+      "telephone": "+46586727235",
+      "email": "rikard@gtbygg.se",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gjuterigatan 1",
+        "addressLocality": "Degerfors",
+        "postalCode": "693 35",
+        "addressCountry": "SE"
+      },
+      "foundingDate": "1977",
+      "areaServed": ["Degerfors", "Karlskoga"]
+    }
+    </script>
+
+    <style>
+        :root {
+            --color-forest-green: #243B32;
+            --color-charcoal: #222825;
+            --color-off-white: #F4F3ED;
+            --color-steel-grey: #7E8985;
+            --color-concrete-grey: #D9DDD8;
+            --color-muted-olive: #A0A58B;
+            --color-white: #FFFFFF;
+            
+            --font-heading: 'DM Serif Display', serif;
+            --font-body: 'Inter', sans-serif;
+            
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 4rem;
+            --spacing-xl: 8rem;
+            
+            --transition-base: 0.3s ease;
+            --shadow-sm: 0 2px 8px rgba(34, 40, 37, 0.08);
+            --shadow-md: 0 8px 24px rgba(34, 40, 37, 0.12);
+        }
+
+        /* Reset & Base */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--color-charcoal);
+            background-color: var(--color-off-white);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 400;
+            line-height: 1.2;
+            color: var(--color-forest-green);
+        }
+
+        h1 { font-size: clamp(2.5rem, 5vw, 4rem); }
+        h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: var(--spacing-md); }
+        h3 { font-size: clamp(1.25rem, 2vw, 1.5rem); }
+
+        p { margin-bottom: var(--spacing-sm); color: var(--color-charcoal); }
+        a { color: inherit; text-decoration: none; transition: color var(--transition-base); }
+        img { max-width: 100%; height: auto; display: block; }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+
+        .section-padding {
+            padding: var(--spacing-xl) 0;
+        }
+
+        .text-center { text-align: center; }
+        .text-muted { color: var(--color-steel-grey); }
+        .uppercase { text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.85rem; font-weight: 600; }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.875rem 1.75rem;
+            font-family: var(--font-body);
+            font-weight: 500;
+            font-size: 0.95rem;
+            border-radius: 2px;
+            cursor: pointer;
+            transition: all var(--transition-base);
+            border: 1px solid transparent;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background-color: var(--color-forest-green);
+            color: var(--color-white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-charcoal);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            border-color: var(--color-forest-green);
+            color: var(--color-forest-green);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--color-forest-green);
+            color: var(--color-white);
+        }
+
+        .btn-light {
+            background-color: var(--color-white);
+            color: var(--color-forest-green);
+        }
+
+        .btn-light:hover {
+            background-color: var(--color-concrete-grey);
+        }
+
+        /* Focus states */
+        :focus-visible {
+            outline: 2px solid var(--color-muted-olive);
+            outline-offset: 2px;
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: background-color var(--transition-base), box-shadow var(--transition-base);
+            padding: var(--spacing-sm) 0;
+        }
+
+        .header.scrolled {
+            background-color: var(--color-charcoal);
+            box-shadow: var(--shadow-md);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            flex-direction: column;
+            color: var(--color-white);
+        }
+
+        .logo-main {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            letter-spacing: 0.05em;
+            line-height: 1;
+        }
+
+        .logo-sub {
+            font-size: 0.65rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            opacity: 0.8;
+            margin-top: 2px;
+        }
+
+        .nav-desktop {
+            display: none;
+        }
+
+        .nav-desktop ul {
+            display: flex;
+            list-style: none;
+            gap: var(--spacing-md);
+        }
+
+        .nav-desktop a {
+            color: var(--color-white);
+            font-size: 0.9rem;
+            font-weight: 500;
+            position: relative;
+        }
+
+        .nav-desktop a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: var(--color-muted-olive);
+            transition: width var(--transition-base);
+        }
+
+        .nav-desktop a:hover::after,
+        .nav-desktop a.active::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: block;
+            background: none;
+            border: none;
+            color: var(--color-white);
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .mobile-nav {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 80%;
+            max-width: 320px;
+            height: 100vh;
+            background-color: var(--color-charcoal);
+            z-index: 1001;
+            padding: var(--spacing-lg) var(--spacing-md);
+            transition: right var(--transition-base);
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-md);
+        }
+
+        .mobile-nav.open {
+            right: 0;
+        }
+
+        .mobile-nav-close {
+            align-self: flex-end;
+            background: none;
+            border: none;
+            color: var(--color-white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        .mobile-nav a {
+            color: var(--color-white);
+            font-size: 1.25rem;
+            font-family: var(--font-heading);
+        }
+
+        .nav-overlay {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0,0,0,0.5);
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity var(--transition-base);
+        }
+
+        .nav-overlay.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        @media (min-width: 992px) {
+            .nav-desktop { display: block; }
+            .mobile-menu-btn { display: none; }
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(to right, rgba(34, 40, 37, 0.9), rgba(34, 40, 37, 0.4)), 
+                        url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            color: var(--color-off-white);
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero-eyebrow {
+            color: var(--color-muted-olive);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .hero h1 {
+            color: var(--color-white);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .hero p {
+            color: var(--color-concrete-grey);
+            font-size: 1.1rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .experience-marker {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            padding: var(--spacing-sm) var(--spacing-md);
+            background-color: rgba(255,255,255,0.1);
+            border-left: 3px solid var(--color-muted-olive);
+            backdrop-filter: blur(4px);
+        }
+
+        /* Company Intro */
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        @media (min-width: 992px) {
+            .intro-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .intro-image {
+            position: relative;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .intro-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .intro-marker {
+            position: absolute;
+            bottom: var(--spacing-md);
+            left: var(--spacing-md);
+            background-color: var(--color-forest-green);
+            color: var(--color-white);
+            padding: var(--spacing-sm) var(--spacing-md);
+            font-weight: 600;
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+        }
+
+        @media (min-width: 768px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(12, 1fr);
+            }
+            .service-card:nth-child(1) { grid-column: span 7; }
+            .service-card:nth-child(2) { grid-column: span 5; }
+            .service-card:nth-child(3) { grid-column: span 5; }
+            .service-card:nth-child(4) { grid-column: span 7; }
+            .service-card:nth-child(5) { grid-column: span 6; }
+            .service-card:nth-child(6) { grid-column: span 6; }
+            .service-card:nth-child(7) { grid-column: span 4; }
+            .service-card:nth-child(8) { grid-column: span 4; }
+            .service-card:nth-child(9) { grid-column: span 4; }
+            .service-card:nth-child(10) { grid-column: span 12; }
+        }
+
+        .service-card {
+            background-color: var(--color-white);
+            border: 1px solid var(--color-concrete-grey);
+            border-radius: 2px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform var(--transition-base), box-shadow var(--transition-base);
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .service-image {
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .service-card:hover .service-image img {
+            transform: scale(1.05);
+        }
+
+        .service-content {
+            padding: var(--spacing-md);
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-content h3 {
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .service-content p {
+            font-size: 0.95rem;
+            color: var(--color-steel-grey);
+            margin-bottom: var(--spacing-md);
+            flex-grow: 1;
+        }
+
+        .service-note {
+            font-size: 0.8rem;
+            color: var(--color-muted-olive);
+            font-style: italic;
+            margin-top: var(--spacing-xs);
+        }
+
+        /* Capabilities */
+        .capabilities {
+            background-color: var(--color-charcoal);
+            color: var(--color-off-white);
+        }
+
+        .capabilities h2 {
+            color: var(--color-white);
+        }
+
+        .capabilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-lg);
+        }
+
+        .capability-item {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--spacing-sm);
+        }
+
+        .capability-icon {
+            color: var(--color-muted-olive);
+            font-size: 1.5rem;
+            margin-top: 4px;
+        }
+
+        /* Portfolio */
+        .portfolio-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--spacing-xs);
+            justify-content: center;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .filter-btn {
+            background: none;
+            border: 1px solid var(--color-concrete-grey);
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            transition: all var(--transition-base);
+            color: var(--color-steel-grey);
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            background-color: var(--color-forest-green);
+            color: var(--color-white);
+            border-color: var(--color-forest-green);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: var(--spacing-sm);
+        }
+
+        .portfolio-item {
+            position: relative;
+            aspect-ratio: 4/3;
+            overflow: hidden;
+            cursor: pointer;
+            border-radius: 2px;
+        }
+
+        .portfolio-item.featured {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        @media (max-width: 768px) {
+            .portfolio-item.featured {
+                grid-column: span 1;
+                grid-row: span 1;
+            }
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(36, 59, 50, 0.9), transparent);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: var(--spacing-md);
+            opacity: 0;
+            transition: opacity var(--transition-base);
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+
+        .portfolio-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .portfolio-overlay h4 {
+            color: var(--color-white);
+            margin-bottom: 0.25rem;
+        }
+
+        .portfolio-overlay span {
+            color: var(--color-concrete-grey);
+            font-size: 0.85rem;
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(34, 40, 37, 0.95);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity var(--transition-base);
+        }
+
+        .lightbox.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 90vw;
+            max-height: 90vh;
+        }
+
+        .lightbox-img {
+            max-width: 100%;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 2px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            background: none;
+            border: none;
+            color: var(--color-white);
+            font-size: 2rem;
+            cursor: pointer;
+        }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255,255,255,0.1);
+            border: none;
+            color: var(--color-white);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: background var(--transition-base);
+        }
+
+        .lightbox-nav:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        .lightbox-prev { left: -70px; }
+        .lightbox-next { right: -70px; }
+
+        @media (max-width: 768px) {
+            .lightbox-prev { left: 10px; }
+            .lightbox-next { right: 10px; }
+        }
+
+        /* Quality & Environment */
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .pillar-card {
+            background-color: var(--color-white);
+            padding: var(--spacing-md);
+            border-top: 3px solid var(--color-muted-olive);
+            border-radius: 2px;
+        }
+
+        .pillar-card h3 {
+            margin-bottom: var(--spacing-sm);
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+        }
+
+        .fr2000-box {
+            background-color: var(--color-concrete-grey);
+            padding: var(--spacing-md);
+            border-radius: 2px;
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+            align-items: center;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            .fr2000-box {
+                flex-direction: row;
+                text-align: left;
+            }
+        }
+
+        .fr2000-badge {
+            background-color: var(--color-forest-green);
+            color: var(--color-white);
+            padding: var(--spacing-sm) var(--spacing-md);
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        /* Kontrollansvarig */
+        .kontroll-section {
+            background-color: var(--color-forest-green);
+            color: var(--color-off-white);
+        }
+
+        .kontroll-section h2, .kontroll-section h3 {
+            color: var(--color-white);
+        }
+
+        .kontroll-section p {
+            color: var(--color-concrete-grey);
+        }
+
+        /* Customer Segments */
+        .segments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-md);
+        }
+
+        .segment-card {
+            position: relative;
+            height: 400px;
+            border-radius: 2px;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+        }
+
+        .segment-card img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .segment-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .segment-content {
+            position: relative;
+            z-index: 2;
+            background: linear-gradient(to top, rgba(34, 40, 37, 0.95), transparent);
+            width: 100%;
+            padding: var(--spacing-md);
+            color: var(--color-white);
+        }
+
+        .segment-content h3 {
+            color: var(--color-white);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .segment-content p {
+            color: var(--color-concrete-grey);
+            font-size: 0.95rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        /* Why GT Bygg */
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-md);
+        }
+
+        .why-item {
+            padding: var(--spacing-md);
+            border-left: 2px solid var(--color-muted-olive);
+        }
+
+        .why-item h4 {
+            font-family: var(--font-body);
+            font-weight: 600;
+            margin-bottom: var(--spacing-xs);
+            color: var(--color-charcoal);
+        }
+
+        /* FAQ */
+        .accordion {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .accordion-item {
+            border-bottom: 1px solid var(--color-concrete-grey);
+        }
+
+        .accordion-header {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: var(--spacing-md) 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            color: var(--color-forest-green);
+            text-align: left;
+        }
+
+        .accordion-icon {
+            transition: transform var(--transition-base);
+        }
+
+        .accordion-header[aria-expanded="true"] .accordion-icon {
+            transform: rotate(45deg);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .accordion-content p {
+            padding-bottom: var(--spacing-md);
+            color: var(--color-steel-grey);
+        }
+
+        /* Contact */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+        }
+
+        @media (min-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr 1.5fr;
+            }
+        }
+
+        .contact-info-block {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .contact-info-block h4 {
+            font-family: var(--font-body);
+            font-weight: 600;
+            margin-bottom: var(--spacing-xs);
+            color: var(--color-forest-green);
+        }
+
+        .contact-info-block a {
+            color: var(--color-steel-grey);
+            border-bottom: 1px solid transparent;
+        }
+
+        .contact-info-block a:hover {
+            border-bottom-color: var(--color-muted-olive);
+        }
+
+        .form-group {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--color-concrete-grey);
+            background-color: var(--color-white);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            border-radius: 2px;
+            transition: border-color var(--transition-base), box-shadow var(--transition-base);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--color-forest-green);
+            box-shadow: 0 0 0 3px rgba(36, 59, 50, 0.1);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+        }
+
+        @media (min-width: 768px) {
+            .form-row {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--spacing-xs);
+        }
+
+        .checkbox-group input {
+            width: auto;
+            margin-top: 4px;
+        }
+
+        .error-message {
+            color: #c0392b;
+            font-size: 0.85rem;
+            margin-top: 0.25rem;
+            display: none;
+        }
+
+        .form-group.error input,
+        .form-group.error select,
+        .form-group.error textarea {
+            border-color: #c0392b;
+        }
+
+        .form-group.error .error-message {
+            display: block;
+        }
+
+        .form-status {
+            margin-top: var(--spacing-md);
+            padding: var(--spacing-sm);
+            border-radius: 2px;
+            display: none;
+        }
+
+        .form-status.success {
+            display: block;
+            background-color: rgba(36, 59, 50, 0.1);
+            color: var(--color-forest-green);
+            border: 1px solid var(--color-forest-green);
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--color-forest-green);
+            color: var(--color-off-white);
+            padding: var(--spacing-xl) 0 var(--spacing-md);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .footer h4 {
+            color: var(--color-white);
+            font-family: var(--font-body);
+            font-weight: 600;
+            margin-bottom: var(--spacing-md);
+            font-size: 1rem;
+        }
+
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer li {
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .footer a {
+            color: var(--color-concrete-grey);
+            font-size: 0.9rem;
+        }
+
+        .footer a:hover {
+            color: var(--color-white);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: var(--spacing-md);
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+            align-items: center;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--color-steel-grey);
+        }
+
+        @media (min-width: 768px) {
+            .footer-bottom {
+                flex-direction: row;
+                justify-content: space-between;
+                text-align: left;
+            }
+        }
+
+        /* Back to top */
+        .back-to-top {
+            position: fixed;
+            bottom: var(--spacing-md);
+            right: var(--spacing-md);
+            width: 48px;
+            height: 48px;
+            background-color: var(--color-forest-green);
+            color: var(--color-white);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: all var(--transition-base);
+            z-index: 900;
+            box-shadow: var(--shadow-md);
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--color-charcoal);
+            transform: translateY(-4px);
+        }
+
+        /* Animations */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in-up.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Skip link */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--color-forest-green);
+            color: white;
+            padding: 8px;
+            z-index: 10000;
+            transition: top 0.3s;
+        }
+        .skip-link:focus {
+            top: 0;
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Hoppa till huvudinnehåll</a>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo" aria-label="GT Bygg AB - Till startsidan">
+                <span class="logo-main">GT BYGG</span>
+                <span class="logo-sub">Degerfors · Sedan 1977</span>
+            </a>
+            
+            <nav class="nav-desktop" aria-label="Huvudnavigering">
+                <ul>
+                    <li><a href="#om-oss">Om oss</a></li>
+                    <li><a href="#tjanster">Tjänster</a></li>
+                    <li><a href="#referenser">Referenser</a></li>
+                    <li><a href="#kvalitet-miljo">Kvalitet & miljö</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                    <li><a href="#kontakt" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Begär offert</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-menu-btn" aria-label="Öppna meny" aria-expanded="false" aria-controls="mobile-nav">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="nav-overlay" id="nav-overlay"></div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobilnavigering">
+        <button class="mobile-nav-close" aria-label="Stäng meny">
+            <i class="fas fa-times"></i>
+        </button>
+        <a href="#om-oss" class="mobile-nav-link">Om oss</a>
+        <a href="#tjanster" class="mobile-nav-link">Tjänster</a>
+        <a href="#referenser" class="mobile-nav-link">Referenser</a>
+        <a href="#kvalitet-miljo" class="mobile-nav-link">Kvalitet & miljö</a>
+        <a href="#kontakt" class="mobile-nav-link">Kontakt</a>
+        <a href="#kontakt" class="btn btn-primary mobile-nav-link">Begär offert</a>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-content fade-in-up">
+                    <p class="uppercase hero-eyebrow">Byggentreprenör i Degerfors · Grundat 1977</p>
+                    <h1>Från mark till tak. Vi bygger för framtiden.</h1>
+                    <p>GT Bygg erbjuder bred byggkompetens för privatpersoner, företag och offentliga verksamheter. Från markarbeten och grundläggning till renovering och färdiga byggprojekt.</p>
+                    <div class="hero-actions">
+                        <a href="#kontakt" class="btn btn-primary">Begär offert</a>
+                        <a href="#tjanster" class="btn btn-light">Upptäck våra tjänster</a>
+                    </div>
+                    <div class="experience-marker">
+                        <i class="fas fa-award"></i>
+                        <span>Byggkompetens sedan 1977</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Intro -->
+        <section class="section-padding" id="om-oss">
+            <div class="container">
+                <div class="intro-grid">
+                    <div class="intro-image fade-in-up">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356f0e?auto=format&fit=crop&w=800&q=80" alt="Professionellt byggarbete på en arbetsplats" loading="lazy">
+                        <div class="intro-marker">Sedan 1977</div>
+                    </div>
+                    <div class="fade-in-up">
+                        <p class="uppercase text-muted">Om oss</p>
+                        <h2>Erfarenhet som märks i varje byggprojekt.</h2>
+                        <p>Sedan 1977 har GT Bygg varit en del av byggprojekten i och omkring Degerfors. Genom åren har vi utvecklat ett brett kunnande inom byggnation och byggservice. Vår ambition är att leverera arbete med kvalitet och omtanke – både för kunden och för omgivningen.</p>
+                        <p>Vi kombinerar traditionellt hantverkskunnande med moderna metoder för att säkerställa att varje projekt genomförs effektivt och enligt högsta standard. Vår långa erfarenhet ger oss förmågan att hantera allt från mindre renoveringar till komplexa nybyggnationer.</p>
+                        <a href="#kontakt" class="btn btn-secondary" style="margin-top: var(--spacing-sm);">Kontakta oss för att höra mer</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="section-padding" style="background-color: var(--color-white);" id="tjanster">
+            <div class="container">
+                <div class="text-center fade-in-up" style="max-width: 700px; margin: 0 auto var(--spacing-lg);">
+                    <p class="uppercase text-muted">Våra tjänster</p>
+                    <h2>Komplett byggkompetens. Genom hela projektet.</h2>
+                    <p>Vi arbetar med byggprojekt av olika storlekar och kan hjälpa dig från markarbeten och grundläggning till färdiga byggnationer.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <article class="service-card fade-in-up">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1590644365607-1c5a0e1c5c0f?auto=format&fit=crop&w=600&q=80" alt="Nybyggnation" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Nybyggnation och byggentreprenad</h3>
+                            <p>Vi hjälper till med nybyggnation och byggprojekt från grunden. Oavsett om projektet gäller en ny byggnad eller en större byggentreprenad arbetar vi utifrån projektets förutsättningar.</p>
+                            <a href="#kontakt" class="btn btn-secondary" style="align-self: flex-start; padding: 0.5rem 1rem; font-size: 0.85rem;">Diskutera projekt</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 2 -->
+                    <article class="service-card fade-in-up">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=600&q=80" alt="Ombyggnation" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Ombyggnation och renovering</h3>
+                            <p>Vi utför renoveringar och ombyggnationer för bostäder, fastigheter och andra byggnader. Vi hjälper dig att utveckla befintliga miljöer och skapa nya funktionella lösningar.</p>
+                            <a href="#kontakt" class="btn btn-secondary" style="align-self: flex-start; padding: 0.5rem 1rem; font-size: 0.85rem;">Diskutera projekt</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 3 -->
+                    <article class="service-card fade-in-up">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=600&q=80" alt="Takbyte" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Takbyte och takarbeten</h3>
+                            <p>Vi hjälper till med takbyte och olika typer av takarbeten. Företagets kompetens omfattar bland annat tak med betongpannor, tegelpannor och plåttak.</p>
+                            <a href="#kontakt" class="btn btn-secondary" style="align-self: flex-start; padding: 0.5rem 1rem; font-size: 0.85rem;">Diskutera projekt</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 4 -->
+                    <article class="service-card fade-in-up">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=600&q=80" alt="Markarbeten" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Markarbeten och grundläggning</h3>
+                            <p>Från förberedande markarbeten till grundläggning och andra arbeten som behövs inför ett byggprojekt. Vi säkerställer stabil grund för ditt bygge.</p>
+                            <a href="#kontakt" class="btn btn-secondary" style="align-self: flex-start; padding: 0.5rem 1rem; font-size: 0.85rem;">Diskutera projekt</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 5 -->
+                    <article class="service-card fade-in-up">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1599709739502-3c1a329dc37b?auto=format&fit=crop&w=600&q=80" alt="Dränering" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Dränering och utvändiga arbeten</h3>
+                            <p>Vi hjälper till med dränering och andra arbeten runt fastigheten för att skapa goda förutsättningar för byggnadens funktion och hållbarhet.</p>
+                            <a href="#kontakt" class="btn btn-secondary" style="align-self: flex-start; padding: 0.5rem 1rem; font-size: 0.85rem;">Diskutera projekt</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 6 -->
+                    <article class="service-card fade-in-up">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=80" alt="Badrumsrenovering" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Badrumsrenovering och plattsättning</h3>
+                            <p>Vi utför arbeten inom badrumsrenovering och plattsättning med fokus på noggrant utförande och genomtänkta materialval.</p>
+                            <p class="service-note"><!-- BEKRÄFTA AKTUELL AUKTORISATION HOS BYGGKERAMIKRÅDET INNAN PUBLICERING --> (Företaget innehar auktorisation från Byggkeramikrådet – verifiera status innan publicering.)</p>
+                            <a href="#kontakt" class="btn btn-secondary" style="align-self: flex-start; padding: 0.5rem 1rem; font-size: 0.85rem;">Diskutera projekt</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 7 -->
+                    <article class="service-card fade-in-up">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80" alt="Köksrenovering" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Köksrenovering</h3>
+                            <p>Vi hjälper dig med köksrelaterade bygg- och renoveringsarbeten, från förändringar av befintliga utrymmen till nya kökslösningar.</p>
+                            <a href="#kontakt" class="btn btn-secondary" style="align-self: flex-start; padding: 0.5rem 1rem; font-size: 0.85rem;">Diskutera projekt</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 8 -->
+                    <article class="service-card fade-in-up">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?auto=format&fit=crop&w=600&q=80" alt="Snickeri" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Snickeri och fönsterbyten</h3>
+                            <p>Vi utför snickeriarbeten och hjälper till med fönsterbyten och andra byggrelaterade förbättringar med hög precision.</p>
+                            <a href="#kontakt" class="btn btn-secondary" style="align-self: flex-start; padding: 0.5rem 1rem; font-size: 0.85rem;">Diskutera projekt</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 9 -->
+                    <article class="service-card fade-in-up">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=600&q=80" alt="Plåtslageri" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Plåtslageri</h3>
+                            <p>GT Bygg har kompetens inom plåtarbeten, inklusive plåttak och tillhörande byggdetaljer för långsiktigt skydd.</p>
+                            <a href="#kontakt" class="btn btn-secondary" style="align-self: flex-start; padding: 0.5rem 1rem; font-size: 0.85rem;">Diskutera projekt</a>
+                        </div>
+                    </article>
+
+                    <!-- Service 10 -->
+                    <article class="service-card fade-in-up">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80" alt="Sanering" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <h3>Sanering och fastighetsservice</h3>
+                            <p>Vi erbjuder även arbeten inom sanering och fastighetsrelaterad service för att hålla dina byggnader i toppskick.</p>
+                            <a href="#kontakt" class="btn btn-secondary" style="align-self: flex-start; padding: 0.5rem 1rem; font-size: 0.85rem;">Diskutera projekt</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Capabilities -->
+        <section class="section-padding capabilities" id="kompetens">
+            <div class="container">
+                <div class="fade-in-up">
+                    <p class="uppercase" style="color: var(--color-muted-olive);">Vår organisation</p>
+                    <h2>Ett bygglag med flera kompetenser.</h2>
+                    <p style="color: var(--color-concrete-grey); max-width: 700px;">GT Bygg samlar bred kompetens under ett och samma tak. Genom att ha erfaren personal inom flera specialiserade områden kan vi samordna projektet effektivt, minska ledtider och säkerställa kvalitet i varje led.</p>
+                </div>
+                
+                <div class="capabilities-grid fade-in-up">
+                    <div class="capability-item">
+                        <i class="fas fa-hammer capability-icon"></i>
+                        <div>
+                            <h4 style="color: var(--color-white); margin-bottom: 0.25rem;">Snickeri</h4>
+                            <p style="color: var(--color-steel-grey); font-size: 0.9rem;">Precision och hantverksmässig kvalitet i alla träarbeten.</p>
+                        </div>
+                    </div>
+                    <div class="capability-item">
+                        <i class="fas fa-layer-group capability-icon"></i>
+                        <div>
+                            <h4 style="color: var(--color-white); margin-bottom: 0.25rem;">Plåtslageri</h4>
+                            <p style="color: var(--color-steel-grey); font-size: 0.9rem;">Kompetens inom plåttak och detaljer för långsiktigt skydd.</p>
+                        </div>
+                    </div>
+                    <div class="capability-item">
+                        <i class="fas fa-truck-monster capability-icon"></i>
+                        <div>
+                            <h4 style="color: var(--color-white); margin-bottom: 0.25rem;">Markarbeten</h4>
+                            <p style="color: var(--color-steel-grey); font-size: 0.9rem;">Förberedelse och grundläggning för stabila resultat.</p>
+                        </div>
+                    </div>
+                    <div class="capability-item">
+                        <i class="fas fa-tractor capability-icon"></i>
+                        <div>
+                            <h4 style="color: var(--color-white); margin-bottom: 0.25rem;">Grävmaskinsarbeten</h4>
+                            <p style="color: var(--color-steel-grey); font-size: 0.9rem;">Effektiva jord- och schaktarbeten med rätt utrustning.</p>
+                        </div>
+                    </div>
+                    <div class="capability-item">
+                        <i class="fas fa-th capability-icon"></i>
+                        <div>
+                            <h4 style="color: var(--color-white); margin-bottom: 0.25rem;">Plattsättning</h4>
+                            <p style="color: var(--color-steel-grey); font-size: 0.9rem;">Noggranna våtrums- och golvinstallationer.</p>
+                        </div>
+                    </div>
+                    <div class="capability-item">
+                        <i class="fas fa-building capability-icon"></i>
+                        <div>
+                            <h4 style="color: var(--color-white); margin-bottom: 0.25rem;">Byggentreprenad</h4>
+                            <p style="color: var(--color-steel-grey); font-size: 0.9rem;">Helhetsansvar och projektledning genom hela processen.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio -->
+        <section class="section-padding" id="referenser">
+            <div class="container">
+                <div class="text-center fade-in-up" style="max-width: 700px; margin: 0 auto var(--spacing-md);">
+                    <p class="uppercase text-muted">Referenser</p>
+                    <h2>Byggprojekt med kvalitet i varje detalj.</h2>
+                </div>
+
+                <div class="portfolio-filters fade-in-up">
+                    <button class="filter-btn active" data-filter="all">Alla</button>
+                    <button class="filter-btn" data-filter="nybyggnation">Nybyggnation</button>
+                    <button class="filter-btn" data-filter="renovering">Renovering</button>
+                    <button class="filter-btn" data-filter="tak">Tak</button>
+                    <button class="filter-btn" data-filter="mark">Markarbeten</button>
+                    <button class="filter-btn" data-filter="badrum">Badrum</button>
+                </div>
+
+                <div class="portfolio-grid fade-in-up">
+                    <!-- Placeholder images representing project types -->
+                    <div class="portfolio-item featured" data-category="nybyggnation" data-index="0">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Nybyggnation projekt" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4>Nybyggnation</h4>
+                            <span>Privatbostad, Degerfors</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="renovering" data-index="1">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80" alt="Renovering projekt" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4>Renovering</h4>
+                            <span>Fasadrenovering, Karlskoga</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="tak" data-index="2">
+                        <img src="https://images.unsplash.com/photo-1628131376822-8355d4d4f2bb?auto=format&fit=crop&w=600&q=80" alt="Takbyte projekt" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4>Tak</h4>
+                            <span>Takbyte, Degerfors</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="mark" data-index="3">
+                        <img src="https://images.unsplash.com/photo-1590644365607-1c5a0e1c5c0f?auto=format&fit=crop&w=600&q=80" alt="Markarbeten projekt" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4>Markarbeten</h4>
+                            <span>Grundläggning, Karlskoga</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-item" data-category="badrum" data-index="4">
+                        <img src="https://images.unsplash.com/photo-1552321901-71131e0e2365?auto=format&fit=crop&w=600&q=80" alt="Badrumsrenovering projekt" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <h4>Badrum</h4>
+                            <span>Totalrenovering, Degerfors</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-center text-muted" style="margin-top: var(--spacing-md); font-size: 0.9rem;">* Bilder är representativa. Verkliga projektreferenser med kundgodkännande infogas här.</p>
+            </div>
+        </section>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Bildgalleri">
+            <div class="lightbox-content">
+                <button class="lightbox-close" aria-label="Stäng galleri"><i class="fas fa-times"></i></button>
+                <button class="lightbox-nav lightbox-prev" aria-label="Föregående bild"><i class="fas fa-chevron-left"></i></button>
+                <img src="" alt="" class="lightbox-img" id="lightbox-img">
+                <button class="lightbox-nav lightbox-next" aria-label="Nästa bild"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+
+        <!-- Quality & Environment -->
+        <section class="section-padding" style="background-color: var(--color-white);" id="kvalitet-miljo">
+            <div class="container">
+                <div class="text-center fade-in-up" style="max-width: 700px; margin: 0 auto var(--spacing-lg);">
+                    <p class="uppercase text-muted">Våra värderingar</p>
+                    <h2>Ansvar i varje led.</h2>
+                    <p>GT Byggs verksamhet vilar på tre grundpelare som genomsyrar allt vi gör, från planering till färdigt resultat.</p>
+                </div>
+
+                <div class="pillars-grid fade-in-up">
+                    <div class="pillar-card">
+                        <h3><i class="fas fa-check-circle" style="color: var(--color-muted-olive);"></i> Kvalitet</h3>
+                        <p>Vi arbetar med ett tydligt fokus på kvalitet i byggprocessen och i det färdiga resultatet. Noga utvalda material och erfaret hantverk ligger till grund för varje leverans.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <h3><i class="fas fa-leaf" style="color: var(--color-muted-olive);"></i> Miljö</h3>
+                        <p>Miljöhänsyn är en viktig del av ett ansvarsfullt byggarbete och hur vi planerar våra projekt. Vi strävar efter att minimera avfall och välja hållbara lösningar.</p>
+                    </div>
+                    <div class="pillar-card">
+                        <h3><i class="fas fa-users" style="color: var(--color-muted-olive);"></i> Arbetsmiljö och etik</h3>
+                        <p>Ett professionellt byggprojekt handlar också om hur arbetet genomförs, med respekt för människor och arbetsmiljö. En god arbetsmiljö är en förutsättning för säkerhet och kvalitet.</p>
+                    </div>
+                </div>
+
+                <div class="fr2000-box fade-in-up">
+                    <div class="fr2000-badge">FR2000</div>
+                    <div>
+                        <h4 style="margin-bottom: 0.5rem; font-family: var(--font-body);">Strukturerat kvalitets- och miljöarbete</h4>
+                        <p style="margin: 0; font-size: 0.95rem;">GT Byggs ledningssystem för kvalitet, miljö och arbetsmiljö (KMA) är uppbyggt utifrån FR2000. Detta säkerställer en strukturerad och ansvarsfull hantering av våra projekt. <br><em style="font-size: 0.85rem; color: var(--color-steel-grey);"><!-- VERIFIERA AKTUELL CERTIFIERINGSSTATUS INFÖR PUBLICERING -->(Certifieringsstatus och omfattning bör verifieras inför publicering.)</em></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontrollansvarig -->
+        <section class="section-padding kontroll-section" id="kontrollansvarig">
+            <div class="container">
+                <div class="intro-grid">
+                    <div class="fade-in-up">
+                        <p class="uppercase" style="color: var(--color-muted-olive);">Tjänst</p>
+                        <h2>Kontrollansvarig för ditt byggprojekt.</h2>
+                        <p>Rikard Eriksson är vår certifierade kontrollansvarig enligt Plan- och bygglagen (PBL). En kontrollansvarig är ett viktigt stöd för dig som byggherre och säkerställer att bygget följer gällande regler.</p>
+                        <ul style="list-style: none; margin: var(--spacing-md) 0; color: var(--color-concrete-grey);">
+                            <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--color-muted-olive); margin-right: 0.5rem;"></i> Stöttar byggherren genom hela byggprocessen</li>
+                            <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--color-muted-olive); margin-right: 0.5rem;"></i> Hjälper till med att upprätta kontrollplaner</li>
+                            <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--color-muted-olive); margin-right: 0.5rem;"></i> Deltar i relevanta tekniska samråd och besiktningar</li>
+                            <li><i class="fas fa-check" style="color: var(--color-muted-olive); margin-right: 0.5rem;"></i> Säkerställer att gällande byggregler följs</li>
+                        </ul>
+                        <a href="#kontakt" class="btn btn-light">Kontakta oss om kontrollansvar</a>
+                    </div>
+                    <div class="fade-in-up" style="display: flex; align-items: center; justify-content: center;">
+                        <div style="background-color: rgba(255,255,255,0.05); padding: var(--spacing-md); border-radius: 2px; border: 1px solid rgba(255,255,255,0.1); width: 100%; max-width: 400px;">
+                            <h3 style="color: var(--color-white); margin-bottom: var(--spacing-xs);">Rikard Eriksson</h3>
+                            <p style="color: var(--color-muted-olive); margin-bottom: var(--spacing-md);">Certifierad Kontrollansvarig</p>
+                            <p style="font-size: 0.9rem; color: var(--color-concrete-grey);">Med lång erfarenhet av byggprocessen och djup kunskap om Plan- och bygglagen, ser Rikard till att ditt projekt uppfyller alla krav på ett smidigt och korrekt sätt.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Segments -->
+        <section class="section-padding" id="kundsegment">
+            <div class="container">
+                <div class="text-center fade-in-up" style="max-width: 700px; margin: 0 auto var(--spacing-lg);">
+                    <p class="uppercase text-muted">Vem vi hjälper</p>
+                    <h2>Byggkompetens för olika behov.</h2>
+                </div>
+
+                <div class="segments-grid fade-in-up">
+                    <a href="#kontakt" class="segment-card" onclick="selectCustomerType('Privatperson')">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=600&q=80" alt="Privatpersoner" loading="lazy">
+                        <div class="segment-content">
+                            <h3>Privatpersoner</h3>
+                            <p>För dig som vill renovera, bygga till, byta tak eller förverkliga ett nytt byggprojekt.</p>
+                            <span class="btn btn-light" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Kontakta oss</span>
+                        </div>
+                    </a>
+                    <a href="#kontakt" class="segment-card" onclick="selectCustomerType('Företag')">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" alt="Företag och fastighetsägare" loading="lazy">
+                        <div class="segment-content">
+                            <h3>Företag och fastighetsägare</h3>
+                            <p>För verksamheter och fastighetsägare som behöver en pålitlig partner för byggnation, ombyggnad och underhåll.</p>
+                            <span class="btn btn-light" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Kontakta oss</span>
+                        </div>
+                    </a>
+                    <a href="#kontakt" class="segment-card" onclick="selectCustomerType('Offentlig')">
+                        <img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=600&q=80" alt="Offentlig verksamhet" loading="lazy">
+                        <div class="segment-content">
+                            <h3>Offentlig verksamhet</h3>
+                            <p>För kommuner och offentliga organisationer med behov av byggkompetens och genomförande av byggprojekt.</p>
+                            <span class="btn btn-light" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Kontakta oss</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why GT Bygg -->
+        <section class="section-padding" style="background-color: var(--color-white);">
+            <div class="container">
+                <div class="text-center fade-in-up" style="max-width: 700px; margin: 0 auto var(--spacing-lg);">
+                    <p class="uppercase text-muted">Våra styrkor</p>
+                    <h2>Därför väljer du GT Bygg.</h2>
+                </div>
+
+                <div class="why-grid fade-in-up">
+                    <div class="why-item">
+                        <h4>1. Erfarenhet sedan 1977</h4>
+                        <p class="text-muted">Lång och gedigen erfarenhet av byggprojekt i alla skalor.</p>
+                    </div>
+                    <div class="why-item">
+                        <h4>2. Bred kompetens</h4>
+                        <p class="text-muted">Flera byggrelaterade yrkesområden samlade under ett tak.</p>
+                    </div>
+                    <div class="why-item">
+                        <h4>3. Strukturerat arbetssätt</h4>
+                        <p class="text-muted">Tydligt fokus på kvalitet, miljö och en god arbetsmiljö.</p>
+                    </div>
+                    <div class="why-item">
+                        <h4>4. Olika typer av projekt</h4>
+                        <p class="text-muted">Från mindre renoveringar till större byggnationer.</p>
+                    </div>
+                    <div class="why-item">
+                        <h4>5. Lokal förankring</h4>
+                        <p class="text-muted">Baserat i Degerfors med verksamhet i närområdet och god lokalkännedom.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section-padding" id="faq">
+            <div class="container">
+                <div class="text-center fade-in-up" style="max-width: 700px; margin: 0 auto var(--spacing-lg);">
+                    <p class="uppercase text-muted">Support</p>
+                    <h2>Vanliga frågor om våra byggtjänster.</h2>
+                </div>
+
+                <div class="accordion fade-in-up">
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq1">
+                            Vilka områden arbetar GT Bygg i?
+                            <i class="fas fa-plus accordion-icon"></i>
+                        </button>
+                        <div class="accordion-content" id="faq1">
+                            <p>GT Bygg har sin bas i Degerfors och välkomnar förfrågningar om byggprojekt i Karlskogaområdet och närliggande områden. Kontakta oss för att diskutera ditt projekt.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq2">
+                            Vilka typer av byggprojekt utför ni?
+                            <i class="fas fa-plus accordion-icon"></i>
+                        </button>
+                        <div class="accordion-content" id="faq2">
+                            <p>Vi arbetar med olika typer av byggnation, renovering, takarbeten, markarbeten och andra byggrelaterade uppdrag.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq3">
+                            Kan ni hjälpa till med både små och stora projekt?
+                            <i class="fas fa-plus accordion-icon"></i>
+                        </button>
+                        <div class="accordion-content" id="faq3">
+                            <p>Ja, företaget arbetar med byggprojekt av varierande storlek, från mindre renoveringar till större projekt.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq4">
+                            Kan ni ta hand om flera delar av ett byggprojekt?
+                            <i class="fas fa-plus accordion-icon"></i>
+                        </button>
+                        <div class="accordion-content" id="faq4">
+                            <p>GT Bygg har kompetens inom flera byggrelaterade områden. Kontakta oss för att diskutera vilka delar vi kan hjälpa dig med.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq5">
+                            Vad innebär kontrollansvarig?
+                            <i class="fas fa-plus accordion-icon"></i>
+                        </button>
+                        <div class="accordion-content" id="faq5">
+                            <p>En kontrollansvarig hjälper byggherren att följa bygglagstiftningens krav och medverkar i kontrollprocessen. Kontakta oss för mer information om tjänsten.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="faq6">
+                            Hur begär jag en offert?
+                            <i class="fas fa-plus accordion-icon"></i>
+                        </button>
+                        <div class="accordion-content" id="faq6">
+                            <p>Kontakta oss via telefon eller e-post, eller skicka en projektförfrågan via formuläret på webbplatsen.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section-padding" style="background-color: var(--color-white);" id="kontakt">
+            <div class="container">
+                <div class="text-center fade-in-up" style="max-width: 700px; margin: 0 auto var(--spacing-lg);">
+                    <p class="uppercase text-muted">Kontakt</p>
+                    <h2>Har du ett byggprojekt på gång?</h2>
+                    <p>Berätta om dina planer så hjälper vi dig att hitta nästa steg. Kontakta GT Bygg för att diskutera ditt projekt och få en offert.</p>
+                </div>
+
+                <div class="contact-grid fade-in-up">
+                    <div>
+                        <div class="contact-info-block">
+                            <h4>GT Bygg AB</h4>
+                            <p>Gjuterigatan 1<br>693 35 Degerfors<br>Sverige</p>
+                            <a href="https://maps.google.com/?q=Gjuterigatan+1,+693+35+Degerfors" target="_blank" rel="noopener noreferrer" style="font-size: 0.9rem; color: var(--color-forest-green); text-decoration: underline;">Visa på karta <i class="fas fa-external-link-alt" style="font-size: 0.8em;"></i></a>
+                        </div>
+                        
+                        <div class="contact-info-block">
+                            <h4>Telefon</h4>
+                            <a href="tel:+46586727235">0586-72 72 35</a>
+                        </div>
+
+                        <div class="contact-info-block">
+                            <h4>E-post</h4>
+                            <a href="mailto:rikard@gtbygg.se">rikard@gtbygg.se</a>
+                        </div>
+
+                        <div class="contact-info-block">
+                            <h4>Webbplats</h4>
+                            <a href="https://gtbygg.se/" target="_blank" rel="noopener noreferrer">gtbygg.se</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <form id="quote-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="namn">Namn *</label>
+                                    <input type="text" id="namn" name="namn" required>
+                                    <span class="error-message">Vänligen ange ditt namn.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="foretag">Företag</label>
+                                    <input type="text" id="foretag" name="foretag">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="epost">E-post *</label>
+                                    <input type="email" id="epost" name="epost" required>
+                                    <span class="error-message">Vänligen ange en giltig e-postadress.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="telefon">Telefonnummer *</label>
+                                    <input type="tel" id="telefon" name="telefon" required>
+                                    <span class="error-message">Vänligen ange ett giltigt telefonnummer.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="kundtyp">Kundtyp *</label>
+                                    <select id="kundtyp" name="kundtyp" required>
+                                        <option value="">Välj kundtyp</option>
+                                        <option value="Privatperson">Privatperson</option>
+                                        <option value="Företag">Företag</option>
+                                        <option value="Fastighetsägare">Fastighetsägare</option>
+                                        <option value="Kommun / offentlig verksamhet">Kommun / offentlig verksamhet</option>
+                                        <option value="Annat">Annat</option>
+                                    </select>
+                                    <span class="error-message">Vänligen välj en kundtyp.</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="projekttyp">Typ av projekt *</label>
+                                    <select id="projekttyp" name="projekttyp" required>
+                                        <option value="">Välj projekttyp</option>
+                                        <option value="Nybyggnation">Nybyggnation</option>
+                                        <option value="Renovering">Renovering</option>
+                                        <option value="Ombyggnation">Ombyggnation</option>
+                                        <option value="Tak">Tak</option>
+                                        <option value="Markarbeten">Markarbeten</option>
+                                        <option value="Dränering">Dränering</option>
+                                        <option value="Badrum">Badrum</option>
+                                        <option value="Kök">Kök</option>
+                                        <option value="Snickeri">Snickeri</option>
+                                        <option value="Plåtarbeten">Plåtarbeten</option>
+                                        <option value="Sanering">Sanering</option>
+                                        <option value="Kontrollansvarig">Kontrollansvarig</option>
+                                        <option value="Annat">Annat</option>
+                                    </select>
+                                    <span class="error-message">Vänligen välj en projekttyp.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="plats">Projektets plats</label>
+                                <input type="text" id="plats" name="plats" placeholder="T.ex. Degerfors eller Karlskoga">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="beskrivning">Beskrivning av projektet *</label>
+                                <textarea id="beskrivning" name="beskrivning" rows="4" required></textarea>
+                                <span class="error-message">Vänligen beskriv ditt projekt kortfattat.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="kontaktmetod">Önskad kontaktmetod</label>
+                                <select id="kontaktmetod" name="kontaktmetod">
+                                    <option value="Telefon">Telefon</option>
+                                    <option value="E-post">E-post</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="samtycke" name="samtycke" required>
+                                    <label for="samtycke" style="margin: 0; font-weight: 400; font-size: 0.9rem;">Jag samtycker till att mina uppgifter behandlas för att hantera denna förfrågan. *</label>
+                                </div>
+                                <span class="error-message" style="margin-left: 1.5rem;">Du måste godkänna behandlingen av dina uppgifter.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Skicka offertförfrågan</button>
+                            
+                            <div id="form-status" class="form-status"></div>
+                            <p style="font-size: 0.8rem; color: var(--color-steel-grey); margin-top: var(--spacing-sm);">
+                                Observera: Eftersom detta är en statisk webbplats öppnas nu ditt e-postprogram med en förifylld förfrågan. För direkt hantering rekommenderas att konfigurera en backend-tjänst.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo" style="margin-bottom: var(--spacing-md);">
+                        <span class="logo-main">GT BYGG</span>
+                        <span class="logo-sub">Degerfors · Sedan 1977</span>
+                    </div>
+                    <p style="color: var(--color-concrete-grey); font-size: 0.9rem; margin-bottom: var(--spacing-md);">
+                        Erfaren byggpartner för privatpersoner, företag och offentlig verksamhet. Från mark till tak.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4>Navigering</h4>
+                    <ul>
+                        <li><a href="#om-oss">Om oss</a></li>
+                        <li><a href="#tjanster">Tjänster</a></li>
+                        <li><a href="#referenser">Referenser</a></li>
+                        <li><a href="#kvalitet-miljo">Kvalitet & miljö</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Tjänster</h4>
+                    <ul>
+                        <li><a href="#tjanster">Nybyggnation</a></li>
+                        <li><a href="#tjanster">Renovering</a></li>
+                        <li><a href="#tjanster">Takarbeten</a></li>
+                        <li><a href="#tjanster">Markarbeten</a></li>
+                        <li><a href="#tjanster">Kontrollansvarig</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Kontakt</h4>
+                    <ul>
+                        <li>Gjuterigatan 1</li>
+                        <li>693 35 Degerfors</li>
+                        <li style="margin-top: var(--spacing-sm);"><a href="tel:+46586727235">0586-72 72 35</a></li>
+                        <li><a href="mailto:rikard@gtbygg.se">rikard@gtbygg.se</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> GT Bygg AB. Alla rättigheter förbehållna.</p>
+                <p>Verksamhetsområde: Degerfors, Karlskoga och omnejd.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Tillbaka till toppen">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Current year
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // Sticky Header
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            // Mobile Menu
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const mobileNav = document.getElementById('mobile-nav');
+            const navOverlay = document.getElementById('nav-overlay');
+            const mobileNavClose = document.querySelector('.mobile-nav-close');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+            function toggleMenu() {
+                const isOpen = mobileNav.classList.contains('open');
+                mobileNav.classList.toggle('open');
+                navOverlay.classList.toggle('open');
+                mobileMenuBtn.setAttribute('aria-expanded', !isOpen);
+                document.body.style.overflow = isOpen ? '' : 'hidden';
+            }
+
+            mobileMenuBtn.addEventListener('click', toggleMenu);
+            mobileNavClose.addEventListener('click', toggleMenu);
+            navOverlay.addEventListener('click', toggleMenu);
+            mobileNavLinks.forEach(link => link.addEventListener('click', toggleMenu));
+
+            // Smooth Scroll & Active Nav
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-desktop a[href^="#"]');
+
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (scrollY >= (sectionTop - 150)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            // Scroll Animations
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-in-up').forEach(el => {
+                observer.observe(el);
+            });
+
+            // Portfolio Filter
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    
+                    const filter = btn.getAttribute('data-filter');
+                    
+                    portfolioItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                            setTimeout(() => { item.style.opacity = '1'; }, 50);
+                        } else {
+                            item.style.opacity = '0';
+                            setTimeout(() => { item.style.display = 'none'; }, 300);
+                        }
+                    });
+                });
+            });
+
+            // Lightbox
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxClose = document.querySelector('.lightbox-close');
+            const lightboxPrev = document.querySelector('.lightbox-prev');
+            const lightboxNext = document.querySelector('.lightbox-next');
+            let currentIndex = 0;
+            const images = Array.from(portfolioItems).map(item => ({
+                src: item.querySelector('img').src,
+                alt: item.querySelector('img').alt
+            }));
+
+            function openLightbox(index) {
+                currentIndex = index;
+                updateLightboxImage();
+                lightbox.classList.add('open');
+                lightbox.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+                lightboxClose.focus();
+            }
+
+            function closeLightbox() {
+                lightbox.classList.remove('open');
+                lightbox.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = '';
+            }
+
+            function updateLightboxImage() {
+                lightboxImg.src = images[currentIndex].src;
+                lightboxImg.alt = images[currentIndex].alt;
+            }
+
+            portfolioItems.forEach((item, index) => {
+                item.addEventListener('click', () => openLightbox(index));
+            });
+
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) closeLightbox();
+            });
+
+            lightboxPrev.addEventListener('click', (e) => {
+                e.stopPropagation();
+                currentIndex = (currentIndex - 1 + images.length) % images.length;
+                updateLightboxImage();
+            });
+
+            lightboxNext.addEventListener('click', (e) => {
+                e.stopPropagation();
+                currentIndex = (currentIndex + 1) % images.length;
+                updateLightboxImage();
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (!lightbox.classList.contains('open')) return;
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') lightboxPrev.click();
+                if (e.key === 'ArrowRight') lightboxNext.click();
+            });
+
+            // FAQ Accordion
+            const accordionHeaders = document.querySelectorAll('.accordion-header');
+            
+            accordionHeaders.forEach(header => {
+                header.addEventListener('click', () => {
+                    const expanded = header.getAttribute('aria-expanded') === 'true';
+                    const content = document.getElementById(header.getAttribute('aria-controls'));
+                    
+                    // Close all others
+                    accordionHeaders.forEach(h => {
+                        h.setAttribute('aria-expanded', 'false');
+                        document.getElementById(h.getAttribute('aria-controls')).style.maxHeight = null;
+                    });
+
+                    if (!expanded) {
+                        header.setAttribute('aria-expanded', 'true');
+                        content.style.maxHeight = content.scrollHeight + "px";
+                    }
+                });
+            });
+
+            // Form Validation & Mailto Fallback
+            const form = document.getElementById('quote-form');
+            const formStatus = document.getElementById('form-status');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                let isValid = true;
+
+                // Clear previous errors
+                form.querySelectorAll('.form-group').forEach(group => group.classList.remove('error'));
+
+                // Validate Namn
+                const namn = document.getElementById('namn');
+                if (!namn.value.trim()) {
+                    namn.parentElement.classList.add('error');
+                    isValid = false;
+                }
+
+                // Validate E-post
+                const epost = document.getElementById('epost');
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(epost.value.trim())) {
+                    epost.parentElement.classList.add('error');
+                    isValid = false;
+                }
+
+                // Validate Telefon
+                const telefon = document.getElementById('telefon');
+                const phoneRegex = /^[\+]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{2,4}$/;
+                if (!phoneRegex.test(telefon.value.trim())) {
+                    telefon.parentElement.classList.add('error');
+                    isValid = false;
+                }
+
+                // Validate Kundtyp
+                const kundtyp = document.getElementById('kundtyp');
+                if (!kundtyp.value) {
+                    kundtyp.parentElement.classList.add('error');
+                    isValid = false;
+                }
+
+                // Validate Projekttyp
+                const projekttyp = document.getElementById('projekttyp');
+                if (!projekttyp.value) {
+                    projekttyp.parentElement.classList.add('error');
+                    isValid = false;
+                }
+
+                // Validate Beskrivning
+                const beskrivning = document.getElementById('beskrivning');
+                if (!beskrivning.value.trim()) {
+                    beskrivning.parentElement.classList.add('error');
+                    isValid = false;
+                }
+
+                // Validate Samtycke
+                const samtycke = document.getElementById('samtycke');
+                if (!samtycke.checked) {
+                    samtycke.parentElement.parentElement.classList.add('error');
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    const foretag = document.getElementById('foretag').value || 'Ej angivet';
+                    const plats = document.getElementById('plats').value || 'Ej angivet';
+                    const kontaktmetod = document.getElementById('kontaktmetod').value;
+
+                    const subject = encodeURIComponent(`Offertförfrågan: ${projekttyp.value} från ${namn.value}`);
+                    const body = encodeURIComponent(
+                        `Namn: ${namn.value}\n` +
+                        `Företag: ${foretag}\n` +
+                        `E-post: ${epost.value}\n` +
+                        `Telefon: ${telefon.value}\n` +
+                        `Kundtyp: ${kundtyp.value}\n` +
+                        `Projekttyp: ${projekttyp.value}\n` +
+                        `Plats: ${plats}\n` +
+                        `Önskad kontaktmetod: ${kontaktmetod}\n\n` +
+                        `Beskrivning av projektet:\n${beskrivning.value}`
+                    );
+
+                    window.location.href = `mailto:rikard@gtbygg.se?subject=${subject}&body=${body}`;
+                    
+                    formStatus.textContent = 'Din webbläsare öppnar nu ditt e-postprogram med en förifylld förfrågan. Tack för att du kontaktar GT Bygg!';
+                    formStatus.className = 'form-status success';
+                    form.reset();
+                } else {
+                    formStatus.textContent = 'Vänligen fyll i alla obligatoriska fält korrekt.';
+                    formStatus.style.display = 'block';
+                    formStatus.style.color = '#c0392b';
+                    formStatus.style.backgroundColor = 'rgba(192, 57, 43, 0.1)';
+                    formStatus.style.border = '1px solid #c0392b';
+                }
+            });
+
+            // Back to top
+            const backToTopBtn = document.getElementById('back-to-top');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 500) {
+                    backToTopBtn.classList.add('visible');
+                } else {
+                    backToTopBtn.classList.remove('visible');
+                }
+            });
+
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        });
+
+        // Helper for customer segment links
+        function selectCustomerType(type) {
+            setTimeout(() => {
+                const select = document.getElementById('kundtyp');
+                if (select) {
+                    if (type === 'Privatperson') select.value = 'Privatperson';
+                    else if (type === 'Företag') select.value = 'Företag';
+                    else if (type === 'Offentlig') select.value = 'Kommun / offentlig verksamhet';
+                }
+            }, 500);
+        }
+    </script>
+</body>
+</html>
