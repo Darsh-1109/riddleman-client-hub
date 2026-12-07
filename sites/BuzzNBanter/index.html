@@ -1,0 +1,1739 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Buzz N Banter | Restaurant & Bar in Mahape, Navi Mumbai</title>
+<meta name="description" content="Buzz N Banter — a multi-cuisine restaurant and bar in Mahape, Navi Mumbai. Great food, cocktails, live experiences and memorable evenings at Rupa Solitaire." />
+<meta name="theme-color" content="#111110" />
+<link rel="canonical" href="https://buzznbanter.example/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="restaurant" />
+<meta property="og:title" content="Buzz N Banter | Restaurant & Bar, Mahape, Navi Mumbai" />
+<meta property="og:description" content="Good food. Great drinks. Better conversations. A premium dining and bar experience in Navi Mumbai." />
+<meta property="og:locale" content="en_IN" />
+<meta property="og:image" content="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1200&h=630&fit=crop" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Buzz N Banter | Restaurant & Bar, Mahape, Navi Mumbai" />
+<meta name="twitter:description" content="Good food. Great drinks. Better conversations." />
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1555396273-367a4eb4db5?w=1200&h=630&fit=crop" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+<!-- JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Buzz N Banter",
+  "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1200",
+  "servesCuisine": ["North Indian", "Chinese", "Italian", "Continental", "Seafood"],
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Building No. A-1, Ground Floor, Millennium Business Park, Sector 1, Mahape",
+    "addressLocality": "Navi Mumbai",
+    "addressRegion": "Maharashtra",
+    "postalCode": "400710",
+    "addressCountry": "IN"
+  },
+  "telephone": ["+917977471438", "+919702010304"],
+  "url": "https://buzznbanter.example/"
+}
+</script>
+
+<style>
+/* ========== RESET & BASE ========== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #090909;
+  color: #F4EFE6;
+  line-height: 1.6;
+  overflow-x: hidden;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+img { max-width: 100%; display: block; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+:root {
+  --black: #090909;
+  --charcoal: #111110;
+  --charcoal-2: #181714;
+  --amber: #D6A45C;
+  --gold: #B99155;
+  --ivory: #F4EFE6;
+  --grey: #A8A39B;
+  --border: rgba(244, 239, 230, 0.08);
+  --border-2: rgba(244, 239, 230, 0.14);
+}
+
+.display { font-family: 'Fraunces', 'Playfair Display', serif; font-weight: 300; font-optical-sizing: auto; letter-spacing: -0.02em; line-height: 1.02; }
+.display-italic { font-family: 'Fraunces', serif; font-style: italic; font-weight: 300; letter-spacing: -0.01em; }
+
+.container { width: 100%; max-width: 1320px; margin: 0 auto; padding: 0 28px; }
+
+/* ========== NAVIGATION ========== */
+.nav {
+  position: fixed; top: 0; left: 0; width: 100%; z-index: 100;
+  padding: 22px 0;
+  transition: background 0.4s ease, padding 0.4s ease, border-color 0.4s ease;
+  border-bottom: 1px solid transparent;
+}
+.nav.scrolled {
+  background: rgba(9, 9, 9, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  padding: 14px 0;
+  border-bottom-color: var(--border);
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; flex-direction: column; line-height: 1; }
+.brand-word {
+  font-family: 'Fraunces', serif;
+  font-weight: 400;
+  font-size: 22px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ivory);
+}
+.brand-word .amp { color: var(--amber); font-style: italic; font-weight: 300; }
+.brand-sub {
+  font-size: 9px;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-top: 4px;
+}
+.nav-links { display: flex; gap: 36px; align-items: center; }
+.nav-links a {
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ivory);
+  position: relative;
+  transition: color 0.3s;
+}
+.nav-links a::after {
+  content: ''; position: absolute; left: 0; bottom: -6px;
+  width: 0; height: 1px; background: var(--amber);
+  transition: width 0.4s ease;
+}
+.nav-links a:hover, .nav-links a.active { color: var(--amber); }
+.nav-links a.active::after, .nav-links a:hover::after { width: 100%; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 14px 26px;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+  border: 1px solid var(--amber);
+  background: transparent;
+  color: var(--ivory);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+.btn::before {
+  content: ''; position: absolute; inset: 0;
+  background: var(--amber); transform: translateY(100%);
+  transition: transform 0.4s ease;
+  z-index: -1;
+}
+.btn:hover { color: var(--black); }
+.btn:hover::before { transform: translateY(0); }
+.btn-solid { background: var(--amber); color: var(--black); }
+.btn-solid::before { background: var(--ivory); }
+.btn-solid:hover { color: var(--black); }
+.btn-ghost { border-color: rgba(244, 239, 230, 0.25); }
+.btn-ghost:hover { border-color: var(--amber); color: var(--amber); }
+.btn-ghost::before { display: none; }
+
+.nav-reserve { display: inline-flex; }
+.burger { display: none; width: 36px; height: 36px; position: relative; }
+.burger span {
+  position: absolute; left: 8px; right: 8px;
+  height: 1.5px; background: var(--ivory);
+  transition: all 0.4s ease;
+}
+.burger span:nth-child(1) { top: 12px; }
+.burger span:nth-child(2) { top: 17px; width: 14px; left: 8px; right: auto; }
+.burger span:nth-child(3) { top: 22px; }
+.burger.open span:nth-child(1) { top: 17px; transform: rotate(45deg); }
+.burger.open span:nth-child(2) { opacity: 0; }
+.burger.open span:nth-child(3) { top: 17px; transform: rotate(-45deg); }
+
+/* ========== HERO ========== */
+.hero {
+  position: relative;
+  height: 100vh; min-height: 680px;
+  overflow: hidden;
+  display: flex; align-items: flex-end;
+  padding-bottom: 100px;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  transform: scale(1.05);
+  will-change: transform;
+}
+.hero-bg::after {
+  content: ''; position: absolute; inset: 0;
+  background:
+    linear-gradient(180deg, rgba(9,9,9,0.3) 0%, rgba(9,9,9,0.1) 30%, rgba(9,9,9,0.6) 70%, rgba(9,9,9,0.95) 100%),
+    radial-gradient(ellipse at 30% 40%, rgba(214,164,92,0.08), transparent 60%);
+}
+.hero-content { position: relative; z-index: 2; width: 100%; }
+.hero-eyebrow {
+  display: flex; align-items: center; gap: 14px;
+  font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 36px;
+  opacity: 0; animation: fadeUp 1s 0.2s ease forwards;
+}
+.hero-eyebrow::before {
+  content: ''; width: 40px; height: 1px; background: var(--amber);
+}
+.hero-title {
+  font-size: clamp(3rem, 9vw, 8.5rem);
+  font-weight: 300;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  margin-bottom: 32px;
+  max-width: 1100px;
+}
+.hero-title .line {
+  display: block; overflow: hidden;
+}
+.hero-title .line span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(100%);
+  animation: slideUp 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.hero-title .line:nth-child(1) span { animation-delay: 0.3s; }
+.hero-title .line:nth-child(2) span { animation-delay: 0.45s; color: var(--amber); font-style: italic; }
+.hero-title .line:nth-child(3) span { animation-delay: 0.6s; }
+.hero-sub {
+  max-width: 540px;
+  font-size: 17px;
+  color: var(--ivory);
+  opacity: 0.85;
+  margin-bottom: 44px;
+  font-weight: 300;
+  opacity: 0;
+  animation: fadeUp 1s 0.9s ease forwards;
+}
+.hero-ctas { display: flex; gap: 16px; flex-wrap: wrap; opacity: 0; animation: fadeUp 1s 1.1s ease forwards; }
+
+.scroll-indicator {
+  position: absolute; bottom: 30px; left: 50%;
+  transform: translateX(-50%);
+  font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase;
+  color: var(--grey);
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+  opacity: 0; animation: fadeIn 1s 1.6s ease forwards;
+}
+.scroll-line {
+  width: 1px; height: 40px; background: var(--border-2);
+  position: relative; overflow: hidden;
+}
+.scroll-line::after {
+  content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 50%;
+  background: var(--amber);
+  animation: scrollDown 2s ease-in-out infinite;
+}
+
+@keyframes slideUp { to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeIn { to { opacity: 1; } }
+@keyframes scrollDown {
+  0% { transform: translateY(-100%); }
+  50% { transform: translateY(100%); }
+  100% { transform: translateY(300%); }
+}
+
+/* ========== SECTIONS ========== */
+section { position: relative; padding: 140px 0; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 14px;
+  font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase;
+  color: var(--amber); margin-bottom: 24px; font-weight: 500;
+}
+.eyebrow::before {
+  content: ''; width: 28px; height: 1px; background: var(--amber);
+}
+.section-title {
+  font-size: clamp(2.25rem, 5.5vw, 5rem);
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin-bottom: 32px;
+}
+.section-title .italic { font-style: italic; color: var(--amber); }
+.section-lead {
+  max-width: 560px;
+  font-size: 17px;
+  color: var(--grey);
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+/* ========== REVEAL ========== */
+.reveal { opacity: 0; transform: translateY(40px); transition: opacity 1s ease, transform 1s ease; }
+.reveal.in { opacity: 1; transform: translateY(0); }
+
+/* ========== STORY ========== */
+.story { background: var(--charcoal); }
+.story-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.story-visual {
+  position: relative;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+}
+.story-visual img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 1.2s ease;
+}
+.story-visual:hover img { transform: scale(1.04); }
+.story-caption {
+  position: absolute;
+  bottom: 24px; left: 24px; right: 24px;
+  font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--ivory);
+  display: flex; justify-content: space-between;
+  background: rgba(9,9,9,0.6);
+  backdrop-filter: blur(10px);
+  padding: 12px 16px;
+}
+.story-text .section-lead { color: var(--ivory); opacity: 0.8; margin-bottom: 40px; }
+.story-quote {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 24px;
+  line-height: 1.4;
+  color: var(--amber);
+  border-left: 1px solid var(--amber);
+  padding-left: 24px;
+  margin-top: 40px;
+}
+.story-stats {
+  display: flex; gap: 48px; margin-top: 48px;
+  padding-top: 32px; border-top: 1px solid var(--border);
+}
+.stat-num {
+  font-family: 'Fraunces', serif;
+  font-size: 42px; font-weight: 300;
+  color: var(--amber);
+  letter-spacing: -0.02em;
+}
+.stat-label {
+  font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--grey); margin-top: 6px;
+}
+
+/* ========== MENU ========== */
+.menu { background: var(--black); }
+.menu-head {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  margin-bottom: 64px; flex-wrap: wrap; gap: 30px;
+}
+.menu-head-text { max-width: 720px; }
+.menu-tabs {
+  display: flex; flex-wrap: wrap; gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--border);
+  margin-bottom: 48px;
+  width: fit-content;
+}
+.menu-tab {
+  padding: 12px 22px;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--grey);
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+.menu-tab:hover { color: var(--ivory); }
+.menu-tab.active {
+  background: var(--amber);
+  color: var(--black);
+}
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+}
+.menu-item {
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 0;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--charcoal);
+}
+.menu-item-img {
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  position: relative;
+}
+.menu-item-img img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 1.2s ease, filter 0.6s ease;
+  filter: brightness(0.85);
+}
+.menu-item:hover .menu-item-img img {
+  transform: scale(1.08);
+  filter: brightness(1);
+}
+.menu-item-body { padding: 28px 28px 32px; }
+.menu-item-name {
+  font-family: 'Fraunces', serif;
+  font-size: 26px;
+  font-weight: 300;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+.menu-item-desc {
+  font-size: 14px; color: var(--grey); font-weight: 300;
+  margin-bottom: 20px;
+}
+.menu-item-more {
+  font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--amber);
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.menu-item-more::after {
+  content: '→'; transition: transform 0.3s;
+}
+.menu-item:hover .menu-item-more::after { transform: translateX(6px); }
+
+.menu-cta {
+  margin-top: 64px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ========== BAR ========== */
+.bar {
+  background: var(--charcoal);
+  position: relative;
+  overflow: hidden;
+}
+.bar::before {
+  content: ''; position: absolute;
+  top: -20%; right: -10%;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(214,164,92,0.12), transparent 70%);
+  pointer-events: none;
+}
+.bar-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 80px;
+  align-items: center;
+}
+.bar-visual {
+  position: relative;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+}
+.bar-visual img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 1.4s ease;
+}
+.bar-visual:hover img { transform: scale(1.05); }
+.bar-badge {
+  position: absolute;
+  top: 24px; left: 24px;
+  background: var(--amber);
+  color: var(--black);
+  padding: 8px 14px;
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.bar-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  margin-top: 48px;
+  background: var(--border);
+  border: 1px solid var(--border);
+}
+.bar-item {
+  background: var(--charcoal-2);
+  padding: 28px 24px;
+}
+.bar-item-title {
+  font-family: 'Fraunces', serif;
+  font-size: 22px;
+  color: var(--amber);
+  margin-bottom: 8px;
+}
+.bar-item-desc { font-size: 13px; color: var(--grey); font-weight: 300; }
+
+/* ========== EXPERIENCES ========== */
+.experiences { background: var(--black); }
+.exp-layout {
+  margin-top: 80px;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 24px;
+  grid-auto-rows: minmax(220px, auto);
+}
+.exp-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--charcoal);
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.exp-card.large { grid-column: span 7; grid-row: span 2; min-height: 540px; }
+.exp-card.medium { grid-column: span 5; grid-row: span 1; min-height: 260px; }
+.exp-card.wide { grid-column: span 5; grid-row: span 1; min-height: 260px; }
+.exp-card.tall { grid-column: span 6; grid-row: span 1; min-height: 400px; }
+.exp-card.short { grid-column: span 6; grid-row: span 1; min-height: 220px; }
+
+.exp-card img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%; object-fit: cover;
+  filter: brightness(0.55);
+  transition: transform 1.4s ease, filter 0.6s ease;
+}
+.exp-card:hover img { transform: scale(1.08); filter: brightness(0.7); }
+.exp-card-body {
+  position: relative; z-index: 2;
+  padding: 36px 32px;
+  display: flex; flex-direction: column;
+  height: 100%; justify-content: flex-end;
+}
+.exp-card .eyebrow { margin-bottom: 12px; font-size: 10px; }
+.exp-card h3 {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  font-weight: 300;
+  line-height: 1;
+  margin-bottom: 16px;
+  letter-spacing: -0.01em;
+}
+.exp-card.large h3 { font-size: clamp(2.25rem, 4vw, 3.75rem); }
+.exp-card p { font-size: 14px; color: var(--ivory); opacity: 0.85; font-weight: 300; max-width: 420px; }
+
+/* ========== GALLERY ========== */
+.gallery { background: var(--charcoal); }
+.gallery-grid {
+  margin-top: 64px;
+  columns: 3;
+  column-gap: 20px;
+}
+.gallery-item {
+  break-inside: avoid;
+  margin-bottom: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+}
+.gallery-item img {
+  width: 100%; height: auto;
+  transition: transform 1.2s ease, filter 0.5s ease;
+  filter: brightness(0.9);
+}
+.gallery-item:hover img { transform: scale(1.06); filter: brightness(1); }
+.gallery-item::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 60%, rgba(9,9,9,0.4));
+  opacity: 0; transition: opacity 0.4s;
+  pointer-events: none;
+}
+.gallery-item:hover::after { opacity: 1; }
+
+/* ========== LIGHTBOX ========== */
+.lightbox {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.96);
+  z-index: 200;
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+.lightbox.open { opacity: 1; pointer-events: all; }
+.lightbox img {
+  max-width: 90%; max-height: 85vh;
+  object-fit: contain;
+  transform: scale(0.96);
+  transition: transform 0.4s ease;
+}
+.lightbox.open img { transform: scale(1); }
+.lightbox-btn {
+  position: absolute;
+  top: 50%; transform: translateY(-50%);
+  width: 56px; height: 56px;
+  background: rgba(9,9,9,0.7);
+  border: 1px solid var(--border-2);
+  color: var(--ivory);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px;
+  transition: all 0.3s;
+}
+.lightbox-btn:hover { background: var(--amber); color: var(--black); border-color: var(--amber); }
+.lightbox-prev { left: 30px; }
+.lightbox-next { right: 30px; }
+.lightbox-close {
+  position: absolute; top: 30px; right: 30px;
+  width: 48px; height: 48px;
+  font-size: 24px;
+  background: rgba(9,9,9,0.7);
+  border: 1px solid var(--border-2);
+  color: var(--ivory);
+  transition: all 0.3s;
+}
+.lightbox-close:hover { background: var(--amber); color: var(--black); border-color: var(--amber); }
+.lightbox-counter {
+  position: absolute; bottom: 30px; left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px; letter-spacing: 0.22em;
+  color: var(--grey);
+}
+
+/* ========== RESERVATION ========== */
+.reservation { background: var(--black); }
+.res-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 80px;
+  align-items: start;
+}
+.res-form {
+  background: var(--charcoal);
+  padding: 48px;
+  border: 1px solid var(--border);
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.form-group { display: flex; flex-direction: column; }
+.form-group.full { grid-column: span 2; }
+.form-label {
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.form-input, .form-select, .form-textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border-2);
+  padding: 14px 0;
+  color: var(--ivory);
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+  width: 100%;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-bottom-color: var(--amber);
+}
+.form-input.error, .form-select.error, .form-textarea.error {
+  border-bottom-color: #d86858;
+}
+.form-error {
+  font-size: 11px; color: #d86858;
+  margin-top: 6px; min-height: 14px;
+  letter-spacing: 0.02em;
+}
+.form-select { appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23D6A45C' stroke-width='1.5'%3e%3cpolyline points='6 9 12 15 18 9'/%3e%3c/svg%3e"); background-repeat: no-repeat; background-position: right 4px center; padding-right: 30px; }
+.form-select option { background: var(--charcoal); color: var(--ivory); }
+.form-textarea { resize: vertical; min-height: 80px; }
+.form-actions {
+  margin-top: 32px;
+  display: flex; gap: 16px; flex-wrap: wrap;
+}
+.form-message {
+  margin-top: 20px;
+  padding: 14px 18px;
+  font-size: 13px;
+  border: 1px solid var(--border-2);
+  display: none;
+}
+.form-message.show { display: block; }
+.form-message.success { border-color: var(--amber); background: rgba(214,164,92,0.08); color: var(--amber); }
+.form-message.error { border-color: #d86858; background: rgba(216,104,88,0.08); color: #e89388; }
+
+.res-alt {
+  border: 1px solid var(--border);
+  padding: 32px;
+  margin-top: 32px;
+  background: var(--charcoal-2);
+}
+.res-alt-title {
+  font-family: 'Fraunces', serif;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+.res-alt p { color: var(--grey); font-size: 14px; margin-bottom: 20px; font-weight: 300; }
+.res-alt-links { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* ========== CONTACT ========== */
+.contact { background: var(--charcoal); }
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  margin-top: 64px;
+}
+.contact-block { padding: 0; }
+.contact-block h3 {
+  font-family: 'Fraunces', serif;
+  font-size: 28px;
+  font-weight: 300;
+  margin-bottom: 24px;
+  letter-spacing: -0.01em;
+}
+.contact-block h3 .italic { font-style: italic; color: var(--amber); }
+.contact-info { display: flex; flex-direction: column; gap: 24px; margin-top: 32px; }
+.info-row {
+  display: flex; gap: 20px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+.info-row:last-child { border-bottom: none; }
+.info-icon {
+  width: 36px; height: 36px;
+  border: 1px solid var(--amber);
+  color: var(--amber);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  font-size: 14px;
+}
+.info-label {
+  font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--grey); margin-bottom: 6px;
+}
+.info-value { font-size: 15px; color: var(--ivory); line-height: 1.5; }
+.info-value a { transition: color 0.3s; }
+.info-value a:hover { color: var(--amber); }
+
+.contact-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 40px; }
+
+.contact-map {
+  position: relative;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.contact-map iframe { width: 100%; height: 100%; border: 0; filter: grayscale(0.6) invert(0.92) hue-rotate(180deg) contrast(0.9); }
+.contact-map-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 60%, rgba(9,9,9,0.5));
+  display: flex; align-items: flex-end; justify-content: center;
+  padding: 32px;
+  pointer-events: none;
+}
+.contact-map-overlay .btn { pointer-events: all; }
+
+/* ========== FOOTER ========== */
+.footer {
+  background: var(--black);
+  padding: 100px 0 40px;
+  border-top: 1px solid var(--border);
+}
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  gap: 60px;
+  padding-bottom: 80px;
+}
+.footer-brand .brand-word { font-size: 28px; margin-bottom: 20px; }
+.footer-statement {
+  font-family: 'Fraunces', serif;
+  font-style: italic;
+  font-size: 18px;
+  color: var(--ivory);
+  max-width: 320px;
+  line-height: 1.5;
+  margin-top: 24px;
+}
+.footer-col h4 {
+  font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+.footer-col ul { display: flex; flex-direction: column; gap: 14px; }
+.footer-col a {
+  font-size: 14px; color: var(--ivory);
+  transition: color 0.3s;
+}
+.footer-col a:hover { color: var(--amber); }
+.footer-col p {
+  font-size: 14px; color: var(--grey); line-height: 1.6;
+  margin-bottom: 14px;
+}
+.footer-bottom {
+  padding-top: 40px;
+  border-top: 1px solid var(--border);
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 20px;
+  font-size: 12px; color: var(--grey);
+}
+.social-links { display: flex; gap: 10px; }
+.social-links a {
+  width: 36px; height: 36px;
+  border: 1px solid var(--border-2);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--ivory);
+  font-size: 14px;
+  transition: all 0.3s;
+}
+.social-links a:hover {
+  border-color: var(--amber);
+  color: var(--amber);
+  background: rgba(214,164,92,0.08);
+}
+
+/* ========== MOBILE MENU ========== */
+.mobile-menu {
+  position: fixed; inset: 0;
+  background: var(--black);
+  z-index: 99;
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+.mobile-menu.open { opacity: 1; pointer-events: all; }
+.mobile-menu-links {
+  display: flex; flex-direction: column; gap: 16px;
+  text-align: center;
+}
+.mobile-menu-links a {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(2rem, 7vw, 3.5rem);
+  font-weight: 300;
+  color: var(--ivory);
+  letter-spacing: -0.01em;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease, color 0.3s;
+}
+.mobile-menu.open .mobile-menu-links a { opacity: 1; transform: translateY(0); }
+.mobile-menu.open .mobile-menu-links a:nth-child(1) { transition-delay: 0.15s; }
+.mobile-menu.open .mobile-menu-links a:nth-child(2) { transition-delay: 0.2s; }
+.mobile-menu.open .mobile-menu-links a:nth-child(3) { transition-delay: 0.25s; }
+.mobile-menu.open .mobile-menu-links a:nth-child(4) { transition-delay: 0.3s; }
+.mobile-menu.open .mobile-menu-links a:nth-child(5) { transition-delay: 0.35s; }
+.mobile-menu.open .mobile-menu-links a:nth-child(6) { transition-delay: 0.4s; }
+.mobile-menu-links a:hover { color: var(--amber); }
+.mobile-menu-footer {
+  position: absolute;
+  bottom: 30px; left: 0; right: 0;
+  text-align: center;
+  padding: 0 28px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s 0.5s, transform 0.6s 0.5s;
+}
+.mobile-menu.open .mobile-menu-footer { opacity: 1; transform: translateY(0); }
+.mobile-menu-footer .btn { display: inline-flex; }
+
+/* ========== BACK TO TOP ========== */
+.back-top {
+  position: fixed;
+  right: 30px; bottom: 30px;
+  width: 52px; height: 52px;
+  background: var(--amber);
+  color: var(--black);
+  border: none;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+  z-index: 50;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+.back-top.show { opacity: 1; pointer-events: all; transform: translateY(0); }
+.back-top:hover { background: var(--ivory); }
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 1024px) {
+  section { padding: 100px 0; }
+  .story-grid, .bar-grid, .res-grid, .contact-grid { grid-template-columns: 1fr; gap: 56px; }
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .menu-grid { grid-template-columns: repeat(2, 1fr); }
+  .exp-card.large, .exp-card.medium, .exp-card.wide, .exp-card.tall, .exp-card.short { grid-column: span 12; }
+  .gallery-grid { columns: 2; }
+  .story-stats { gap: 24px; }
+}
+@media (max-width: 720px) {
+  .nav-links { display: none; }
+  .burger { display: block; }
+  .nav-reserve { display: none; }
+  .nav.scrolled .nav-reserve { display: none; }
+  .hero { padding-bottom: 80px; }
+  .hero-title { font-size: clamp(2.5rem, 12vw, 4rem); }
+  .section-title { font-size: clamp(2rem, 8vw, 3rem); }
+  .menu-grid { grid-template-columns: 1fr; }
+  .menu-tabs { width: 100%; overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .menu-tabs::-webkit-scrollbar { display: none; }
+  .bar-list { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .form-group.full { grid-column: span 1; }
+  .res-form { padding: 32px 24px; }
+  .footer-top { grid-template-columns: 1fr; gap: 48px; }
+  .gallery-grid { columns: 1; }
+  .lightbox-prev { left: 10px; }
+  .lightbox-next { right: 10px; }
+  .lightbox-btn { width: 48px; height: 48px; }
+  .lightbox-close { top: 16px; right: 16px; }
+  .lightbox-counter { bottom: 16px; }
+  .back-top { right: 16px; bottom: 16px; width: 46px; height: 46px; }
+  .story-stats { flex-wrap: wrap; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .hero-title .line span { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="brand" aria-label="Buzz N Banter">
+      <span class="brand-word">BUZZ <span class="amp">&amp;</span> BANTER</span>
+      <span class="brand-sub">Restaurant · Bar</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#menu">Food &amp; Drinks</a></li>
+      <li><a href="#experiences">Experiences</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#reservation" class="btn nav-reserve">Reserve a Table</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Site navigation">
+  <ul class="mobile-menu-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#story">Our Story</a></li>
+    <li><a href="#menu">Food &amp; Drinks</a></li>
+    <li><a href="#bar">The Bar</a></li>
+    <li><a href="#experiences">Experiences</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="mobile-menu-footer">
+    <a href="#reservation" class="btn btn-solid">Reserve a Table</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="container hero-content">
+    <div class="hero-eyebrow">Mahape · Navi Mumbai</div>
+    <h1 class="hero-title display">
+      <span class="line"><span>GOOD FOOD.</span></span>
+      <span class="line"><span>Great Drinks.</span></span>
+      <span class="line"><span>Better Conversations.</span></span>
+    </h1>
+    <p class="hero-sub">Where memorable meals, refreshing drinks and good company come together.</p>
+    <div class="hero-ctas">
+      <a href="#menu" class="btn btn-solid">Explore the Menu</a>
+      <a href="#reservation" class="btn btn-ghost">Reserve a Table</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="container">
+    <div class="story-grid">
+      <div class="story-visual reveal">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80" alt="Warm, intimate restaurant dining atmosphere" loading="lazy" />
+        <div class="story-caption">
+          <span>Evening ambience</span>
+          <span>Buzz N Banter</span>
+        </div>
+      </div>
+      <div class="story-text reveal">
+        <div class="eyebrow">The Experience</div>
+        <h2 class="section-title display">More than a meal.<br/><span class="italic">It's an experience.</span></h2>
+        <p class="section-lead">From relaxed dining and delicious food to cocktails, celebrations and lively evenings, Buzz N Banter brings people together over experiences worth remembering.</p>
+        <p class="story-quote">A room where food, drink and conversation meet — where the night stretches a little longer.</p>
+        <div class="story-stats">
+          <div>
+            <div class="stat-num display">8+</div>
+            <div class="stat-label">Cuisine styles</div>
+          </div>
+          <div>
+            <div class="stat-num display">100+</div>
+            <div class="stat-label">Cocktails &amp; spirits</div>
+          </div>
+          <div>
+            <div class="stat-num display">7</div>
+            <div class="stat-label">Nights a week</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <div class="container">
+    <div class="menu-head reveal">
+      <div class="menu-head-text">
+        <div class="eyebrow">Food &amp; Drinks</div>
+        <h2 class="section-title display">A menu made<br/><span class="italic">for every mood.</span></h2>
+        <p class="section-lead">From classic Indian flavours to global favourites — there's something to satisfy every craving at the table.</p>
+      </div>
+      <a href="#" class="btn" id="exploreMenuBtn">Explore Full Menu</a>
+    </div>
+
+    <div class="menu-tabs reveal" role="tablist">
+      <button class="menu-tab active" data-cat="indian">North Indian</button>
+      <button class="menu-tab" data-cat="chinese">Chinese</button>
+      <button class="menu-tab" data-cat="italian">Italian</button>
+      <button class="menu-tab" data-cat="continental">Continental</button>
+      <button class="menu-tab" data-cat="biryani">Biryani</button>
+      <button class="menu-tab" data-cat="seafood">Seafood</button>
+      <button class="menu-tab" data-cat="kebabs">Kebabs</button>
+      <button class="menu-tab" data-cat="barbites">Bar Bites</button>
+    </div>
+
+    <div class="menu-grid reveal" id="menuGrid">
+      <!-- populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- BAR -->
+<section class="bar" id="bar">
+  <div class="container">
+    <div class="bar-grid">
+      <div class="bar-text reveal">
+        <div class="eyebrow">The Bar</div>
+        <h2 class="section-title display">Pour something<br/><span class="italic">special.</span></h2>
+        <p class="section-lead">Good conversations deserve great drinks. Make every gathering a little more memorable.</p>
+        <div class="bar-list">
+          <div class="bar-item">
+            <div class="bar-item-title display">Crafted Cocktails</div>
+            <div class="bar-item-desc">Signature mixes and classics, shaken and stirred with care.</div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-item-title display">Spirits &amp; Whiskies</div>
+            <div class="bar-item-desc">A curated selection from Indian and international shelves.</div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-item-title display">Wines &amp; Beers</div>
+            <div class="bar-item-desc">From crisp lagers to full-bodied reds and easy whites.</div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-item-title display">Zero-Proof</div>
+            <div class="bar-item-desc">Thoughtful mocktails and non-alcoholic alternatives.</div>
+          </div>
+        </div>
+        <div style="margin-top: 48px;">
+          <a href="#menu" class="btn">Explore Food &amp; Drinks</a>
+        </div>
+      </div>
+      <div class="bar-visual reveal">
+        <span class="bar-badge">The Bar</span>
+        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=1200&q=80" alt="Premium cocktail bar counter with warm lighting" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<section class="experiences" id="experiences">
+  <div class="container">
+    <div class="reveal" style="max-width: 720px;">
+      <div class="eyebrow">Every Occasion</div>
+      <h2 class="section-title display">Every occasion<br/><span class="italic">has a place here.</span></h2>
+      <p class="section-lead">From an evening with friends to celebrations, sports nights and live music — Buzz N Banter is built for the moments worth sharing.</p>
+    </div>
+    <div class="exp-layout">
+      <div class="exp-card large reveal">
+        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1600&q=80" alt="Evening dinner with friends around a restaurant table" loading="lazy" />
+        <div class="exp-card-body">
+          <div class="eyebrow">Gatherings</div>
+          <h3 class="display">An evening <span class="italic">with friends.</span></h3>
+          <p>Long dinners, louder laughter, and the kind of conversations that make the evening worth staying up for.</p>
+        </div>
+      </div>
+      <div class="exp-card medium reveal">
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596755?w=1200&q=80" alt="Sports match screening in a bar" loading="lazy" />
+        <div class="exp-card-body">
+          <div class="eyebrow">Sports</div>
+          <h3 class="display">Big match nights.</h3>
+          <p>Catch the game with drinks, snacks and the crowd.</p>
+        </div>
+      </div>
+      <div class="exp-card wide reveal">
+        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=1200&q=80" alt="Celebration cake with candles on a dining table" loading="lazy" />
+        <div class="exp-card-body">
+          <div class="eyebrow">Celebrations</div>
+          <h3 class="display">Moments worth marking.</h3>
+          <p>Birthdays, anniversaries, promotions — make them count.</p>
+        </div>
+      </div>
+      <div class="exp-card tall reveal">
+        <img src="https://images.unsplash.com/photo-1516997121675-4c2d1684aa3e?w=1200&q=80" alt="Live music performance in a restaurant bar" loading="lazy" />
+        <div class="exp-card-body">
+          <div class="eyebrow">Entertainment</div>
+          <h3 class="display">Music, drinks &amp;<br/><span class="italic" style="color: var(--amber);">a good night out.</span></h3>
+          <p>Evenings come alive with live music, a buzzing room and the rhythm of a night well spent.</p>
+        </div>
+      </div>
+      <div class="exp-card short reveal">
+        <img src="https://images.unsplash.com/photo-1559339352-11d03501b9b9?w=1200&q=80" alt="Group of friends toasting drinks at a restaurant" loading="lazy" />
+        <div class="exp-card-body">
+          <div class="eyebrow">Social</div>
+          <h3 class="display">Just because.</h3>
+          <p>No occasion needed — just a good reason to step out.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="reveal">
+      <div class="eyebrow">Gallery</div>
+      <h2 class="section-title display">A glimpse<br/><span class="italic">inside.</span></h2>
+      <p class="section-lead">The food, the drinks, the people, the mood. A visual look at Buzz N Banter.</p>
+    </div>
+    <div class="gallery-grid reveal" id="galleryGrid">
+      <!-- populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section class="reservation" id="reservation">
+  <div class="container">
+    <div class="res-grid">
+      <div class="res-text reveal">
+        <div class="eyebrow">Reservations</div>
+        <h2 class="section-title display">Let's make<br/><span class="italic">it a plan.</span></h2>
+        <p class="section-lead">Planning a dinner, a get-together or a special celebration? Get in touch with our team — we'll make sure the table is ready.</p>
+
+        <div class="contact-info" style="margin-top: 40px;">
+          <div class="info-row">
+            <div class="info-icon">✆</div>
+            <div>
+              <div class="info-label">Call to reserve</div>
+              <div class="info-value">
+                <a href="tel:+917977471438">+91 79774 71438</a><br/>
+                <a href="tel:+919702010304">+91 97020 10304</a>
+              </div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">⌂</div>
+            <div>
+              <div class="info-label">Location</div>
+              <div class="info-value">Rupa Solitaire, Millennium Business Park, Mahape, Navi Mumbai</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="res-alt">
+          <div class="res-alt-title display">Prefer booking online?</div>
+          <p>You can also reserve your table through verified reservation platforms.</p>
+          <div class="res-alt-links">
+            <a href="https://www.district.in/" target="_blank" rel="noopener" class="btn">Book on District</a>
+            <a href="https://www.zomato.com/" target="_blank" rel="noopener" class="btn btn-ghost">Book on Zomato</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="res-form reveal" id="resForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="f-name">Full Name</label>
+            <input class="form-input" type="text" id="f-name" name="name" required autocomplete="name" />
+            <div class="form-error" data-for="f-name"></div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-phone">Phone</label>
+            <input class="form-input" type="tel" id="f-phone" name="phone" required autocomplete="tel" placeholder="+91 ..." />
+            <div class="form-error" data-for="f-phone"></div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group full">
+            <label class="form-label" for="f-email">Email</label>
+            <input class="form-input" type="email" id="f-email" name="email" required autocomplete="email" />
+            <div class="form-error" data-for="f-email"></div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="f-date">Preferred Date</label>
+            <input class="form-input" type="date" id="f-date" name="date" required />
+            <div class="form-error" data-for="f-date"></div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-time">Preferred Time</label>
+            <select class="form-select" id="f-time" name="time" required>
+              <option value="">Select a time</option>
+              <option>12:00 PM</option>
+              <option>1:00 PM</option>
+              <option>2:00 PM</option>
+              <option>6:00 PM</option>
+              <option>7:00 PM</option>
+              <option>8:00 PM</option>
+              <option>9:00 PM</option>
+              <option>10:00 PM</option>
+              <option>11:00 PM</option>
+            </select>
+            <div class="form-error" data-for="f-time"></div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="f-guests">Number of Guests</label>
+            <select class="form-select" id="f-guests" name="guests" required>
+              <option value="">Select</option>
+              <option>1 Guest</option>
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5 Guests</option>
+              <option>6 Guests</option>
+              <option>7-10 Guests</option>
+              <option>11+ Guests</option>
+            </select>
+            <div class="form-error" data-for="f-guests"></div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-occasion">Occasion</label>
+            <select class="form-select" id="f-occasion" name="occasion">
+              <option value="">Select (optional)</option>
+              <option>Casual dinner</option>
+              <option>Business meeting</option>
+              <option>Birthday</option>
+              <option>Anniversary</option>
+              <option>Date night</option>
+              <option>Group gathering</option>
+              <option>Other</option>
+            </select>
+            <div class="form-error"></div>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group full">
+            <label class="form-label" for="f-message">Additional message (optional)</label>
+            <textarea class="form-textarea" id="f-message" name="message" rows="3" placeholder="Dietary preferences, seating requests..."></textarea>
+            <div class="form-error"></div>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-solid" id="submitBtn">Submit Enquiry</button>
+          <button type="reset" class="btn btn-ghost">Reset</button>
+        </div>
+        <div class="form-message" id="formMsg" role="status" aria-live="polite"></div>
+        <p style="font-size: 11px; color: var(--grey); margin-top: 18px; letter-spacing: 0.02em;">This form sends an enquiry. A team member will contact you to confirm table availability.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="reveal" style="max-width: 720px;">
+      <div class="eyebrow">Visit Us</div>
+      <h2 class="section-title display">Come by, <span class="italic">say hello.</span></h2>
+      <p class="section-lead">Find us at Rupa Solitaire in Mahape — walk-ins welcome, reservations recommended on weekends.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-block reveal">
+        <h3 class="display">Buzz N <span class="italic">Banter</span></h3>
+        <div class="contact-info">
+          <div class="info-row">
+            <div class="info-icon">⌂</div>
+            <div>
+              <div class="info-label">Address</div>
+              <div class="info-value">Rupa Solitaire, Building No. A-1, Ground Floor,<br/>Millennium Business Park, Sector 1, Mahape,<br/>Navi Mumbai, Maharashtra 400710, India</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">✆</div>
+            <div>
+              <div class="info-label">Call</div>
+              <div class="info-value">
+                <a href="tel:+917977471438">+91 79774 71438</a><br/>
+                <a href="tel:+919702010304">+91 97020 10304</a>
+              </div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">◷</div>
+            <div>
+              <div class="info-label">Hours</div>
+              <div class="info-value">Open daily — please call to confirm timings.</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">◎</div>
+            <div>
+              <div class="info-label">Reservations</div>
+              <div class="info-value">
+                <a href="https://www.district.in/" target="_blank" rel="noopener">District</a> &nbsp;·&nbsp;
+                <a href="https://www.zomato.com/" target="_blank" rel="noopener">Zomato</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-ctas">
+          <a href="https://www.google.com/maps/search/?api=1&query=Rupa+Solitaire+Millennium+Business+Park+Mahape+Navi+Mumbai" target="_blank" rel="noopener" class="btn btn-solid">Get Directions</a>
+          <a href="#reservation" class="btn btn-ghost">Reserve a Table</a>
+        </div>
+      </div>
+
+      <div class="contact-map reveal">
+        <iframe
+          src="https://www.google.com/maps?q=Rupa+Solitaire+Millennium+Business+Park+Mahape+Navi+Mumbai&output=embed"
+          loading="lazy"
+          title="Buzz N Banter location on map"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <div class="contact-map-overlay">
+          <a href="https://www.google.com/maps/search/?api=1&query=Rupa+Solitaire+Millennium+Business+Park+Mahape+Navi+Mumbai" target="_blank" rel="noopener" class="btn btn-solid">Open in Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-word">BUZZ <span class="amp">&amp;</span> BANTER</span>
+          <span class="brand-sub">Restaurant · Bar</span>
+        </div>
+        <p class="footer-statement display-italic">Where great food, drinks and conversations come together.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#menu">Food &amp; Drinks</a></li>
+          <li><a href="#bar">The Bar</a></li>
+          <li><a href="#experiences">Experiences</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <p>Rupa Solitaire, Building A-1,<br/>Millennium Business Park,<br/>Mahape, Navi Mumbai — 400710</p>
+        <p><a href="tel:+917977471438">+91 79774 71438</a><br/><a href="tel:+919702010304">+91 97020 10304</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Reserve</h4>
+        <p>Book your table online through our trusted reservation partners.</p>
+        <a href="#reservation" class="btn" style="margin-top: 14px;">Reserve a Table</a>
+        <div style="display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap;">
+          <a href="https://www.district.in/" target="_blank" rel="noopener" style="font-size: 12px;">District</a>
+          <a href="https://www.zomato.com/" target="_blank" rel="noopener" style="font-size: 12px;">Zomato</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© <span id="year"></span> Buzz N Banter. All rights reserved.</div>
+      <div class="social-links" aria-label="Social media">
+        <a href="#" aria-label="Instagram" onclick="event.preventDefault();">IG</a>
+        <a href="#" aria-label="Facebook" onclick="event.preventDefault();">FB</a>
+        <a href="#" aria-label="YouTube" onclick="event.preventDefault();">YT</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer" aria-hidden="true">
+  <button class="lightbox-close" id="lbClose" aria-label="Close">×</button>
+  <button class="lightbox-btn lightbox-prev" id="lbPrev" aria-label="Previous">‹</button>
+  <img id="lbImg" src="" alt="" />
+  <button class="lightbox-btn lightbox-next" id="lbNext" aria-label="Next">›</button>
+  <div class="lightbox-counter"><span id="lbCur">1</span> / <span id="lbTotal">1</span></div>
+</div>
+
+<script>
+/* ===== DATA ===== */
+const menuData = {
+  indian: [
+    { name: 'North Indian Classics', desc: 'Curries, tandoor and homestyle flavours from across the country.', img: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&q=80' },
+    { name: 'Tandoor Specials', desc: 'Slow-cooked breads and fire-kissed dishes, served sizzling.', img: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80' },
+    { name: 'Regional Plates', desc: 'Dishes rooted in regional Indian kitchens and traditions.', img: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=800&q=80' },
+  ],
+  chinese: [
+    { name: 'Indo-Chinese', desc: 'The crowd-pleasing fusion that needs no introduction.', img: 'https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&q=80' },
+    { name: 'Wok &amp; Steam', desc: 'Stir-fries, noodles and dumplings built for sharing.', img: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800&q=80' },
+    { name: 'Dim Sums', desc: 'Hand-folded parcels, steamed and pan-seared to order.', img: 'https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=800&q=80' },
+  ],
+  italian: [
+    { name: 'Wood-Fired Pizzas', desc: 'Thin-crust pizzas with seasonal toppings and Italian cheeses.', img: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&q=80' },
+    { name: 'Pastas', desc: 'From creamy to tomato-based — crafted pastas for every palate.', img: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800&q=80' },
+    { name: 'Antipasti', desc: 'Small plates to share before the main event.', img: 'https://images.unsplash.com/photo-1572441713132-c542fc4fe282?w=800&q=80' },
+  ],
+  continental: [
+    { name: 'Continental Mains', desc: 'Steaks, grills and bistro-style plates done right.', img: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80' },
+    { name: 'Salads &amp; Bowls', desc: 'Fresh, seasonal, and thoughtfully composed.', img: 'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&q=80' },
+    { name: 'Sides', desc: 'Small plates and add-ons to round out the meal.', img: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80' },
+  ],
+  biryani: [
+    { name: 'Dum Biryani', desc: 'Slow-cooked rice layered with spices and slow-braised proteins.', img: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&q=80' },
+    { name: 'Regional Biryani', desc: 'Distinct regional styles from across the subcontinent.', img: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=800&q=80' },
+    { name: 'Accompaniments', desc: 'Raitas, salans and sides that make biryani complete.', img: 'https://images.unsplash.com/photo-1596797038530-2c107229654b?w=800&q=80' },
+  ],
+  seafood: [
+    { name: 'Coastal Seafood', desc: 'Catch-of-the-day plates inspired by Indian coasts.', img: 'https://images.unsplash.com/photo-1559737558-2f5a35f4523b?w=800&q=80' },
+    { name: 'Tandoor Seafood', desc: 'Prawns, fish and shellfish with tandoor-charred edges.', img: 'https://images.unsplash.com/photo-1535400255456-984241443b29?w=800&q=80' },
+    { name: 'Pan-Seared', desc: 'Delicately seared fillets with seasonal sauces.', img: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&q=80' },
+  ],
+  kebabs: [
+    { name: 'Signature Kebabs', desc: 'House-marinated kebabs grilled over charcoal.', img: 'https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=800&q=80' },
+    { name: 'Seekh &amp; Tikka', desc: 'Minced and cubed meats, smoky and aromatic.', img: 'https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=800&q=80' },
+    { name: 'Vegetarian Kebabs', desc: 'Plant-based kebabs with serious flavour.', img: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=800&q=80' },
+  ],
+  barbites: [
+    { name: 'Bar Bites', desc: 'Small plates designed to go perfectly with a drink.', img: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80' },
+    { name: 'Fried &amp; Crispy', desc: 'Crunchy bites with house-made dips and sauces.', img: 'https://images.unsplash.com/photo-1625944525533-473d0c4b4de3?w=800&q=80' },
+    { name: 'Plates to Share', desc: 'Bigger plates meant for the whole table.', img: 'https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800&q=80' },
+  ],
+};
+
+const galleryData = [
+  { src: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900&q=80', alt: 'Warm ambient restaurant dining room' },
+  { src: 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=900&q=80', alt: 'Craft cocktail on bar counter' },
+  { src: 'https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=900&q=80', alt: 'Friends dining at restaurant table' },
+  { src: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80', alt: 'Elegant plated dish on restaurant table' },
+  { src: 'https://images.unsplash.com/photo-1522778119026-d647f0596755?w=900&q=80', alt: 'Sports match playing on restaurant screen' },
+  { src: 'https://images.unsplash.com/photo-1559339352-11d03501b9b9?w=900&q=80', alt: 'Group toasting cocktails' },
+  { src: 'https://images.unsplash.com/photo-1516997121675-4c2d1684aa3e?w=900&q=80', alt: 'Live music in restaurant venue' },
+  { src: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900&q=80', alt: 'Gourmet plated food' },
+  { src: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=900&q=80', alt: 'Birthday celebration setup' },
+  { src: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=80', alt: 'Restaurant interior with bar seating' },
+  { src: 'https://images.unsplash.com/photo-1482275548304-a58859dc3c31?w=900&q=80', alt: 'Bartender crafting cocktail' },
+  { src: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=900&q=80', alt: 'Fresh plated salad' },
+];
+
+/* ===== RENDER MENU ===== */
+function renderMenu(cat) {
+  const grid = document.getElementById('menuGrid');
+  const items = menuData[cat] || [];
+  grid.innerHTML = items.map(i => `
+    <article class="menu-item">
+      <div class="menu-item-img"><img src="${i.img}" alt="${i.name}" loading="lazy" /></div>
+      <div class="menu-item-body">
+        <h3 class="menu-item-name display">${i.name}</h3>
+        <p class="menu-item-desc">${i.desc}</p>
+        <span class="menu-item-more">View category</span>
+      </div>
+    </article>
+  `).join('');
+}
+renderMenu('indian');
+
+document.querySelectorAll('.menu-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    renderMenu(tab.dataset.cat);
+  });
+});
+
+document.getElementById('exploreMenuBtn').addEventListener('click', e => {
+  e.preventDefault();
+  const tabsEl = document.querySelector('.menu-tabs');
+  if (tabsEl) {
+    tabsEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+});
+
+/* ===== RENDER GALLERY ===== */
+const galleryGrid = document.getElementById('galleryGrid');
+galleryGrid.innerHTML = galleryData.map((g, idx) => `
+  <div class="gallery-item" data-idx="${idx}">
+    <img src="${g.src}" alt="${g.alt}" loading="lazy" />
+  </div>
+`).join('');
+
+/* ===== LIGHTBOX ===== */
+const lightbox = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCur = document.getElementById('lbCur');
+const lbTotal = document.getElementById('lbTotal');
+let lbIndex = 0;
+
+function openLightbox(idx) {
+  lbIndex = idx;
+  updateLightbox();
+  lightbox.classList.add('open');
+  lightbox.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  lightbox.classList.remove('open');
+  lightbox.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+function updateLightbox() {
+  const item = galleryData[lbIndex];
+  lbImg.src = item.src.replace('w=900', 'w=1600');
+  lbImg.alt = item.alt;
+  lbCur.textContent = lbIndex + 1;
+  lbTotal.textContent = galleryData.length;
+}
+function lbNext() { lbIndex = (lbIndex + 1) % galleryData.length; updateLightbox(); }
+function lbPrev() { lbIndex = (lbIndex - 1 + galleryData.length) % galleryData.length; updateLightbox(); }
+
+document.querySelectorAll('.gallery-item').forEach(el => {
+  el.addEventListener('click', () => openLightbox(parseInt(el.dataset.idx, 10)));
+});
+document.getElementById('lbNext').addEventListener('click', lbNext);
+document.getElementById('lbPrev').addEventListener('click', lbPrev);
+document.getElementById('lbClose').addEventListener('click', closeLightbox);
+lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+document.addEventListener('keydown', e => {
+  if (!lightbox.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowRight') lbNext();
+  if (e.key === 'ArrowLeft') lbPrev();
+});
+
+/* ===== NAV ===== */
+const nav = document.getElementById('nav');
+const burger = document.getElementById('burger');
+const mobileMenu = document.getElementById('mobileMenu');
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+
+function onScroll() {
+  const y = window.scrollY;
+  if (y > 60) nav.classList.add('scrolled');
+  else nav.classList.remove('scrolled');
+
+  // Active link
+  let current = 'home';
+  sections.forEach(s => {
+    if (y + 120 >= s.offsetTop && y + 120 < s.offsetTop + s.offsetHeight) {
+      current = s.id;
+    }
+  });
+  navLinks.forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+  });
+
+  // Back to top
+  const bt = document.getElementById('backTop');
+  if (y > 600) bt.classList.add('show'); else bt.classList.remove('show');
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+/* ===== BURGER ===== */
+burger.addEventListener('click', () => {
+  const open = mobileMenu.classList.toggle('open');
+  burger.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+mobileMenu.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    mobileMenu.classList.remove('open');
+    burger.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  });
+});
+
+/* ===== BACK TO TOP ===== */
+document.getElementById('backTop').addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* ===== REVEAL ===== */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in');
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ===== HERO PARALLAX-LITE ===== */
+const heroBg = document.getElementById('heroBg');
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  if (y < window.innerHeight) {
+    heroBg.style.transform = `scale(1.05) translateY(${y * 0.15}px)`;
+  }
+}, { passive: true });
+
+/* ===== FORM ===== */
+const form = document.getElementById('resForm');
+const formMsg = document.getElementById('formMsg');
+const submitBtn = document.getElementById('submitBtn');
+
+function setErr(id, msg) {
+  const input = document.getElementById(id);
+  const errEl = document.querySelector(`.form-error[data-for="${id}"]`);
+  if (input) input.classList.toggle('error', !!msg);
+  if (errEl) errEl.textContent = msg || '';
+}
+function clearErrs() {
+  document.querySelectorAll('.form-error').forEach(e => e.textContent = '');
+  document.querySelectorAll('.form-input, .form-select, .form-textarea').forEach(i => i.classList.remove('error'));
+}
+function showMsg(text, type) {
+  formMsg.textContent = text;
+  formMsg.className = `form-message show ${type}`;
+  setTimeout(() => formMsg.classList.remove('show'), 6000);
+}
+
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  clearErrs();
+  let valid = true;
+  const name = document.getElementById('f-name').value.trim();
+  const phone = document.getElementById('f-phone').value.trim();
+  const email = document.getElementById('f-email').value.trim();
+  const date = document.getElementById('f-date').value;
+  const time = document.getElementById('f-time').value;
+  const guests = document.getElementById('f-guests').value;
+
+  if (!name || name.length < 2) { setErr('f-name', 'Please enter your full name.'); valid = false; }
+  if (!phone || !/^[+\d][\d\s\-()]{8,}$/.test(phone)) { setErr('f-phone', 'Enter a valid phone number.'); valid = false; }
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { setErr('f-email', 'Enter a valid email address.'); valid = false; }
+  if (!date) { setErr('f-date', 'Pick a preferred date.'); valid = false; }
+  else {
+    const picked = new Date(date);
+    const today = new Date(); today.setHours(0,0,0,0);
+    if (picked < today) { setErr('f-date', 'Date cannot be in the past.'); valid = false; }
+  }
+  if (!time) { setErr('f-time', 'Pick a preferred time.'); valid = false; }
+  if (!guests) { setErr('f-guests', 'Select number of guests.'); valid = false; }
+
+  if (!valid) {
+    showMsg('Please fix the highlighted fields and try again.', 'error');
+    return;
+  }
+
+  if (submitBtn.disabled) return;
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending...';
+
+  // Simulate async send
+  setTimeout(() => {
+    showMsg('Thank you! Your enquiry has been received. Our team will contact you shortly to confirm.', 'success');
+    form.reset();
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Submit Enquiry';
+  }, 900);
+});
+
+form.addEventListener('reset', () => {
+  clearErrs();
+  formMsg.classList.remove('show');
+  submitBtn.disabled = false;
+  submitBtn.textContent = 'Submit Enquiry';
+});
+
+/* ===== DATE MIN ===== */
+(function setMinDate() {
+  const d = document.getElementById('f-date');
+  if (!d) return;
+  const today = new Date();
+  const yyyy = today.getFullYear();
+  const mm = String(today.getMonth() + 1).padStart(2, '0');
+  const dd = String(today.getDate()).padStart(2, '0');
+  d.setAttribute('min', `${yyyy}-${mm}-${dd}`);
+})();
+
+/* ===== YEAR ===== */
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ===== ESC CLOSES MOBILE MENU ===== */
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+    mobileMenu.classList.remove('open');
+    burger.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+});
+</script>
+</body>
+</html>
